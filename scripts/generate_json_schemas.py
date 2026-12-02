@@ -194,6 +194,7 @@ def add_custom_annotations(field_schema, record):
         "parent_field": "x-cdop-parent-field",
         "item_type": "x-cdop-item-type",
         "field_path": "x-cdop-field-path",
+        "references": "x-cdop-references",
     }
 
     for source_key, target_key in annotation_fields.items():
@@ -409,6 +410,51 @@ def schema_has_required(schema):
     return False
 
 
+def entity_key(value):
+    """Compare entity names without underscores or dashes, so 'co-benefits' matches 'cobenefits'."""
+    return to_snake_case(value).replace("_", "")
+
+
+def build_reference_lookup(wb):
+    """Map (associated_entity, field_name) to the field path where the field lives on
+    its own entity, e.g. ('project', 'project_id') -> 'project.project_id'."""
+    lookup = {}
+    for ws in wb.worksheets:
+        rows = list(ws.iter_rows(values_only=True))
+        if not rows:
+            continue
+        headers = [normalize_header(header) for header in rows[0]]
+        for row in rows[1:]:
+            record = dict(zip(headers, (clean_value(value) for value in row)))
+            entity = entity_key(record.get("associated_entity"))
+            field_name = to_snake_case(record.get("field_name"))
+            if not (entity and field_name and record.get("field_path")):
+                continue
+            field_path = normalize_field_path(record["field_path"])
+            parts = field_path.split(".")
+            if entity_key(parts[0]) == entity and parts[-1].removesuffix("[]") == field_name:
+                lookup.setdefault((entity, field_name), field_path)
+    return lookup
+
+
+def resolve_reference(record, reference_lookup, sheet_title):
+    """If the associated entity differs from the first segment of the field path, the
+    field is a key to that entity. Return the field path of the referenced field."""
+    entity = to_snake_case(record.get("associated_entity"))
+    field_path = record.get("field_path")
+    if not field_path or entity_key(field_path.split(".")[0]) == entity_key(entity):
+        return None
+
+    field_name = to_snake_case(record.get("field_name"))
+    reference = reference_lookup.get((entity_key(entity), field_name))
+    if reference is None:
+        raise ValueError(
+            f"Sheet '{sheet_title}', {field_path}: associated_entity '{entity}' references "
+            f"'{field_name}', but no field path under '{entity}' holds that field"
+        )
+    return reference
+
+
 def read_version(path=VERSION_FILE):
     version = Path(path).read_text(encoding="utf-8").strip()
     if not re.fullmatch(r"\d+\.\d+\.\d+", version):
@@ -416,7 +462,7 @@ def read_version(path=VERSION_FILE):
     return version
 
 
-def worksheet_to_json_schema(ws, version):
+def worksheet_to_json_schema(ws, version, reference_lookup=None):
     rows = list(ws.iter_rows(values_only=True))
     if not rows:
         return None
@@ -455,6 +501,9 @@ def worksheet_to_json_schema(ws, version):
                         f"field_path '{record['field_path']}' is missing a '.' after '[]'; inserting one"
                     )
                 record["field_path"] = normalize_field_path(record["field_path"])
+                reference = resolve_reference(record, reference_lookup or {}, ws.title)
+                if reference:
+                    record["references"] = reference
             if record.get("parent_field"):
                 record["parent_field"] = to_snake_case(record["parent_field"])
             records.append(record)
@@ -506,9 +555,10 @@ def convert_workbook(input_file=INPUT_FILE, output_dir=OUTPUT_DIR):
 
     version = read_version()
     wb = load_workbook(input_path, data_only=True)
+    reference_lookup = build_reference_lookup(wb)
 
     for ws in wb.worksheets:
-        schema = worksheet_to_json_schema(ws, version)
+        schema = worksheet_to_json_schema(ws, version, reference_lookup)
         if schema is None:
             continue
 

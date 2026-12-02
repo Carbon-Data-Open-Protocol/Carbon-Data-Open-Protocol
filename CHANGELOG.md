@@ -4,6 +4,14 @@ All notable changes to the CDOP JSON schemas are in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 The versions follow [Semantic Versioning](https://semver.org/) from `2.1.0`.
 
+## [Unreleased]
+
+### Added
+
+The `x-cdop-references` annotation on key fields.
+When the `associated_entity` of a field is not the first segment of its field path, the field is a key to that entity.
+The annotation gives the field path of the referenced field, for example `issuance.project_id` references `project.project_id`.
+
 ## [2.1.0] - 2026-11-05
 
 The first release that uses this release process.
@@ -81,6 +89,7 @@ The schemas are in the root folder of this release.
 
 Schemas `location_details`, `project_approach_and_details`, `issuances`, and `disclosures` and an example for each schema.
 
-[Unreleased]: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/compare/v2.0.0...HEAD
+[Unreleased]: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/compare/v2.1.0...HEAD
+[2.1.0]: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v2.1.0
 [2.0.0]: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v2.0.0
 [1.0.0]: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v1.0.0
