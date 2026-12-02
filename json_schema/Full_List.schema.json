@@ -8954,9 +8954,55 @@
               "x-cdop-schema": "CDOP",
               "x-cdop-field-path": "methodology.details.methodology_name"
             },
-            "crediting_programme": {
+            "crediting_program": {
               "type": "string",
-              "description": "The programme that publishes and maintains the methodology, e.g. Verra, Gold Standard, CAR, ACR, Puro.",
+              "description": "The program that publishes and maintains the methodology, e.g. Verra, Gold Standard, CAR, ACR, Puro.",
+              "enum": [
+                "American Carbon Registry (ACR)",
+                "ACORN",
+                "Architecture for REDD+ Transactions (ART)",
+                "Asia Carbon Institute",
+                "Biocarbon Registry (BCR)",
+                "Carbon Assets Trading System (CATS)",
+                "Carbon Standards International",
+                "CDM",
+                "Cercarbono",
+                "Chile National Registry",
+                "China Certified Emission Reduction Trading System (CCER)",
+                "City Forest Credits",
+                "Climate Action Reserve (CAR)",
+                "Costa Rica National Registry",
+                "Covalent",
+                "Credible Carbon",
+                "Cultivo",
+                "ECO Natural Forest Standard",
+                "EcoRegistry",
+                "Ecosystem Restoration Standard",
+                "Global Carbon Council",
+                "Gold Standard",
+                "Inclusive Carbon Standard",
+                "International Carbon Registry",
+                "Isometric",
+                "IUCN UK Peatland Programme",
+                "Joint Crediting Mechanism",
+                "Mexico National Registry",
+                "MoorFutures",
+                "Open Earth Foundation",
+                "PACM",
+                "Pakistan National Registry",
+                "Plan Vivo",
+                "Puro.earth",
+                "Riverse",
+                "Royal Kingdom of Bhutan",
+                "RUN Carbon Crediting Program",
+                "Singapore National Registry",
+                "SOCIAL CARBON Registry",
+                "Sweden National Registry",
+                "Switzerland National Registry",
+                "Trusted Carbon",
+                "Verra",
+                "Woodland Carbon Code"
+              ],
               "x-cdop-field-id": 386,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
@@ -8964,7 +9010,7 @@
               "x-cdop-mutability": "immutable",
               "x-cdop-public-private": "public",
               "x-cdop-schema": "CDOP",
-              "x-cdop-field-path": "methodology.details.crediting_programme"
+              "x-cdop-field-path": "methodology.details.crediting_program"
             },
             "methodology_code": {
               "type": "string",
@@ -8980,7 +9026,7 @@
             }
           },
           "required": [
-            "crediting_programme"
+            "crediting_program"
           ]
         },
         "methodology_id": {
