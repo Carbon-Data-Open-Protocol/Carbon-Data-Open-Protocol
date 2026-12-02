@@ -1,45 +1,35 @@
 {
   "crediting_program": {
+    "project_id": "VCS-4721",
     "crediting_program": [
       {
         "crediting_program_name": "Verra",
+        "crediting_program_id": "CP-VERRA",
         "is_current": true
       }
-    ],
+    ]
+  },
+  "standard": {
+    "project_id": "VCS-4721",
     "standard": [
       {
         "standard_name": "Verified Carbon Standard (VCS)",
         "is_current": true
       }
     ],
-    "initial_standard_version": "4.0",
-    "current_standard_version": "4.5"
-  },
-  "methodology": {
-    "versions": [
+    "version": [
       {
-        "methodology": "VCS - VM0033",
-        "version": "2.1",
-        "is_current": true,
-        "document": "https://verra.org/methodologies/vm0033-methodology-for-tidal-wetland-and-seagrass-restoration-v2-1/"
+        "initial_standard_version": "4.0",
+        "current_standard_version": "4.5"
       }
     ]
   },
   "project": {
     "project_name": "Mida Creek Mangrove Restoration Project",
-    "project_id_type": "current registry project id",
     "project_id": "VCS-4721",
     "project_description": "The Mida Creek Mangrove Restoration Project restores and protects approximately 1,200 hectares of degraded mangrove ecosystems along the Kenyan coast. Activities include active replanting of native mangrove species, removal of invasive vegetation, and community-based monitoring. The project generates carbon credits through sequestration and avoidance of further degradation, while delivering co-benefits including biodiversity habitat, coastal protection, and livelihood support for local fishing communities.",
     "project_design_document_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
-    "status": [
-      {
-        "project_status": "Registered",
-        "project_status_reason": "Project completed registry review and was approved.",
-        "is_current": true
-      }
-    ],
-    "project_registration_date": "2023-06-01",
-    "project_list_date": "2022-11-15",
+    "program_type": "Standalone project",
     "mitigation": [
       {
         "mitigation_type": "Removal - nature",
@@ -48,6 +38,20 @@
       }
     ],
     "current_registry_project_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
+    "status": [
+      {
+        "project_status": "Listed",
+        "project_status_reason": "Project listed on the registry for public comment.",
+        "is_current": false
+      },
+      {
+        "project_status": "Registered",
+        "project_status_reason": "Project completed registry review and was approved.",
+        "is_current": true
+      }
+    ],
+    "project_registration_date": "2023-06-01",
+    "project_list_date": "2022-11-15",
     "documents": [
       {
         "other_project_documentation_type": "project monitoring report",
@@ -56,6 +60,7 @@
     ]
   },
   "project_stakeholder": {
+    "project_id": "VCS-4721",
     "project_developer_name": "Blue Carbon Kenya Ltd",
     "project_developer_website": "https://bluecarbon.example.ke",
     "project_developer_email": "projects@bluecarbon.example.ke",
@@ -72,13 +77,5 @@
         "project_stakeholder_website": "https://coastalecology.example.com"
       }
     ]
-  },
-  "registry": {
-    "current_registry": "Verra"
-  },
-  "validation": {
-    "validation_body_name": "SCS Global Services",
-    "validation_date": "2023-05-10",
-    "validation_report": "https://registry.verra.org/app/projectDetail/VCS/4721/validation"
   }
 }

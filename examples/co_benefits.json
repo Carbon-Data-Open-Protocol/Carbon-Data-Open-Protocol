@@ -1,5 +1,6 @@
 {
   "cobenefits": {
+    "project_id": "VCS-4721",
     "sdgs_the_project_plans_to_contribute_to": [
       "SDG 1: No Poverty",
       "SDG 5: Gender Equality",
@@ -24,7 +25,7 @@
         "unit_description": "Area of degraded mangrove habitat restored and maintained under active project management",
         "unit_type": "Area",
         "unit_symbol": "ha",
-        "unit_monitoring_frequency": "Other",
+        "unit_monitoring_frequency": "Semi-annually",
         "baseline_value": "0 hectares under project-led restoration at the project start date",
         "target_value": "1,200 hectares restored and maintained by the end of project year 10",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_baseline_ecological_assessment.pdf"
@@ -35,8 +36,8 @@
         "overview_of_the_projects_approach_to_track_and_quantify": "Establish fixed shoreline transects and erosion pins, combine field measurements with drone imagery, and confirm protected shoreline segments through annual community hazard-mapping exercises.",
         "indicator_id": "CB-RES-01",
         "unit_description": "Length of shoreline with restored mangrove cover providing enhanced natural protection",
-        "unit_type": "Value",
-        "unit_symbol": "#",
+        "unit_type": "Length",
+        "unit_symbol": "km",
         "unit_monitoring_frequency": "Annually",
         "baseline_value": "0 km classified as enhanced by project intervention",
         "target_value": "18 km of shoreline with enhanced mangrove-based protection by project year 10",
@@ -50,7 +51,7 @@
         "unit_description": "Number of local residents receiving paid project employment or project-funded contracts during a reporting year",
         "unit_type": "Count",
         "unit_symbol": "#",
-        "unit_monitoring_frequency": "Other",
+        "unit_monitoring_frequency": "Annually",
         "baseline_value": "0 local residents receiving project-funded employment before implementation",
         "target_value": "At least 180 unique local residents receiving paid work or contracts annually by project year 5",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_household_livelihoods_baseline.pdf"
@@ -62,8 +63,8 @@
         "indicator_id": "CB-GEN-01",
         "unit_description": "Change in the share of paid project roles held by women compared with the baseline share",
         "unit_type": "Change",
-        "unit_symbol": "%",
-        "unit_monitoring_frequency": "Other",
+        "unit_symbol": "Δ",
+        "unit_monitoring_frequency": "Quarterly",
         "baseline_value": "22% of comparable paid conservation roles held by women in the baseline survey",
         "target_value": "+23 percentage points, equivalent to women holding at least 45% of paid project roles by project year 5",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_gender_and_employment_baseline.pdf"
@@ -76,7 +77,7 @@
         "unit_description": "Number of unique community members receiving a documented monetary or in-kind project benefit during the reporting year",
         "unit_type": "Count",
         "unit_symbol": "#",
-        "unit_monitoring_frequency": "Other",
+        "unit_monitoring_frequency": "Annually",
         "baseline_value": "0 community members receiving project-generated benefits before implementation",
         "target_value": "640 unique community members receiving documented benefits annually by project year 5",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_fpic_and_benefit_sharing_plan.pdf"
