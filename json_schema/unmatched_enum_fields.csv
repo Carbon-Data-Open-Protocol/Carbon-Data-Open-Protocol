@@ -1,2 +1,5 @@
 associated_entity,field_name
-project,activity_type
+project_registry_history,registry_name
+registry,registry_name
+methodology,methodology_name
+methodology,crediting_programme

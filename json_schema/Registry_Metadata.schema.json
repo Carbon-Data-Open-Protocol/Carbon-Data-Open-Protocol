@@ -1,0 +1,299 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Registry_Metadata.schema.json",
+  "title": "Registry_Metadata",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "project_registry_history": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
+          "x-cdop-field-id": 242,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_registry_history.project_id",
+          "x-cdop-references": "project.project_id"
+        },
+        "last_updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Timestamp of the last modification of the source registry record for this project (not of the CDOP payload). Intended to be usable as a synchronisation watermark for incremental (delta) exports.",
+          "x-cdop-field-id": 243,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_registry_history.last_updated_at"
+        },
+        "registrations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "registry_id": {
+                "type": "string",
+                "description": "Identifier of the registry on which the project is / was registered, taken from the CDOP registry list. References registry.registry_identifier. Unique across CDOP.",
+                "x-cdop-field-id": 244,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_id"
+              },
+              "registry_name": {
+                "type": "string",
+                "description": "Name of the registry on which the project is / was registered, from the CDOP controlled registry list.",
+                "x-cdop-field-id": 245,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_name"
+              },
+              "registry_project_id": {
+                "type": "string",
+                "description": "Identifier assigned to the project by this registry (e.g. \"VCS-1234\"). Unique within the registry identified by registry_identifier.",
+                "x-cdop-field-id": 246,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_project_id"
+              },
+              "registry_project_link": {
+                "type": "string",
+                "description": "URL of the project's public page on this registry (deep link to the project record, not the registry homepage).",
+                "x-cdop-field-id": 247,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_project_link"
+              },
+              "registration_date": {
+                "type": "string",
+                "format": "date",
+                "description": "Date on which the project was registered on this registry (effective start date of this registration). The earliest registration_date across registrations[] is the original registration.",
+                "x-cdop-field-id": 248,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registration_date"
+              },
+              "registry_exit_date": {
+                "type": "string",
+                "format": "date",
+                "description": "Date on which the project left this registry (transfer out, withdrawal or rejection). Empty while the registration is active.",
+                "x-cdop-field-id": 249,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_exit_date"
+              },
+              "is_current": {
+                "type": "boolean",
+                "description": "True for the registry that currently holds the project; False for previous registrations.",
+                "x-cdop-field-id": 250,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].is_current"
+              },
+              "crediting_program_id": {
+                "type": "string",
+                "description": "Identifier of the crediting program under which the project is / was registered on this registry. crediting_program.crediting_program[].crediting_program_id",
+                "x-cdop-field-id": 254,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].crediting_program_id",
+                "x-cdop-references": "crediting_program.crediting_program[].crediting_program_id"
+              },
+              "registry_account_id": {
+                "type": "string",
+                "description": "Identifier of the registry account (e.g. project developer / proponent account) that holds the project on this registry.",
+                "x-cdop-field-id": 255,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_account_id"
+              },
+              "registry_account_name": {
+                "type": "string",
+                "description": "Name of the registry account holder for the project on this registry.",
+                "x-cdop-field-id": 256,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_account_name"
+              }
+            },
+            "required": [
+              "crediting_program_id",
+              "is_current",
+              "registration_date",
+              "registry_id",
+              "registry_name",
+              "registry_project_id",
+              "registry_project_link"
+            ]
+          }
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "registration_status": {
+                "type": "string",
+                "description": "Status of the project on this registry. Registries map their internal workflow states into this short normalised list.",
+                "enum": [
+                  "Listed",
+                  "Registered",
+                  "Transferred out",
+                  "Withdrawn",
+                  "Rejected"
+                ],
+                "x-cdop-field-id": 251,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.status[].registration_status"
+              },
+              "status_reason": {
+                "type": "string",
+                "description": "Reason for a transfer, withdrawal or rejection on this registry.",
+                "x-cdop-field-id": 252,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.status[].status_reason"
+              },
+              "is_current": {
+                "type": "boolean",
+                "description": "False for previous statuses, True for the current status.",
+                "x-cdop-field-id": 253,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_registry_history.status[].is_current"
+              }
+            },
+            "required": []
+          }
+        }
+      },
+      "required": []
+    },
+    "registry": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "registry_id": {
+          "type": "string",
+          "description": "Unique identifier of the registry organisation / system in the CDOP registry list.",
+          "x-cdop-field-id": 257,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "registry.registry_id"
+        },
+        "registry_name": {
+          "type": "string",
+          "description": "Official name of the registry organisation / system.",
+          "x-cdop-field-id": 258,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "registry.registry_name"
+        },
+        "registry_website": {
+          "type": "string",
+          "description": "Homepage URL of the registry organisation (as opposed to registry_project_link, the project's page).",
+          "x-cdop-field-id": 259,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "registry.registry_website"
+        },
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
+          "x-cdop-field-id": 260,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "registry.project_id",
+          "x-cdop-references": "project.project_id"
+        }
+      },
+      "required": [
+        "registry_id",
+        "registry_name"
+      ]
+    }
+  },
+  "required": [
+    "project_registry_history",
+    "registry"
+  ]
+}

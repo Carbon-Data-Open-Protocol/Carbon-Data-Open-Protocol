@@ -1,0 +1,420 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Methodology_Metadata.schema.json",
+  "title": "Methodology_Metadata",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "methodology": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 383,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "methodology.project_id",
+          "x-cdop-references": "project.project_id"
+        },
+        "details": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "methodology_name": {
+              "type": "string",
+              "description": "The methodology that the project is following.",
+              "x-cdop-field-id": 384,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "1..1",
+              "x-cdop-data-source": "project developer",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology.details.methodology_name"
+            },
+            "crediting_programme": {
+              "type": "string",
+              "description": "The programme that publishes and maintains the methodology, e.g. Verra, Gold Standard, CAR, ACR, Puro.",
+              "x-cdop-field-id": 386,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "1..1",
+              "x-cdop-data-source": "project developer",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology.details.crediting_programme"
+            },
+            "methodology_code": {
+              "type": "string",
+              "description": "The methodology's published code, e.g. VM0007. Optional because some programmes do not issue codes.",
+              "x-cdop-field-id": 387,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "0..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology.details.methodology_code"
+            }
+          },
+          "required": [
+            "crediting_programme"
+          ]
+        },
+        "methodology_id": {
+          "type": "string",
+          "description": "The ID of a project's chosen methodology/ies",
+          "x-cdop-field-id": 385,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "methodology.methodology_id"
+        }
+      },
+      "required": []
+    },
+    "methodology_version": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 388,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "methodology_version.project_id",
+          "x-cdop-references": "project.project_id"
+        },
+        "methodology_version_id": {
+          "type": "string",
+          "description": "Unique key for this version of the methodology.",
+          "x-cdop-field-id": 389,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "carbon crediting program",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "methodology_version.methodology_version_id"
+        },
+        "methodology_id": {
+          "type": "string",
+          "description": "The methodology this version belongs to.",
+          "x-cdop-field-id": 390,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "carbon crediting program",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "methodology_version.methodology_id",
+          "x-cdop-references": "methodology.methodology_id"
+        },
+        "details": {
+          "type": "object",
+          "additionalProperties": true,
+          "properties": {
+            "version_label": {
+              "type": "string",
+              "description": "The version as published, e.g. '1.6' or '2024.1'.",
+              "x-cdop-field-id": 391,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "1..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology_version.details.version_label"
+            },
+            "version_publication_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date this version was published.",
+              "x-cdop-field-id": 395,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "0..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology_version.details.version_publication_date"
+            },
+            "version_effective_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date this version came into force.",
+              "x-cdop-field-id": 396,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "0..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology_version.details.version_effective_date"
+            },
+            "version_retirement_date": {
+              "type": "string",
+              "format": "date",
+              "description": "Date this version was withdrawn. Blank if still available.",
+              "x-cdop-field-id": 397,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "0..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "immutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology_version.details.version_retirement_date"
+            },
+            "version_document_url": {
+              "type": "string",
+              "description": "Link to the published document for this version.",
+              "x-cdop-field-id": 398,
+              "x-cdop-pre-issuance-inclusion": "yes",
+              "x-cdop-cardinality": "0..1",
+              "x-cdop-data-source": "carbon crediting program",
+              "x-cdop-mutability": "mutable",
+              "x-cdop-public-private": "public",
+              "x-cdop-schema": "CDOP",
+              "x-cdop-field-path": "methodology_version.details.version_document_url"
+            }
+          },
+          "required": [
+            "version_label"
+          ]
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "methodology_version_use_status": {
+                "type": "string",
+                "description": "State of this version: draft / approved / in force / superseded / withdrawn.",
+                "enum": [
+                  "Draft",
+                  "Approved",
+                  "In force",
+                  "Superseded",
+                  "Withdrawn"
+                ],
+                "x-cdop-field-id": 392,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "carbon crediting program",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "methodology_version.status[].methodology_version_use_status"
+              },
+              "methodology_version_use_status_reason": {
+                "type": "string",
+                "description": "The reason for the change in version status. Options: New version released / Methodology retired / Grace period ended.",
+                "enum": [
+                  "New version released",
+                  "Methodology retired",
+                  "Grace period ended"
+                ],
+                "x-cdop-field-id": 393,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "carbon crediting program",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "methodology_version.status[].methodology_version_use_status_reason"
+              },
+              "is_current": {
+                "type": "boolean",
+                "description": "False for previous statuses, True for the current status.",
+                "x-cdop-field-id": 394,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "carbon crediting program",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "methodology_version.status[].is_current"
+              }
+            },
+            "required": [
+              "is_current",
+              "methodology_version_use_status"
+            ]
+          }
+        }
+      },
+      "required": [
+        "methodology_id",
+        "methodology_version_id"
+      ]
+    },
+    "project_methodology_history": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 399,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.project_id",
+          "x-cdop-references": "project.project_id"
+        },
+        "project_methodology_history_id": {
+          "type": "string",
+          "description": "Unique key for this row.",
+          "x-cdop-field-id": 400,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.project_methodology_history_id"
+        },
+        "methodology_id": {
+          "type": "string",
+          "description": "The methodology used in this period.",
+          "x-cdop-field-id": 401,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.methodology_id",
+          "x-cdop-references": "methodology.methodology_id"
+        },
+        "methodology_version_id": {
+          "type": "string",
+          "description": "The version used. Blank where a methodology is expected but no version chosen yet.",
+          "x-cdop-field-id": 402,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.methodology_version_id",
+          "x-cdop-references": "methodology_version.methodology_version_id"
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
+              "use_status": {
+                "type": "string",
+                "description": "State of this use: expected / validated / active / superseded.",
+                "enum": [
+                  "Expected",
+                  "Validated",
+                  "Active",
+                  "Superseded"
+                ],
+                "x-cdop-field-id": 403,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_methodology_history.status[].use_status"
+              },
+              "use_status_reason": {
+                "type": "string",
+                "description": "The reason for the change in use status. Options: Program update / Methodology retired / Project design change / VVB requirement.",
+                "enum": [
+                  "Program update",
+                  "Methodology retired",
+                  "Project design change",
+                  "VVB requirement"
+                ],
+                "x-cdop-field-id": 404,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_methodology_history.status[].use_status_reason"
+              },
+              "is_current": {
+                "type": "boolean",
+                "description": "False for previous statuses, True for the current status.",
+                "x-cdop-field-id": 405,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "project_methodology_history.status[].is_current"
+              }
+            },
+            "required": [
+              "is_current",
+              "use_status"
+            ]
+          }
+        },
+        "use_start_date": {
+          "type": "string",
+          "format": "date",
+          "description": "When this methodology version came into use for this project.",
+          "x-cdop-field-id": 406,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.use_start_date"
+        },
+        "use_end_date": {
+          "type": "string",
+          "format": "date",
+          "description": "When it stopped being used. Blank if still in use.",
+          "x-cdop-field-id": 407,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "project_methodology_history.use_end_date"
+        }
+      },
+      "required": [
+        "methodology_id",
+        "project_methodology_history_id"
+      ]
+    }
+  },
+  "required": [
+    "methodology",
+    "methodology_version",
+    "project_methodology_history"
+  ]
+}

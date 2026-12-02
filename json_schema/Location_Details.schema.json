@@ -2162,6 +2162,19 @@
             },
             "required": []
           }
+        },
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 44,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "Immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "facility.project_id",
+          "x-cdop-references": "project.project_id"
         }
       },
       "required": []
@@ -2342,6 +2355,19 @@
               "validity_start_date"
             ]
           }
+        },
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 45,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "Immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "geolocation_file.project_id",
+          "x-cdop-references": "project.project_id"
         }
       },
       "required": []
