@@ -1,0 +1,49 @@
+{
+  "project": {
+    "verification": [
+      {
+        "verification_id": "VER-VCS-4721-2023",
+        "verification_vvb_id": [
+          "VVB-SCS-GLOBAL"
+        ],
+        "verification_claim_type": "Carbon removal",
+        "verification_description": "First verification of carbon removals from mangrove restoration for the 2023 monitoring period, including a site visit from 2024-02-05 to 2024-02-12.",
+        "verification_reporting_period_start": "2023-01-01",
+        "verification_reporting_period_end": "2023-12-31",
+        "verification_date": "2024-04-18",
+        "verified_quantity": 71200,
+        "verification_quantity_uom": "tCO2e (Metric tonnes of CO2 equivalent)",
+        "verification_applied_standard": "Verified Carbon Standard (VCS) v4.5",
+        "verification_applied_methodology_protocol": "VM0033 v2.1",
+        "verification_report_url": [
+          "https://registry.verra.org/app/projectDetail/VCS/4721/verification/2024"
+        ],
+        "verification_credential_issuer_id": "did:example:vvb-scs-global",
+        "verification_cryptographic_proof_type": "Ed25519Signature2020",
+        "verification_digital_signature_payload": "z3FXQjecWufY46yg5abdVZsXqLhxhueuSoZgNSARiKBk9czhSePTFehP8c3PGfb6a22gkfUKods5D2UAUL5n2Brbx (illustrative placeholder, not a real signature)",
+        "verification_leakage_risk_mitigation": true,
+        "verification_leakage_risk_mitigation_strategy": "Alternative fuelwood woodlots and fishing livelihood support reduce pressure to harvest mangroves outside the project area.",
+        "verification_leakage_deduction_quantity": 0,
+        "verification_uncertainty_deduction_margin": 0,
+        "verification_buffer_pool_deduction_quantity": 18900,
+        "status": [
+          {
+            "verification_audit_checkpoint_status": "Pending review (Audit currently in progress)",
+            "verification_audit_checkpoint_status_reason": "Verification started after submission of the 2023 monitoring report.",
+            "is_current": false
+          },
+          {
+            "verification_audit_checkpoint_status": "Requires corrective action (On hold pending CAR resolution)",
+            "verification_audit_checkpoint_status_reason": "Two corrective action requests raised after the site visit on sample plot data (illustrative).",
+            "is_current": false
+          },
+          {
+            "verification_audit_checkpoint_status": "Pass (Fully compliant with zero reserves)",
+            "verification_audit_checkpoint_status_reason": "All findings closed before the final verification report.",
+            "is_current": true
+          }
+        ]
+      }
+    ]
+  }
+}

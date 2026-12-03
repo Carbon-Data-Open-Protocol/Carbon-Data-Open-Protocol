@@ -1,8 +1,7 @@
 {
-  "project": {
-    "current_registry_project_id": "VCS-4721"
-  },
   "unit": {
+    "project_id": "VCS-4721",
+    "registry_project_id": "VCS-4721",
     "descriptor": [
       {
         "metric": "tCO2e",

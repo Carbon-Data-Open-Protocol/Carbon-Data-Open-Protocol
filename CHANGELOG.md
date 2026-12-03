@@ -12,6 +12,18 @@ The `x-cdop-references` annotation on key fields.
 When the `associated_entity` of a field is not the first segment of its field path, the field is a key to that entity.
 The annotation gives the field path of the referenced field, for example `issuance.project_id` references `project.project_id`.
 
+An example for Additionality: `examples/additionality.json`.
+
+An example for Methodology Metadata: `examples/methodology_metadata.json`.
+
+An example for Registry Metadata: `examples/registry_metadata.json`.
+
+An example for Validation Metadata: `examples/validation_metadata.json`.
+
+An example for Verification Metadata: `examples/verification_metadata.json`.
+
+An example for VVB: `examples/vvb.json`.
+
 ## [2.1.0] - 2026-11-05
 
 The first release that uses this release process.

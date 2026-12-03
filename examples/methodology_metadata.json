@@ -1,0 +1,51 @@
+{
+  "methodology": {
+    "project_id": "VCS-4721",
+    "methodology_id": "METH-VM0033",
+    "details": {
+      "methodology_name": "VCS - VM0033",
+      "crediting_program": "Verra",
+      "methodology_code": "VM0033"
+    }
+  },
+  "methodology_version": {
+    "project_id": "VCS-4721",
+    "methodology_version_id": "METH-VM0033-V2.1",
+    "methodology_id": "METH-VM0033",
+    "details": {
+      "version_label": "2.1",
+      "version_document_url": "https://verra.org/methodologies/vm0033-methodology-for-tidal-wetland-and-seagrass-restoration-v2-1/"
+    },
+    "status": [
+      {
+        "methodology_version_use_status": "Approved",
+        "is_current": false
+      },
+      {
+        "methodology_version_use_status": "In force",
+        "is_current": true
+      }
+    ]
+  },
+  "project_methodology_history": {
+    "project_id": "VCS-4721",
+    "project_methodology_history_id": "PMH-VCS-4721-1",
+    "methodology_id": "METH-VM0033",
+    "methodology_version_id": "METH-VM0033-V2.1",
+    "status": [
+      {
+        "use_status": "Expected",
+        "is_current": false
+      },
+      {
+        "use_status": "Validated",
+        "is_current": false
+      },
+      {
+        "use_status": "Active",
+        "is_current": true
+      }
+    ],
+    "use_start_date": "2023-01-01"
+  }
+}

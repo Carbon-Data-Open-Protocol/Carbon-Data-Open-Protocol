@@ -90,24 +90,29 @@
     "project_risk": "{\"project_risks\":{\"natural risks\":{\"wildfire_risk\":{\"description\":\"Risk of mangrove biomass loss from wildfire or smouldering combustion during prolonged drought, particularly in drier landward zones and adjacent coastal vegetation, during the crediting period.\",\"Likelihood_score\":0.25,\"impact_score\":0.7,\"risk_rating\":\"Medium\",\"mitigation_measures\":\"Maintain low fuel loads around nurseries and access routes, establish fire breaks in the landward buffer, prohibit uncontrolled burning, and maintain local fire response agreements with community patrols and county authorities.\",\"data_source\":\"Project Design Document, Section 5.2\",\"risk_specific_factors\":{\"historical_fire_frequency\":\"Low to moderate in adjacent coastal scrub, with episodic elevation during severe drought\",\"vegetation_type\":\"Tidal mangrove species with a drier landward fringe and adjacent coastal scrub\",\"climatic_conditions\":\"Seasonal droughts, high temperatures, and occasional drying of organic debris\"}},\"pest_and_disease_risk\":{\"description\":\"Risk of carbon reversal or reduced sequestration caused by pest infestation, fungal disease, or nursery-borne pathogens affecting restored mangrove stands.\",\"Likelihood_score\":0.15,\"impact_score\":0.4,\"risk_rating\":\"Low\",\"mitigation_measures\":\"Use a diverse mix of native mangrove species, screen nursery stock for disease, conduct ongoing ecological monitoring, and undertake targeted removal and replacement planting where impacts exceed intervention thresholds.\",\"data_source\":\"Project Design Document, Section 5.3\"}},\"political risks\":{\"host_country_A6_participation\":{\"description\":\"Risk that Kenya withdraws from or materially changes Article 6 participation or authorization arrangements relevant to any correspondingly adjusted units from the project during the crediting period.\",\"Likelihood_score\":0.1,\"impact_score\":0.9,\"risk_rating\":\"Medium\",\"mitigation_measures\":\"Maintain engagement with Kenya's national climate authorities, align project activities with the national climate strategy and coastal ecosystem priorities, and retain a Verra voluntary-market issuance pathway for units not authorized for Article 6 use.\",\"data_source\":\"Project Design Document, Section 8.1\"}},\"business risks\":{\"developer_financial_robustness\":{\"description\":\"Risk that the project developer faces financial instability that disrupts long-term mangrove monitoring, community patrols, nursery operations, replanting, or verification activities.\",\"Likelihood_score\":0.1,\"impact_score\":0.9,\"risk_rating\":\"Medium\",\"mitigation_measures\":\"Conduct periodic financial audits, maintain restricted reserve funds for core permanence activities, diversify carbon credit buyers and conservation funding, and phase non-essential expansion according to secured finance.\",\"data_source\":\"Project Design Document, Section 6.2\"}},\"legal risks\":{\"land_use_change_risk\":{\"description\":\"Risk that restored mangrove areas, adjacent conservation zones, or landward migration space are converted to aquaculture, settlement, tourism infrastructure, or another non-conservation use before the end of the permanence period.\",\"Likelihood_score\":0.1,\"impact_score\":0.9,\"risk_rating\":\"Medium\",\"mitigation_measures\":\"Maintain long-term land tenure and conservation agreements, document community and Kenya Forest Service rights and responsibilities, preserve mapped project boundaries, and review land-use pressures during annual monitoring.\",\"data_source\":\"Project Design Document, Section 4.1\"}},\"performance risks\":{\"technical_project_risk\":{\"description\":\"Risk that nursery failure, inappropriate species-to-site matching, altered tidal hydrology, monitoring equipment failure, or MRV data gaps reduce mangrove restoration performance or the reliability of quantified removals.\",\"Likelihood_score\":0.1,\"impact_score\":0.9,\"risk_rating\":\"Medium\",\"mitigation_measures\":\"Apply regular ecological monitoring and maintenance, use adaptive planting based on salinity and elevation conditions, maintain backup monitoring records and equipment, and conduct periodic technical and data-quality audits.\",\"data_source\":\"Project Design Document, Section 6.7\"}}}}",
     "financing_options": [
       "forward_purchase",
-      "grant"
+      "offtake_agreement",
+      "grant",
+      "debt_financing",
+      "revenue_share"
     ],
     "costs_and_revenue": [
       {
-        "expected_initial_costs": 1450000.0,
-        "expected_annual_costs": 310000.0,
-        "expected_annual_revenue": 925000.0
+        "expected_initial_costs": 4800000,
+        "expected_annual_costs": 720000,
+        "expected_annual_revenue": 1132320.0
       }
     ],
     "declaring_entity_name": "Blue Carbon Kenya Ltd",
     "community_benefit_mechanism_type": [
       "revenue_share",
-      "employment"
+      "employment",
+      "trust_fund",
+      "in_kind"
     ],
     "funding": [
       {
-        "project_total_funding_required": 3200000.0,
-        "project_total_funding_secured": 2775000.0
+        "project_total_funding_required": 8400000,
+        "project_total_funding_secured": 5650000
       }
     ],
     "accreditation": [
@@ -152,7 +157,36 @@
         "validation_report_link": "https://registry.verra.org/app/projectDetail/VCS/4721/validation",
         "validation_report_summary": "The validation body confirmed that the project design document meets the requirements of the VCS Program and VM0033, with no open findings.",
         "validation_report_version": "1.0",
+        "validation_stage_description": "The 30-day public comment period was held in November 2022, when the project was listed. The validation body then carried out a desk review of the project design document, an on-site audit with community interviews from 2023-03-06 to 2023-03-10 (illustrative dates), and resolution of four findings before issuing the final validation report on 2023-05-10.",
+        "validation_stage_document_link": "https://example.org/docs/mida_creek/hypothetical_validation_plan.pdf",
+        "lca": [
+          {
+            "lca_completed": false,
+            "lca_emissions_quantification": false,
+            "lca_system_boundary_overview": "No life-cycle assessment was carried out. VM0033 quantifies removals from changes in biomass and soil carbon and does not require one."
+          }
+        ],
         "status": [
+          {
+            "validation_status": "Not started",
+            "validation_status_reason": "Validation requested on 2022-12-01 and scheduled for 2023-02-01.",
+            "is_current": false
+          },
+          {
+            "validation_status": "Desk review",
+            "validation_status_reason": "Desk review of the project design document started on 2023-02-01.",
+            "is_current": false
+          },
+          {
+            "validation_status": "On-site audits and interviews",
+            "validation_status_reason": "Site visit and community interviews carried out.",
+            "is_current": false
+          },
+          {
+            "validation_status": "Resolution of findings",
+            "validation_status_reason": "Four findings raised; the project developer responded with a revised project design document.",
+            "is_current": false
+          },
           {
             "validation_status": "Completed",
             "validation_status_reason": "Final validation report issued on 2023-05-10.",
@@ -180,11 +214,24 @@
           "https://registry.verra.org/app/projectDetail/VCS/4721/verification/2024"
         ],
         "verification_credential_issuer_id": "did:example:vvb-scs-global",
+        "verification_cryptographic_proof_type": "Ed25519Signature2020",
+        "verification_digital_signature_payload": "z3FXQjecWufY46yg5abdVZsXqLhxhueuSoZgNSARiKBk9czhSePTFehP8c3PGfb6a22gkfUKods5D2UAUL5n2Brbx (illustrative placeholder, not a real signature)",
         "verification_leakage_risk_mitigation": true,
         "verification_leakage_risk_mitigation_strategy": "Alternative fuelwood woodlots and fishing livelihood support reduce pressure to harvest mangroves outside the project area.",
         "verification_leakage_deduction_quantity": 0,
+        "verification_uncertainty_deduction_margin": 0,
         "verification_buffer_pool_deduction_quantity": 18900,
         "status": [
+          {
+            "verification_audit_checkpoint_status": "Pending review (Audit currently in progress)",
+            "verification_audit_checkpoint_status_reason": "Verification started after submission of the 2023 monitoring report.",
+            "is_current": false
+          },
+          {
+            "verification_audit_checkpoint_status": "Requires corrective action (On hold pending CAR resolution)",
+            "verification_audit_checkpoint_status_reason": "Two corrective action requests raised after the site visit on sample plot data (illustrative).",
+            "is_current": false
+          },
           {
             "verification_audit_checkpoint_status": "Pass (Fully compliant with zero reserves)",
             "verification_audit_checkpoint_status_reason": "All findings closed before the final verification report.",
@@ -242,12 +289,12 @@
         "organization_url": "https://bluecarbon.example.ke/about"
       }
     ],
-    "expected_community_proceeds": 832500.0,
+    "expected_community_proceeds": 20.0,
     "counterparty": [
       {
-        "agreement_counterparty_name": "Acme Corporation",
-        "agreement_counterparty_role": "offtaker",
-        "agreement_counterparty_sector": "C20 - Manufacture of chemicals and chemical products"
+        "agreement_counterparty_sector": "L64 - Financial service activities, except insurance and pension funding",
+        "agreement_counterparty_name": "Coastal Resilience Buyers Ltd (hypothetical LEI: 549300MIDA0000000001)",
+        "agreement_counterparty_role": "offtaker"
       }
     ]
   },
@@ -330,6 +377,10 @@
     },
     "status": [
       {
+        "methodology_version_use_status": "Approved",
+        "is_current": false
+      },
+      {
         "methodology_version_use_status": "In force",
         "is_current": true
       }
@@ -341,6 +392,14 @@
     "methodology_id": "METH-VM0033",
     "methodology_version_id": "METH-VM0033-V2.1",
     "status": [
+      {
+        "use_status": "Expected",
+        "is_current": false
+      },
+      {
+        "use_status": "Validated",
+        "is_current": false
+      },
       {
         "use_status": "Active",
         "is_current": true
@@ -401,21 +460,51 @@
     "project_id": "VCS-4721",
     "status": [
       {
+        "project_status": "In progress",
+        "project_status_reason": "Additionality demonstration submitted with the draft project design document for validation.",
+        "is_current": false
+      },
+      {
         "project_status": "Passed",
         "project_status_reason": "Additionality demonstration accepted by the validation body during project validation.",
         "is_current": true
       }
     ],
     "general_additionality_approaches_used": "Financial additionality",
-    "general_additionality_approaches_used_explanation": "Mangrove restoration produces no revenue other than carbon credits, so a simple cost analysis was used to show the project is not financially viable without carbon finance.",
+    "general_additionality_approaches_used_explanation": "Mangrove restoration produces no revenue other than carbon credits, so a simple cost analysis was used to show the project is not financially viable without carbon finance. Common practice and regulatory surplus were also assessed as supporting evidence.",
     "general_credits_considered_before_start_date": true,
     "general_prior_consideration_details": "Carbon finance was documented in the developer's board approval and community consultation records in 2021, before the project start date.",
-    "financial_additionality_simple_cost_analysis_details": "Expected initial costs of USD 1.45 million and annual costs of USD 310,000 have no offsetting non-carbon revenue.",
+    "general_prior_consideration_evidence": "https://example.org/docs/mida_creek/hypothetical_2021_board_approval_carbon_finance.pdf",
+    "general_uses_other_standardized_approach": false,
+    "financial_additionality_investment_analysis_approach": "Simple cost analysis",
+    "financial_additionality_low_capex_relative_to_opex": false,
+    "financial_additionality_financial_benchmark_approach": false,
+    "financial_additionality_project_cost_breakdown": "Initial costs of USD 4.8 million: nursery establishment and seedlings, site hydrology works, planting labour, community consultation, baseline surveys, and project design and validation. Annual costs of USD 720,000: community patrols, replanting and maintenance, monitoring and verification, benefit-sharing administration, and project management.",
+    "financial_additionality_project_revenue_breakdown": "No revenue other than carbon credits. Restored mangroves are managed as a conservation area, so no timber, fishery, or tourism income accrues to the project. Grant funding is limited to start-up costs and does not cover annual operations.",
+    "financial_additionality_simple_cost_analysis_details": "Expected initial costs of USD 4.8 million and annual costs of USD 720,000 have no offsetting non-carbon revenue.",
+    "financial_additionality_simple_cost_analysis_documentation": "https://example.org/docs/mida_creek/hypothetical_simple_cost_analysis.xlsx",
     "financial_additionality_direct_result_of_carbon_finance": true,
+    "financial_additionality_carbon_finance_dependency_demonstration": "The financial model shows that the project can only cover its annual costs from expected carbon credit revenue of about USD 1.13 million a year. The forward-purchase agreement prepayment is the main source of finance for the initial costs.",
+    "financial_additionality_sensitivity_analysis": true,
+    "financial_additionality_sensitivity_analysis_results": "With costs reduced by 20%, the project still has no non-carbon revenue to cover them, so the conclusion does not change.",
+    "financial_additionality_sensitivity_analysis_documentation": "https://example.org/docs/mida_creek/hypothetical_sensitivity_analysis.pdf",
+    "financial_additionality_carbon_revenue_decisive_for_barrier": true,
+    "barriers_implementation_barriers": "Financial barriers",
+    "barriers_chosen_barrier_explanation_and_results": "Commercial lenders in Kenya do not finance restoration projects with no product revenue. Carbon credit revenue, through the forward-purchase prepayment, is the only source of finance identified for the project's initial and annual costs.",
+    "barriers_barrier_demonstration": "Letters from two Kenyan commercial banks declining to lend without contracted carbon revenue (hypothetical).",
+    "barriers_alternative_scenario_barrier_details": "The most plausible alternative, continued degradation of the mangrove area through fuelwood and pole harvesting, needs no investment and faces no financial barrier.",
     "common_practice_passes_common_practice_test": true,
     "common_practice_common_practice_test_details": "Large-scale, community-led mangrove restoration is not common practice on the Kenyan coast; fewer than 5% of degraded mangrove areas in Kilifi County are under active restoration.",
+    "common_practice_market_penetration_threshold": "20% of degraded mangrove area in the region under active restoration (illustrative threshold).",
+    "common_practice_common_practice_documentation": "https://example.org/docs/mida_creek/hypothetical_common_practice_analysis.pdf",
+    "common_practice_first_of_kind": false,
+    "counterfactual_scenario_counterfactual_scenarios": "Without the project, the degraded mangrove area would remain open to fuelwood and pole harvesting, with continued loss of mangrove cover and soil carbon.",
+    "counterfactual_scenario_counterfactual_scenario_results": "The baseline scenario is continued degradation, with no restoration of the 1,200 hectares and no removals.",
+    "counterfactual_scenario_counterfactual_scenario_documentation": "https://example.org/docs/mida_creek/hypothetical_baseline_scenario_assessment.pdf",
     "regulatory_additionality_exceeds_legal_requirements": true,
+    "regulatory_additionality_regulatory_additionality_determination_method": "Legal review of Kenyan forestry, environmental, and coastal management laws applying to the project area.",
     "regulatory_additionality_regulatory_surplus_justification": "No Kenyan law or regulation requires restoration of the degraded mangrove areas in the project boundary.",
+    "regulatory_additionality_legal_regulatory_additionality_documentation": "https://example.org/docs/mida_creek/hypothetical_legal_review.pdf",
     "general_additionality_conclusion": "The project is additional: it is not financially viable without carbon finance, is not common practice, and is not required by law."
   },
   "issuance": {
@@ -466,7 +555,7 @@
         "block_end": 449183748
       }
     ],
-    "expected_carbon_credit_price": 18.5,
+    "expected_carbon_credit_price": 21.0,
     "realized_transaction_price": 18.5,
     "unit_level_accreditation_id": "CCP-VCS-4721-2023",
     "accreditation": [
