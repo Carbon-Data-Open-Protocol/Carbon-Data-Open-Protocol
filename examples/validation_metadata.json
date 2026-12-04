@@ -1,0 +1,69 @@
+{
+  "project": {
+    "validation": [
+      {
+        "validation_id": "c4a9e2d7-1b6f-4e83-a05c-7d2f9b8e3a61",
+        "validation_vvb_id": [
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
+        ],
+        "validation_type": "Project validation",
+        "validation_is_planned": false,
+        "date_validation_requested": "2022-12-01",
+        "date_validation_planned": "2023-02-01",
+        "validation_period_start_date": "2023-02-01",
+        "validation_period_end_date": "2023-05-10",
+        "validation_date": "2023-05-10",
+        "date_validation_expiration": "2028-05-09",
+        "current_crediting_period_start_date": "2023-01-01",
+        "current_crediting_period_end_date": "2052-12-31",
+        "current_crediting_period_number": 1,
+        "validation_stages": [
+          "Desk review",
+          "On-site audits and interviews",
+          "Public comment period",
+          "Resolution of findings",
+          "Final validation report issued"
+        ],
+        "validation_report_link": "https://registry.verra.org/app/projectDetail/VCS/4721/validation",
+        "validation_report_summary": "The validation body confirmed that the project design document meets the requirements of the VCS Program and VM0033, with no open findings.",
+        "validation_report_version": "1.0",
+        "validation_stage_description": "The 30-day public comment period was held in November 2022, when the project was listed. The validation body then carried out a desk review of the project design document, an on-site audit with community interviews from 2023-03-06 to 2023-03-10 (illustrative dates), and resolution of four findings before issuing the final validation report on 2023-05-10.",
+        "validation_stage_document_link": "https://example.org/docs/mida_creek/hypothetical_validation_plan.pdf",
+        "lca": [
+          {
+            "lca_completed": false,
+            "lca_emissions_quantification": false,
+            "lca_system_boundary_overview": "No life-cycle assessment was carried out. VM0033 quantifies removals from changes in biomass and soil carbon and does not require one."
+          }
+        ],
+        "status": [
+          {
+            "validation_status": "Not started",
+            "validation_status_reason": "Validation requested on 2022-12-01 and scheduled for 2023-02-01.",
+            "is_current": false
+          },
+          {
+            "validation_status": "Desk review",
+            "validation_status_reason": "Desk review of the project design document started on 2023-02-01.",
+            "is_current": false
+          },
+          {
+            "validation_status": "On-site audits and interviews",
+            "validation_status_reason": "Site visit and community interviews carried out.",
+            "is_current": false
+          },
+          {
+            "validation_status": "Resolution of findings",
+            "validation_status_reason": "Four findings raised; the project developer responded with a revised project design document.",
+            "is_current": false
+          },
+          {
+            "validation_status": "Completed",
+            "validation_status_reason": "Final validation report issued on 2023-05-10.",
+            "is_current": true
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "methodology": {
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
+    "details": {
+      "methodology_name": "VCS - VM0033",
+      "crediting_program": "Verra",
+      "methodology_code": "VM0033"
+    }
+  },
+  "methodology_version": {
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "methodology_version_id": "d94b2c7e-5a18-4f63-a2e9-8c4d1b6f3a05",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
+    "details": {
+      "version_label": "2.1",
+      "version_document_url": "https://verra.org/methodologies/vm0033-methodology-for-tidal-wetland-and-seagrass-restoration-v2-1/"
+    },
+    "status": [
+      {
+        "methodology_version_use_status": "Approved",
+        "is_current": false
+      },
+      {
+        "methodology_version_use_status": "In force",
+        "is_current": true
+      }
+    ]
+  },
+  "project_methodology_history": {
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "project_methodology_history_id": "6b3e9a17-8f2d-4d64-a7c5-1e9b4f8d2c36",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
+    "methodology_version_id": "d94b2c7e-5a18-4f63-a2e9-8c4d1b6f3a05",
+    "status": [
+      {
+        "use_status": "Expected",
+        "is_current": false
+      },
+      {
+        "use_status": "Validated",
+        "is_current": false
+      },
+      {
+        "use_status": "Active",
+        "is_current": true
+      }
+    ],
+    "use_start_date": "2023-01-01"
+  }
+}

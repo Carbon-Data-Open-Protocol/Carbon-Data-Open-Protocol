@@ -1,35 +1,40 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Unit_Description.schema.json",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v3.0.0/json_schema/Unit_Description.schema.json",
   "title": "Unit Description",
   "type": "object",
   "additionalProperties": true,
   "properties": {
-    "project": {
-      "type": "object",
-      "additionalProperties": true,
-      "properties": {
-        "current_registry_project_id": {
-          "type": "string",
-          "description": "Identifier used to track the project in the current registry.",
-          "x-cdop-field-id": 139,
-          "x-cdop-pre-issuance-inclusion": "No",
-          "x-cdop-cardinality": "1..1",
-          "x-cdop-data-source": "Registry",
-          "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "Public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "project.current_registry_project_id"
-        }
-      },
-      "required": [
-        "current_registry_project_id"
-      ]
-    },
     "unit": {
       "type": "object",
       "additionalProperties": true,
       "properties": {
+        "project_id": {
+          "type": "string",
+          "description": "The globally unique identifier for the project. Join key to the Project entity",
+          "x-cdop-field-id": 122,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "unit.project_id",
+          "x-cdop-references": "project.project_id"
+        },
+        "registry_project_id": {
+          "type": "string",
+          "description": "Identifier used to track the project in the current registry.",
+          "x-cdop-field-id": 123,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "registry",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "unit.registry_project_id",
+          "x-cdop-references": "project_registry_history.registrations[].registry_project_id"
+        },
         "descriptor": {
           "type": "array",
           "items": {
@@ -43,12 +48,12 @@
                   "tCO2e",
                   "tCO2"
                 ],
-                "x-cdop-field-id": 140,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 124,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Immutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.descriptor[].metric"
               },
@@ -63,21 +68,24 @@
                   "CER",
                   "CFC",
                   "ACC",
-                  "VER, CER",
                   "Isometric credit",
                   "JCM",
-                  "A6.4 ER, MCU",
                   "PVC",
                   "CORC",
                   "VCU",
-                  "PIU"
+                  "PIU",
+                  "VER",
+                  "A6.4 ER",
+                  "MCU",
+                  "WCU",
+                  "PCU"
                 ],
-                "x-cdop-field-id": 149,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 133,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Immutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.descriptor[].type"
               }
@@ -91,11 +99,12 @@
         "owner_account_id": {
           "type": "string",
           "description": "identifier for the owner of the unit",
-          "x-cdop-field-id": 141,
-          "x-cdop-pre-issuance-inclusion": "No",
+          "x-cdop-field-id": 125,
+          "x-cdop-pre-issuance-inclusion": "no",
           "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "project developer",
           "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "Private",
+          "x-cdop-public-private": "private",
           "x-cdop-schema": "CDOP",
           "x-cdop-field-path": "unit.owner_account_id"
         },
@@ -108,22 +117,24 @@
               "retirement_beneficiary": {
                 "type": "string",
                 "description": "Entity name on behalf of which the retirement occurred",
-                "x-cdop-field-id": 142,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 126,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.retirement[].retirement_beneficiary"
               },
               "retirement_detail": {
                 "type": "string",
                 "description": "Additional context describing the retirements",
-                "x-cdop-field-id": 143,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 127,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.retirement[].retirement_detail"
               }
@@ -140,22 +151,24 @@
               "serial_number": {
                 "type": "string",
                 "description": "Serial number of the unit",
-                "x-cdop-field-id": 144,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 128,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-mutability": "Immutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.reference[].serial_number"
               },
               "source_serial_number": {
                 "type": "string",
                 "description": "Identifier used to track the unit to the original issuance it was part of.",
-                "x-cdop-field-id": 145,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 129,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-mutability": "Immutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.reference[].source_serial_number"
               }
@@ -180,43 +193,45 @@
                   "Cancelled",
                   "On Hold",
                   "Pending Transfer",
-                  "Accepted Pending Payment",
-                  "Deposited Released"
+                  "Pending Payment",
+                  "Deposited",
+                  "Released"
                 ],
-                "x-cdop-field-id": 146,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 130,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.status[].status"
               },
               "status_reason": {
                 "type": "string",
                 "description": "The reason for updating the unit status",
-                "x-cdop-field-id": 147,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 131,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "User Input",
+                "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Private",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.status[].status_reason"
               },
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 148,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 132,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "registry",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.status[].is_current"
               }
             },
             "required": [
-              "is_current",
               "status"
             ]
           }
@@ -230,35 +245,36 @@
               "quantity": {
                 "type": "integer",
                 "description": "Quantity of units included in the credit block that a particular record represents",
-                "x-cdop-field-id": 150,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 134,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.credit_block[].quantity"
               },
               "block_end": {
                 "type": "integer",
                 "description": "Number indicating the last unit within a credit block",
-                "x-cdop-field-id": 151,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 135,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Carbon Crediting Program/ Standard Setters",
+                "x-cdop-data-source": "crediting program",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.credit_block[].block_end"
               },
               "block_start": {
                 "type": "integer",
                 "description": "Number indicating the first unit within a credit block",
-                "x-cdop-field-id": 152,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 136,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Carbon Crediting Program/ Standard Setters",
+                "x-cdop-data-source": "crediting program",
                 "x-cdop-mutability": "mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.credit_block[].block_start"
               }
@@ -272,7 +288,8 @@
         }
       },
       "required": [
-        "owner_account_id"
+        "owner_account_id",
+        "registry_project_id"
       ]
     },
     "vintage": {
@@ -283,12 +300,12 @@
           "type": "string",
           "format": "date",
           "description": "Temporal period when the envrionmental benefit occurred",
-          "x-cdop-field-id": 153,
-          "x-cdop-pre-issuance-inclusion": "No",
+          "x-cdop-field-id": 137,
+          "x-cdop-pre-issuance-inclusion": "no",
           "x-cdop-cardinality": "1..1",
-          "x-cdop-data-source": "Project developer",
-          "x-cdop-mutability": "Immutable",
-          "x-cdop-public-private": "Public",
+          "x-cdop-data-source": "project developer",
+          "x-cdop-mutability": "immutable",
+          "x-cdop-public-private": "public",
           "x-cdop-schema": "CDOP",
           "x-cdop-field-path": "vintage.vintage"
         }
@@ -299,7 +316,6 @@
     }
   },
   "required": [
-    "project",
     "unit",
     "vintage"
   ]

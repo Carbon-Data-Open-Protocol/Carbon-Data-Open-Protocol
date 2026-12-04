@@ -22,7 +22,6 @@
     "land_ownership_attestation": false,
     "legal_compliance_attestation": true,
     "legal_compliance_documentation": "https://example.org/docs/mida_creek_legal_compliance.pdf",
-    "previous_project_crediting_program": false,
     "project_governance_structure": "Project governed by a joint steering committee comprising Blue Carbon Kenya Ltd, two elected community representatives, and the Kenya Forest Service. Decisions require 75% approval. Annual external audit of governance processes.",
     "public_comment": true,
     "public_comment_summary": "30-day public comment period held November 2022. Fifteen submissions received; key concerns related to fishing access rights and benefit distribution were addressed in the revised project design document."
@@ -47,8 +46,11 @@
       }
     ]
   },
-  "registry": {
-    "previous": [],
-    "current_project_issuance_registry": "Verra"
+  "crediting_program": {
+    "previous": [
+      {
+        "previous_project_crediting_program": false
+      }
+    ]
   }
 }

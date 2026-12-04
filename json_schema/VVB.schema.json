@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v3.0.0/json_schema/VVB.schema.json",
+  "title": "VVB",
+  "type": "object",
+  "additionalProperties": true,
+  "properties": {
+    "vvb": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "vvb_id": {
+          "type": "string",
+          "description": "The identifier of the VVB",
+          "x-cdop-field-id": 315,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "vvb.vvb_id"
+        },
+        "vvb_type": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "Indicate whether the VVB is acting as a validation body or a verification body.",
+            "enum": [
+              "Validation body",
+              "Verification body"
+            ],
+            "x-cdop-field-id": 316,
+            "x-cdop-pre-issuance-inclusion": "yes",
+            "x-cdop-cardinality": "1..*",
+            "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+            "x-cdop-mutability": "mutable",
+            "x-cdop-public-private": "public",
+            "x-cdop-schema": "CDOP",
+            "x-cdop-field-path": "vvb.vvb_type"
+          },
+          "minItems": 1
+        },
+        "accreditation": {
+          "type": "string",
+          "description": "List any accreditations of the VVB",
+          "x-cdop-field-id": 317,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "vvb.accreditation"
+        },
+        "name": {
+          "type": "string",
+          "description": "Name of the VVB",
+          "x-cdop-field-id": 318,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "1..1",
+          "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "vvb.name"
+        },
+        "sectoral_scopes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "description": "List the sectoral scopes the VVB is accredited to validate",
+            "enum": [
+              "Energy industries (renewable - / non-renewable sources)",
+              "Energy distribution",
+              "Energy demand",
+              "Manufacturing industries",
+              "Chemical industries",
+              "Construction",
+              "Transport",
+              "Mining/Mineral production",
+              "Metal production",
+              "Fugitive emissions from fuels (solid, oil and gas)",
+              "Fugitive emissions from industrial gases (halocarbons and sulphur hexafluoride)",
+              "Solvents use",
+              "Waste handling and disposal",
+              "Forestry and other land use (forests, wetlands, and grasslands)",
+              "Agriculture",
+              "Energy Supply",
+              "Geological carbon storage",
+              "Other engineered removals",
+              "Oceans and marine resources"
+            ],
+            "x-cdop-field-id": 319,
+            "x-cdop-pre-issuance-inclusion": "yes",
+            "x-cdop-cardinality": "0..*",
+            "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+            "x-cdop-mutability": "mutable",
+            "x-cdop-public-private": "public",
+            "x-cdop-schema": "CDOP",
+            "x-cdop-field-path": "vvb.sectoral_scopes"
+          },
+          "minItems": 0
+        },
+        "selection": {
+          "type": "string",
+          "description": "Describe how the VVB was selected",
+          "x-cdop-field-id": 320,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "vvb.selection"
+        },
+        "team_members_and_roles": {
+          "type": "string",
+          "description": "List the names of any other VVB team members and their roles (FIRST NAME - LAST NAME, ROLE)",
+          "x-cdop-field-id": 321,
+          "x-cdop-pre-issuance-inclusion": "yes",
+          "x-cdop-cardinality": "0..1",
+          "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
+          "x-cdop-schema": "CDOP",
+          "x-cdop-field-path": "vvb.team_members_and_roles"
+        }
+      },
+      "required": [
+        "name",
+        "vvb_id",
+        "vvb_type"
+      ]
+    }
+  },
+  "required": [
+    "vvb"
+  ]
+}

@@ -1,11 +1,11 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Labels_Certifications.schema.json",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v3.0.0/json_schema/Labels_Certifications.schema.json",
   "title": "Labels_Certifications",
   "type": "object",
   "additionalProperties": true,
   "properties": {
-    "crediting_program": {
+    "standard": {
       "type": "object",
       "additionalProperties": true,
       "properties": {
@@ -19,14 +19,14 @@
             "CORSIA Second Phase approved (2030-2032)",
             "CORSIA Second Phase approved (2033-2035)"
           ],
-          "x-cdop-field-id": 242,
-          "x-cdop-pre-issuance-inclusion": "Yes",
+          "x-cdop-field-id": 224,
+          "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
-          "x-cdop-data-source": "Demand-side integrity standards",
-          "x-cdop-mutability": "Mutable",
-          "x-cdop-public-private": "Public",
+          "x-cdop-data-source": "demand-side integrity standards",
+          "x-cdop-mutability": "mutable",
+          "x-cdop-public-private": "public",
           "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "crediting_program.carbon_standard_level_accreditation"
+          "x-cdop-field-path": "standard.carbon_standard_level_accreditation"
         }
       },
       "required": []
@@ -40,18 +40,18 @@
           "items": {
             "type": "string",
             "description": "The project's ID within the compliance scheme, if applicable.",
-            "x-cdop-field-id": 243,
-            "x-cdop-pre-issuance-inclusion": "Yes",
+            "x-cdop-field-id": 225,
+            "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
-            "x-cdop-data-source": "Market Regulators",
-            "x-cdop-mutability": "Mutable",
-            "x-cdop-public-private": "Public",
+            "x-cdop-data-source": "market regulators",
+            "x-cdop-mutability": "mutable",
+            "x-cdop-public-private": "public",
             "x-cdop-schema": "CDOP",
             "x-cdop-field-path": "project.compliance_market_id"
           },
           "minItems": 0
         },
-        "other": {
+        "accreditation": {
           "type": "array",
           "items": {
             "type": "object",
@@ -60,37 +60,27 @@
               "other_accreditation": {
                 "type": "string",
                 "description": "Any other expected accreditations.",
-                "x-cdop-field-id": 244,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 226,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.other[].other_accreditation"
+                "x-cdop-field-path": "project.accreditation[].other_accreditation"
               },
               "other_accreditation_supporting_document": {
                 "type": "string",
                 "description": "Any other expected accreditations' documentation.",
-                "x-cdop-field-id": 245,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 227,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.other[].other_accreditation_supporting_document"
-              }
-            },
-            "required": []
-          }
-        },
-        "project_level": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "additionalProperties": true,
-            "properties": {
+                "x-cdop-field-path": "project.accreditation[].other_accreditation_supporting_document"
+              },
               "project_level_accreditation": {
                 "type": "string",
                 "description": "Project-level accreditation label(s)",
@@ -101,53 +91,67 @@
                   "Social Carbon",
                   "ABACUS"
                 ],
-                "x-cdop-field-id": 246,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 228,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_accreditation"
+                "x-cdop-field-path": "project.accreditation[].project_level_accreditation"
               },
               "project_level_accreditation_start_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation was given",
-                "x-cdop-field-id": 247,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 229,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_accreditation_start_date"
+                "x-cdop-field-path": "project.accreditation[].project_level_accreditation_start_date"
               },
               "project_level_accreditation_expiry_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation expires/expired",
-                "x-cdop-field-id": 248,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 230,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_accreditation_expiry_date"
+                "x-cdop-field-path": "project.accreditation[].project_level_accreditation_expiry_date"
               },
               "project_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the project's accreditation",
-                "x-cdop-field-id": 249,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 231,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_accreditation_website"
-              },
+                "x-cdop-field-path": "project.accreditation[].project_level_accreditation_website"
+              }
+            },
+            "required": [
+              "project_level_accreditation_expiry_date",
+              "project_level_accreditation_start_date",
+              "project_level_accreditation_website"
+            ]
+          }
+        },
+        "compliance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
               "project_level_compliance_eligibility": {
                 "type": "string",
                 "description": "Whether the project is eligible to supply credits under the listed compliance scheme",
@@ -197,27 +201,27 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 250,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 232,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Market Regulators",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "market regulators",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_compliance_eligibility"
+                "x-cdop-field-path": "project.compliance[].project_level_compliance_eligibility"
               },
               "project_level_compliance_approval_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level compliance approval was given, therefore making the project eligible",
-                "x-cdop-field-id": 251,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 233,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_compliance_approval_date"
+                "x-cdop-field-path": "project.compliance[].project_level_compliance_approval_date"
               },
               "project_level_compliance_potential_eligibility": {
                 "type": "string",
@@ -268,20 +272,17 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 252,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 234,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project.project_level[].project_level_compliance_potential_eligibility"
+                "x-cdop-field-path": "project.compliance[].project_level_compliance_potential_eligibility"
               }
             },
             "required": [
-              "project_level_accreditation_expiry_date",
-              "project_level_accreditation_start_date",
-              "project_level_accreditation_website",
               "project_level_compliance_approval_date"
             ]
           }
@@ -293,7 +294,7 @@
       "type": "object",
       "additionalProperties": true,
       "properties": {
-        "unit_level": {
+        "accreditation": {
           "type": "array",
           "items": {
             "type": "object",
@@ -305,65 +306,80 @@
                 "enum": [
                   "CCP"
                 ],
-                "x-cdop-field-id": 253,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 235,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_accreditation"
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation"
               },
               "unit_level_accreditation_start_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation was assigned",
-                "x-cdop-field-id": 254,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 236,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_accreditation_start_date"
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_start_date"
               },
               "unit_level_accreditation_expiry_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation expires/expired",
-                "x-cdop-field-id": 255,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 237,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_accreditation_expiry_date"
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_expiry_date"
               },
               "unit_level_accreditation_id": {
                 "type": "string",
                 "description": "Unit-level accrediation associated ID",
-                "x-cdop-field-id": 256,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 238,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_accreditation_id"
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_id"
               },
               "unit_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the unit-level accreditation",
-                "x-cdop-field-id": 257,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 239,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_accreditation_website"
-              },
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_website"
+              }
+            },
+            "required": [
+              "unit_level_accreditation_expiry_date",
+              "unit_level_accreditation_id",
+              "unit_level_accreditation_start_date",
+              "unit_level_accreditation_website"
+            ]
+          }
+        },
+        "compliance": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": true,
+            "properties": {
               "unit_level_compliance_eligibility": {
                 "type": "string",
                 "description": "Whether the unit is eligible for use under the listed compliance scheme",
@@ -413,27 +429,27 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 258,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 240,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_compliance_eligibility"
+                "x-cdop-field-path": "unit.compliance[].unit_level_compliance_eligibility"
               },
               "unit_level_compliance_approval_date": {
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level compliance approval was assigned, therefore making the unit eligible",
-                "x-cdop-field-id": 259,
-                "x-cdop-pre-issuance-inclusion": "No",
+                "x-cdop-field-id": 241,
+                "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_compliance_approval_date"
+                "x-cdop-field-path": "unit.compliance[].unit_level_compliance_approval_date"
               },
               "unit_level_compliance_potential_eligibility": {
                 "type": "string",
@@ -484,22 +500,17 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 260,
-                "x-cdop-pre-issuance-inclusion": "Yes",
+                "x-cdop-field-id": 242,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
-                "x-cdop-data-source": "Project developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "unit.unit_level[].unit_level_compliance_potential_eligibility"
+                "x-cdop-field-path": "unit.compliance[].unit_level_compliance_potential_eligibility"
               }
             },
             "required": [
-              "unit_level_accreditation",
-              "unit_level_accreditation_expiry_date",
-              "unit_level_accreditation_id",
-              "unit_level_accreditation_start_date",
-              "unit_level_accreditation_website",
               "unit_level_compliance_approval_date",
               "unit_level_compliance_eligibility",
               "unit_level_compliance_potential_eligibility"

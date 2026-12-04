@@ -1,0 +1,53 @@
+{
+  "additionality": {
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "status": [
+      {
+        "project_status": "In progress",
+        "project_status_reason": "Additionality demonstration submitted with the draft project design document for validation.",
+        "is_current": false
+      },
+      {
+        "project_status": "Passed",
+        "project_status_reason": "Additionality demonstration accepted by the validation body during project validation.",
+        "is_current": true
+      }
+    ],
+    "general_additionality_approaches_used": "Financial additionality",
+    "general_additionality_approaches_used_explanation": "Mangrove restoration produces no revenue other than carbon credits, so a simple cost analysis was used to show the project is not financially viable without carbon finance. Common practice and regulatory surplus were also assessed as supporting evidence.",
+    "general_credits_considered_before_start_date": true,
+    "general_prior_consideration_details": "Carbon finance was documented in the developer's board approval and community consultation records in 2021, before the project start date.",
+    "general_prior_consideration_evidence": "https://example.org/docs/mida_creek/hypothetical_2021_board_approval_carbon_finance.pdf",
+    "general_uses_other_standardized_approach": false,
+    "financial_additionality_investment_analysis_approach": "Simple cost analysis",
+    "financial_additionality_low_capex_relative_to_opex": false,
+    "financial_additionality_financial_benchmark_approach": false,
+    "financial_additionality_project_cost_breakdown": "Initial costs of USD 4.8 million: nursery establishment and seedlings, site hydrology works, planting labour, community consultation, baseline surveys, and project design and validation. Annual costs of USD 720,000: community patrols, replanting and maintenance, monitoring and verification, benefit-sharing administration, and project management.",
+    "financial_additionality_project_revenue_breakdown": "No revenue other than carbon credits. Restored mangroves are managed as a conservation area, so no timber, fishery, or tourism income accrues to the project. Grant funding is limited to start-up costs and does not cover annual operations.",
+    "financial_additionality_simple_cost_analysis_details": "Expected initial costs of USD 4.8 million and annual costs of USD 720,000 have no offsetting non-carbon revenue.",
+    "financial_additionality_simple_cost_analysis_documentation": "https://example.org/docs/mida_creek/hypothetical_simple_cost_analysis.xlsx",
+    "financial_additionality_direct_result_of_carbon_finance": true,
+    "financial_additionality_carbon_finance_dependency_demonstration": "The financial model shows that the project can only cover its annual costs from expected carbon credit revenue of about USD 1.13 million a year. The forward-purchase agreement prepayment is the main source of finance for the initial costs.",
+    "financial_additionality_sensitivity_analysis": true,
+    "financial_additionality_sensitivity_analysis_results": "With costs reduced by 20%, the project still has no non-carbon revenue to cover them, so the conclusion does not change.",
+    "financial_additionality_sensitivity_analysis_documentation": "https://example.org/docs/mida_creek/hypothetical_sensitivity_analysis.pdf",
+    "financial_additionality_carbon_revenue_decisive_for_barrier": true,
+    "barriers_implementation_barriers": "Financial barriers",
+    "barriers_chosen_barrier_explanation_and_results": "Commercial lenders in Kenya do not finance restoration projects with no product revenue. Carbon credit revenue, through the forward-purchase prepayment, is the only source of finance identified for the project's initial and annual costs.",
+    "barriers_barrier_demonstration": "Letters from two Kenyan commercial banks declining to lend without contracted carbon revenue (hypothetical).",
+    "barriers_alternative_scenario_barrier_details": "The most plausible alternative, continued degradation of the mangrove area through fuelwood and pole harvesting, needs no investment and faces no financial barrier.",
+    "common_practice_passes_common_practice_test": true,
+    "common_practice_common_practice_test_details": "Large-scale, community-led mangrove restoration is not common practice on the Kenyan coast; fewer than 5% of degraded mangrove areas in Kilifi County are under active restoration.",
+    "common_practice_market_penetration_threshold": "20% of degraded mangrove area in the region under active restoration (illustrative threshold).",
+    "common_practice_common_practice_documentation": "https://example.org/docs/mida_creek/hypothetical_common_practice_analysis.pdf",
+    "common_practice_first_of_kind": false,
+    "counterfactual_scenario_counterfactual_scenarios": "Without the project, the degraded mangrove area would remain open to fuelwood and pole harvesting, with continued loss of mangrove cover and soil carbon.",
+    "counterfactual_scenario_counterfactual_scenario_results": "The baseline scenario is continued degradation, with no restoration of the 1,200 hectares and no removals.",
+    "counterfactual_scenario_counterfactual_scenario_documentation": "https://example.org/docs/mida_creek/hypothetical_baseline_scenario_assessment.pdf",
+    "regulatory_additionality_exceeds_legal_requirements": true,
+    "regulatory_additionality_regulatory_additionality_determination_method": "Legal review of Kenyan forestry, environmental, and coastal management laws applying to the project area.",
+    "regulatory_additionality_regulatory_surplus_justification": "No Kenyan law or regulation requires restoration of the degraded mangrove areas in the project boundary.",
+    "regulatory_additionality_legal_regulatory_additionality_documentation": "https://example.org/docs/mida_creek/hypothetical_legal_review.pdf",
+    "general_additionality_conclusion": "The project is additional: it is not financially viable without carbon finance, is not common practice, and is not required by law."
+  }
+}

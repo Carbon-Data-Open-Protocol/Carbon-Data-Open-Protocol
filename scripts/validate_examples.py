@@ -21,6 +21,7 @@ SCHEMA_DIR = ROOT / "json_schema"
 
 # Example file name -> schema file name
 EXAMPLE_SCHEMAS = {
+    "additionality.json": "Additionality.schema.json",
     "co_benefits.json": "Co_Benefits.schema.json",
     "crediting_period.json": "Crediting_Period.schema.json",
     "disclosures.json": "Disclosures.schema.json",
@@ -30,9 +31,14 @@ EXAMPLE_SCHEMAS = {
     "issuances.json": "Issuances.schema.json",
     "labels_certifications.json": "Labels_Certifications.schema.json",
     "location_details.json": "Location_Details.schema.json",
+    "methodology_metadata.json": "Methodology_Metadata.schema.json",
     "project_approach_and_details.json": "Project_Approach_Details.schema.json",
     "project_finance.json": "Project_Finance.schema.json",
+    "registry_metadata.json": "Registry_Metadata.schema.json",
     "unit_description.json": "Unit_Description.schema.json",
+    "validation_metadata.json": "Validation_Metadata.schema.json",
+    "verification_metadata.json": "Verification_Metadata.schema.json",
+    "vvb.json": "VVB.schema.json",
 }
 
 

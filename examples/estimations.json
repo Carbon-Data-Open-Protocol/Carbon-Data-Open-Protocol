@@ -1,24 +1,33 @@
 {
   "estimations": {
-    "estimation_event": [
-      {
-        "estimation_id": 1,
-        "estimation_event_date": "2022-11-01",
-        "estimated_issuance_date": [
-          "2024-06-30",
-          "2025-06-30",
-          "2026-06-30",
-          "2027-06-30",
-          "2028-06-30"
-        ]
-      }
-    ],
+    "estimation_id": "9d2f5b8c-3a7e-4c61-b4f9-0e6a2d8c5b17",
+    "estimation_project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "estimation_event_date": "2022-11-01",
+    "validation_id": "c4a9e2d7-1b6f-4e83-a05c-7d2f9b8e3a61",
     "status": [
       {
         "estimation_status": "Validated",
         "estimated_status_reason": "Estimation validated by SCS Global Services during initial project validation in May 2023",
         "is_current": true
       }
+    ],
+    "mitigation": [
+      {
+        "estimated_annual_emissions_mitigation": 53920,
+        "estimated_total_emissions_mitigation": 1617600
+      }
+    ],
+    "estimation_event": [
+      {
+        "estimated_total_years": 30
+      }
+    ],
+    "estimated_issuance_date": [
+      "2024-06-30",
+      "2025-06-30",
+      "2026-06-30",
+      "2027-06-30",
+      "2028-06-30"
     ],
     "vintage_mitigation": [
       {
@@ -62,23 +71,6 @@
       {
         "estimated_monitoring_period_start_date": "2027-01-01",
         "estimated_monitoring_period_end_date": "2027-12-31"
-      }
-    ]
-  },
-  "project": {
-    "mitigation": [
-      {
-        "estimated_annual_emissions_mitigation": 53920,
-        "estimated_total_emissions_mitigation": 1617600
-      }
-    ],
-    "estimated_total_years": 30
-  },
-  "validation": {
-    "event": [
-      {
-        "validation_id": 1,
-        "validation_type": "Validation of Project Design Document"
       }
     ]
   }

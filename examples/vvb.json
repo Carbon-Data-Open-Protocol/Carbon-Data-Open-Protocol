@@ -1,0 +1,16 @@
+{
+  "vvb": {
+    "vvb_id": "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43",
+    "vvb_type": [
+      "Validation body",
+      "Verification body"
+    ],
+    "name": "SCS Global Services",
+    "accreditation": "Illustrative: ISO 14065 accreditation for validation and verification bodies",
+    "sectoral_scopes": [
+      "Forestry and other land use (forests, wetlands, and grasslands)"
+    ],
+    "selection": "Selected by the project developer through a competitive request for proposals among VVBs approved for the relevant sectoral scope.",
+    "team_members_and_roles": "Lead auditor; blue carbon technical expert; local expert in Kenyan coastal land tenure (illustrative roles)."
+  }
+}
