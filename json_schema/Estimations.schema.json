@@ -10,7 +10,7 @@
       "additionalProperties": true,
       "properties": {
         "estimation_id": {
-          "type": "integer",
+          "type": "string",
           "description": "Unique identifier for a specific estimation event. An individual data entry is required for each estimation event. The ID can be numbered from 1-n where n is the number of estimations events.",
           "x-cdop-field-id": 142,
           "x-cdop-pre-issuance-inclusion": "yes",

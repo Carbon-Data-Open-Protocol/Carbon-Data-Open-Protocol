@@ -5911,7 +5911,7 @@
       "additionalProperties": true,
       "properties": {
         "estimation_id": {
-          "type": "integer",
+          "type": "string",
           "description": "Unique identifier for a specific estimation event. An individual data entry is required for each estimation event. The ID can be numbered from 1-n where n is the number of estimations events.",
           "x-cdop-field-id": 142,
           "x-cdop-pre-issuance-inclusion": "yes",
@@ -6460,10 +6460,12 @@
                 "type": "string",
                 "description": "Unique ID to distinguish between different indicators of a same co-benefit",
                 "x-cdop-field-id": 172,
+                "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "Project Developer",
                 "x-cdop-mutability": "Mutable",
                 "x-cdop-public-private": "Public",
+                "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_impact[].indicator_id"
               },
               "achieved_value": {
