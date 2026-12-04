@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Co_Benefits.schema.json",
+  "$id": "https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v3.0.0/json_schema/Co_Benefits.schema.json",
   "title": "Co_Benefits",
   "type": "object",
   "additionalProperties": true,
@@ -299,9 +299,9 @@
                 "x-cdop-field-id": 172,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
-                "x-cdop-data-source": "Project Developer",
-                "x-cdop-mutability": "Mutable",
-                "x-cdop-public-private": "Public",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_impact[].indicator_id"
               },
