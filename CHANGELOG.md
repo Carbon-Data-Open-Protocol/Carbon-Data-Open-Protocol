@@ -18,11 +18,16 @@ The "Changed" section lists where each moved field is now.
 - `project.verification[]` in `Verification_Metadata` and `Full_List`. Each item is one verification event, with its reporting period, verified quantity, deductions, report links, credential issuer, and status history.
 - `registry.registry_id`, `registry.registry_name`, and `registry.registry_website`, and `project_registry_history` with `registrations[]` and a status history, in `Registry_Metadata` and `Full_List`.
 - Keys that join entities:
-  - A `project_id` in each entity object, for example `issuance.project_id` and `cobenefits.project_id`, and `estimations.estimation_project_id`. Each references `project.project_id`.
+  - A `project_id` in most entity objects, for example `issuance.project_id` and `cobenefits.project_id`, and `estimations.estimation_project_id`. Each references `project.project_id`.
   - `crediting_program.crediting_program[].crediting_program_id` (required).
   - `issuance.issuance[].verification_id`: the verification event of each batch.
-  - `unit.registry_project_id` (required): the project's identifier on its registry.
+  - `unit.registry_project_id` (required): the project's identifier on its registry. References `registrations[].registry_project_id`.
   - `estimations.validation_id`: the validation event of the estimation.
+  - `methodology_version.methodology_id`: References `methodology.methodology_id`
+  - `project_methodology_history.methodology_id`: References `methodology.methodology_id`
+  - `project_methodology_history.methodology_version_id`: References `methodology_version.methodology_version_id`
+  - `project_registry_history.registrations[].registry_id`: References `registry.registry_id`
+  - `project_registry_history.registrations[].crediting_program_id`: References `crediting_program.crediting_program[].crediting_program_id`
 - The `x-cdop-references` annotation on key fields.
   When the `associated_entity` of a field is not the first segment of its field path, the field is a key to that entity.
   The annotation gives the field path of the referenced field, for example `issuance.project_id` references `project.project_id`.
@@ -39,10 +44,10 @@ The "Changed" section lists where each moved field is now.
 
 - Enum values that joined two values are now separate values:
   - `unit.descriptor[].type`: `VER, CER` is now `VER` and `CER`, and `A6.4 ER, MCU` is now `A6.4 ER` and `MCU`.
-  - `unit.status[].status`: `Accepted Pending Payment` is now `Pending Payment`, and `Deposited Released` is now `Deposited` and `Released`.
+  - `unit.status[].status`: `Deposited Released` is now `Deposited` and `Released`.
+- The Enum value for `unit.status[].status`: `Accepted Pending Payment` is now `Pending Payment`.
 - `agreement.project_financing_stage`: `Feasability` is now `Feasibility`, and `Pre-feasability` is now `Pre-feasibility`.
 - The description of `project.project_id` says that it is the globally unique identifier for the project.
-- The descriptions of `project_registry_history.registrations[].registry_id` and `registry_project_id` refer to `registry.registry_id`.
 
 ### Changed
 
@@ -76,8 +81,8 @@ The "Changed" section lists where each moved field is now.
   - `Estimations` requires only `estimations`, and `Unit_Description` requires only `unit` and `vintage`.
   - `Crediting_Period` and `Issuances` require no object.
 - `is_current` is optional in `project.status[]`, `estimations.status[]`, and `unit.status[]`.
-- The `x-cdop-field-id` numbers are renumbered, and the values of the other `x-cdop-*` annotations are in lowercase.
-- The examples describe one project at the current schema paths, and their identifiers are UUIDs.
+- The `x-cdop-field-id` numbers are renumbered, and the values of the other `x-cdop-*` annotations are in lowercase (except `x-CDOP-schema` itself).
+- The examples describe one project at the current schema paths, and their CDOP identifiers are UUIDs.
 
 ### Removed
 
