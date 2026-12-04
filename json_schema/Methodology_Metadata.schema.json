@@ -12,7 +12,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 383,
+          "x-cdop-field-id": 384,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -529,7 +529,7 @@
                 "WCC - Carbon Calculation Spreadsheet",
                 "Peatland Code - Emissions Calculator"
               ],
-              "x-cdop-field-id": 384,
+              "x-cdop-field-id": 385,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "project developer",
@@ -587,7 +587,7 @@
                 "Verra",
                 "Woodland Carbon Code"
               ],
-              "x-cdop-field-id": 386,
+              "x-cdop-field-id": 387,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "project developer",
@@ -599,7 +599,7 @@
             "methodology_code": {
               "type": "string",
               "description": "The methodology's published code, e.g. VM0007. Optional because some programmes do not issue codes.",
-              "x-cdop-field-id": 387,
+              "x-cdop-field-id": 388,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -616,7 +616,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The ID of a project's chosen methodology/ies",
-          "x-cdop-field-id": 385,
+          "x-cdop-field-id": 386,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -635,7 +635,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 388,
+          "x-cdop-field-id": 389,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -648,7 +648,7 @@
         "methodology_version_id": {
           "type": "string",
           "description": "Unique key for this version of the methodology.",
-          "x-cdop-field-id": 389,
+          "x-cdop-field-id": 390,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "carbon crediting program",
@@ -660,7 +660,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The methodology this version belongs to.",
-          "x-cdop-field-id": 390,
+          "x-cdop-field-id": 391,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "carbon crediting program",
@@ -677,7 +677,7 @@
             "version_label": {
               "type": "string",
               "description": "The version as published, e.g. '1.6' or '2024.1'.",
-              "x-cdop-field-id": 391,
+              "x-cdop-field-id": 392,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -690,7 +690,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version was published.",
-              "x-cdop-field-id": 395,
+              "x-cdop-field-id": 396,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -703,7 +703,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version came into force.",
-              "x-cdop-field-id": 396,
+              "x-cdop-field-id": 397,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -716,7 +716,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version was withdrawn. Blank if still available.",
-              "x-cdop-field-id": 397,
+              "x-cdop-field-id": 398,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -728,7 +728,7 @@
             "version_document_url": {
               "type": "string",
               "description": "Link to the published document for this version.",
-              "x-cdop-field-id": 398,
+              "x-cdop-field-id": 399,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -758,7 +758,7 @@
                   "Superseded",
                   "Withdrawn"
                 ],
-                "x-cdop-field-id": 392,
+                "x-cdop-field-id": 393,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -775,7 +775,7 @@
                   "Methodology retired",
                   "Grace period ended"
                 ],
-                "x-cdop-field-id": 393,
+                "x-cdop-field-id": 394,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -787,7 +787,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 394,
+                "x-cdop-field-id": 395,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -816,7 +816,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 399,
+          "x-cdop-field-id": 400,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -829,7 +829,7 @@
         "project_methodology_history_id": {
           "type": "string",
           "description": "Unique key for this row.",
-          "x-cdop-field-id": 400,
+          "x-cdop-field-id": 401,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -841,7 +841,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The methodology used in this period.",
-          "x-cdop-field-id": 401,
+          "x-cdop-field-id": 402,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -854,7 +854,7 @@
         "methodology_version_id": {
           "type": "string",
           "description": "The version used. Blank where a methodology is expected but no version chosen yet.",
-          "x-cdop-field-id": 402,
+          "x-cdop-field-id": 403,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -879,7 +879,7 @@
                   "Active",
                   "Superseded"
                 ],
-                "x-cdop-field-id": 403,
+                "x-cdop-field-id": 404,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -897,7 +897,7 @@
                   "Project design change",
                   "VVB requirement"
                 ],
-                "x-cdop-field-id": 404,
+                "x-cdop-field-id": 405,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -909,7 +909,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 405,
+                "x-cdop-field-id": 406,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -929,7 +929,7 @@
           "type": "string",
           "format": "date",
           "description": "When this methodology version came into use for this project.",
-          "x-cdop-field-id": 406,
+          "x-cdop-field-id": 407,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -942,7 +942,7 @@
           "type": "string",
           "format": "date",
           "description": "When it stopped being used. Blank if still in use.",
-          "x-cdop-field-id": 407,
+          "x-cdop-field-id": 408,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",

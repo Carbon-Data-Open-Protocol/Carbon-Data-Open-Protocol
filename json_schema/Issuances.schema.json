@@ -88,23 +88,23 @@
                 "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "issuance.issuance[].cumulative_issued_volume"
+              },
+              "verification_id": {
+                "type": "string",
+                "description": "A globally unique identifier for the specific verification event or claim.",
+                "x-cdop-field-id": 88,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "issuance.issuance[].verification_id",
+                "x-cdop-references": "project.verification[].verification_id"
               }
             },
             "required": []
           }
-        },
-        "verification_id": {
-          "type": "string",
-          "description": "A globally unique identifier for the specific verification event or claim.",
-          "x-cdop-field-id": 88,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "0..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "immutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "issuance.verification_id",
-          "x-cdop-references": "project.verification[].verification_id"
         }
       },
       "required": []

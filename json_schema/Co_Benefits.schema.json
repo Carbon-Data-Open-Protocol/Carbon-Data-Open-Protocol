@@ -115,6 +115,18 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_target[].overview_of_the_projects_approach_to_track_and_quantify"
               },
+              "indicator_id": {
+                "type": "string",
+                "description": "Unique ID to distinguish between different indicators of a same co-benefit",
+                "x-cdop-field-id": 162,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "cobenefits.cobenefit_target[].indicator_id"
+              },
               "unit_description": {
                 "type": "string",
                 "description": "The unit used to track and measure the co-benefit (e.g., \"Number of jobs created\" may be a unit of quantification for \"employment and labor\" co-benefit)",
@@ -238,18 +250,6 @@
             ]
           }
         },
-        "indicator_id": {
-          "type": "string",
-          "description": "Unique ID to distinguish between different indicators of a same co-benefit",
-          "x-cdop-field-id": 162,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "0..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "cobenefits.indicator_id"
-        },
         "cobenefit_impact": {
           "type": "array",
           "items": {
@@ -293,10 +293,20 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_impact[].achieved_project_impact"
               },
+              "indicator_id": {
+                "type": "string",
+                "description": "Unique ID to distinguish between different indicators of a same co-benefit",
+                "x-cdop-field-id": 172,
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "Project Developer",
+                "x-cdop-mutability": "Mutable",
+                "x-cdop-public-private": "Public",
+                "x-cdop-field-path": "cobenefits.cobenefit_impact[].indicator_id"
+              },
               "achieved_value": {
                 "type": "string",
                 "description": "Actual measured value for the co-benefit during the reporting period",
-                "x-cdop-field-id": 172,
+                "x-cdop-field-id": 173,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -314,7 +324,7 @@
                   "Index",
                   "Other"
                 ],
-                "x-cdop-field-id": 173,
+                "x-cdop-field-id": 174,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -326,7 +336,7 @@
               "supporting_evidence": {
                 "type": "string",
                 "description": "Documentation supporting ex-post outcomes (e.g. Monitoring Report)",
-                "x-cdop-field-id": 174,
+                "x-cdop-field-id": 175,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -344,7 +354,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 175,
+          "x-cdop-field-id": 176,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",

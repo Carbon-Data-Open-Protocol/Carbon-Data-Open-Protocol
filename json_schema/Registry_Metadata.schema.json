@@ -12,7 +12,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
-          "x-cdop-field-id": 242,
+          "x-cdop-field-id": 243,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -26,7 +26,7 @@
           "type": "string",
           "format": "date-time",
           "description": "Timestamp of the last modification of the source registry record for this project (not of the CDOP payload). Intended to be usable as a synchronisation watermark for incremental (delta) exports.",
-          "x-cdop-field-id": 243,
+          "x-cdop-field-id": 244,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -43,15 +43,16 @@
             "properties": {
               "registry_id": {
                 "type": "string",
-                "description": "Identifier of the registry on which the project is / was registered, taken from the CDOP registry list. References registry.registry_identifier. Unique across CDOP.",
-                "x-cdop-field-id": 244,
+                "description": "Identifier of the registry on which the project is / was registered, taken from the CDOP registry list. References registry.registry_id. Unique across CDOP.",
+                "x-cdop-field-id": 245,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "immutable",
                 "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project_registry_history.registrations[].registry_id"
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_id",
+                "x-cdop-references": "registry.registry_id"
               },
               "registry_name": {
                 "type": "string",
@@ -93,7 +94,7 @@
                   "UNFCCC International Registry",
                   "Verra"
                 ],
-                "x-cdop-field-id": 245,
+                "x-cdop-field-id": 246,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -105,7 +106,7 @@
               "registry_project_id": {
                 "type": "string",
                 "description": "Identifier assigned to the project by this registry (e.g. \"VCS-1234\"). Unique within the registry identified by registry_identifier.",
-                "x-cdop-field-id": 246,
+                "x-cdop-field-id": 247,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -117,7 +118,7 @@
               "registry_project_link": {
                 "type": "string",
                 "description": "URL of the project's public page on this registry (deep link to the project record, not the registry homepage).",
-                "x-cdop-field-id": 247,
+                "x-cdop-field-id": 248,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -130,7 +131,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date on which the project was registered on this registry (effective start date of this registration). The earliest registration_date across registrations[] is the original registration.",
-                "x-cdop-field-id": 248,
+                "x-cdop-field-id": 249,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -143,7 +144,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date on which the project left this registry (transfer out, withdrawal or rejection). Empty while the registration is active.",
-                "x-cdop-field-id": 249,
+                "x-cdop-field-id": 250,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -155,7 +156,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "True for the registry that currently holds the project; False for previous registrations.",
-                "x-cdop-field-id": 250,
+                "x-cdop-field-id": 251,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -167,7 +168,7 @@
               "crediting_program_id": {
                 "type": "string",
                 "description": "Identifier of the crediting program under which the project is / was registered on this registry. crediting_program.crediting_program[].crediting_program_id",
-                "x-cdop-field-id": 254,
+                "x-cdop-field-id": 255,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -180,7 +181,7 @@
               "registry_account_id": {
                 "type": "string",
                 "description": "Identifier of the registry account (e.g. project developer / proponent account) that holds the project on this registry.",
-                "x-cdop-field-id": 255,
+                "x-cdop-field-id": 256,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -192,7 +193,7 @@
               "registry_account_name": {
                 "type": "string",
                 "description": "Name of the registry account holder for the project on this registry.",
-                "x-cdop-field-id": 256,
+                "x-cdop-field-id": 257,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -229,7 +230,7 @@
                   "Withdrawn",
                   "Rejected"
                 ],
-                "x-cdop-field-id": 251,
+                "x-cdop-field-id": 252,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -241,7 +242,7 @@
               "status_reason": {
                 "type": "string",
                 "description": "Reason for a transfer, withdrawal or rejection on this registry.",
-                "x-cdop-field-id": 252,
+                "x-cdop-field-id": 253,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -253,7 +254,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 253,
+                "x-cdop-field-id": 254,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -276,7 +277,7 @@
         "registry_id": {
           "type": "string",
           "description": "Unique identifier of the registry organisation / system in the CDOP registry list.",
-          "x-cdop-field-id": 257,
+          "x-cdop-field-id": 258,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "registry",
@@ -325,7 +326,7 @@
             "UNFCCC International Registry",
             "Verra"
           ],
-          "x-cdop-field-id": 258,
+          "x-cdop-field-id": 259,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "registry",
@@ -337,7 +338,7 @@
         "registry_website": {
           "type": "string",
           "description": "Homepage URL of the registry organisation (as opposed to registry_project_link, the project's page).",
-          "x-cdop-field-id": 259,
+          "x-cdop-field-id": 260,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -349,7 +350,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
-          "x-cdop-field-id": 260,
+          "x-cdop-field-id": 261,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",

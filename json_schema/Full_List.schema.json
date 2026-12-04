@@ -1547,7 +1547,7 @@
               "buffer_pool_deposits": {
                 "type": "integer",
                 "description": "For each project, this column aggregates buffer pool credits deposited across all issuance years. Values take into account buffer pool adjustments, such as when credits are transitioned between registries and when buffer pool credits are returned to the project as issuances. Credits used to cover reversals are not deducted from this buffer pool tally.",
-                "x-cdop-field-id": 176,
+                "x-cdop-field-id": 177,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -1559,7 +1559,7 @@
               "buffer_pool_release": {
                 "type": "integer",
                 "description": "Total buffer credits returned to the project developer as issuances. E.g. VCS allows some buffer credits to be converted into issuances over time for projects that never experience a reversal.",
-                "x-cdop-field-id": 177,
+                "x-cdop-field-id": 178,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -1571,7 +1571,7 @@
               "buffer_pool_reversal_coverage": {
                 "type": "integer",
                 "description": "Total buffer pool credits used in compensation for a reversal by the project.",
-                "x-cdop-field-id": 178,
+                "x-cdop-field-id": 179,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -1583,7 +1583,7 @@
               "buffer_pool_reversal_non_coverage": {
                 "type": "integer",
                 "description": "Issued credits used in compensation for a reversal by the project. Most registries do not allow for the buffer pool to cover intentional reversals—losses caused by events under the control of the project proponent. All reversals listed in this column need to be replaced by the project proponent.",
-                "x-cdop-field-id": 179,
+                "x-cdop-field-id": 180,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1604,7 +1604,7 @@
         "project_risk": {
           "type": "string",
           "description": "A nested tree structure to provide a flexible way to store risk data in machine readable format for v1.0 in a way that does not require the large task of normalising all risk documentation across all registries and methodologies into a single schema. Implemented as a JSON format dictionary and stored as a string, this structure can be used to further nest data into sub-categories to support experimentation with structuring, before constraining the fields and types in a full risk schema in later versions. v1.0 recommends (but does not require) the keys: \"natural risks\", \"political risks\", \"business risks\", \"legal risks\" and \"performance risks\"",
-          "x-cdop-field-id": 180,
+          "x-cdop-field-id": 181,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -1627,7 +1627,7 @@
               "grant",
               "guarantee"
             ],
-            "x-cdop-field-id": 181,
+            "x-cdop-field-id": 182,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "project developer",
@@ -1647,7 +1647,7 @@
               "expected_initial_costs": {
                 "type": "number",
                 "description": "Expected total initial costs in the current crediting period, including but not limited to CAPEX, implementation costs, data collection costs, registration fees, legal costs, initial VVB fee (USD).",
-                "x-cdop-field-id": 183,
+                "x-cdop-field-id": 184,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1659,7 +1659,7 @@
               "expected_annual_costs": {
                 "type": "number",
                 "description": "Expected average annual ongoing costs including but not limited to operations, maintenance, data collection, monitoring, ongoing VVB fees, project developer and management overhead (USD).",
-                "x-cdop-field-id": 184,
+                "x-cdop-field-id": 185,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1671,7 +1671,7 @@
               "expected_annual_revenue": {
                 "type": "number",
                 "description": "Expected average annual revenue of the project (USD).",
-                "x-cdop-field-id": 185,
+                "x-cdop-field-id": 186,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1687,7 +1687,7 @@
         "declaring_entity_name": {
           "type": "string",
           "description": "Name of the organisation reporting on project's financial agreements (typically the project developer)",
-          "x-cdop-field-id": 187,
+          "x-cdop-field-id": 188,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -1708,7 +1708,7 @@
               "in_kind",
               "trust_fund"
             ],
-            "x-cdop-field-id": 205,
+            "x-cdop-field-id": 206,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "project developer",
@@ -1728,7 +1728,7 @@
               "project_total_funding_required": {
                 "type": "number",
                 "description": "Total external and internal funding required for the project to reach planned implementation and operation, in USD. This should include initial setup costs and any additional committed funding need before the project becomes self-sustaining.",
-                "x-cdop-field-id": 212,
+                "x-cdop-field-id": 213,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -1740,7 +1740,7 @@
               "project_total_funding_secured": {
                 "type": "number",
                 "description": "Total funding already secured for the project in USD, including signed equity, grants, debt, prepayments, and sponsor support. Only legally committed or formally awarded funding should be included.",
-                "x-cdop-field-id": 213,
+                "x-cdop-field-id": 214,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -1761,7 +1761,7 @@
           "items": {
             "type": "string",
             "description": "The project's ID within the compliance scheme, if applicable.",
-            "x-cdop-field-id": 224,
+            "x-cdop-field-id": 225,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "1..*",
             "x-cdop-data-source": "market regulators",
@@ -1781,7 +1781,7 @@
               "other_accreditation": {
                 "type": "string",
                 "description": "Any other expected accreditations.",
-                "x-cdop-field-id": 225,
+                "x-cdop-field-id": 226,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -1793,7 +1793,7 @@
               "other_accreditation_supporting_document": {
                 "type": "string",
                 "description": "Any other expected accreditations' documentation.",
-                "x-cdop-field-id": 226,
+                "x-cdop-field-id": 227,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -1812,7 +1812,7 @@
                   "Social Carbon",
                   "ABACUS"
                 ],
-                "x-cdop-field-id": 227,
+                "x-cdop-field-id": 228,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -1825,7 +1825,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation was given",
-                "x-cdop-field-id": 228,
+                "x-cdop-field-id": 229,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1838,7 +1838,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation expires/expired",
-                "x-cdop-field-id": 229,
+                "x-cdop-field-id": 230,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1850,7 +1850,7 @@
               "project_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the project's accreditation",
-                "x-cdop-field-id": 230,
+                "x-cdop-field-id": 231,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1922,7 +1922,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 231,
+                "x-cdop-field-id": 232,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "market regulators",
@@ -1935,7 +1935,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level compliance approval was given, therefore making the project eligible",
-                "x-cdop-field-id": 232,
+                "x-cdop-field-id": 233,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -1993,7 +1993,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 233,
+                "x-cdop-field-id": 234,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -2018,7 +2018,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "End date for the project's current crediting period, as validated by this validation event",
-                "x-cdop-field-id": 261,
+                "x-cdop-field-id": 262,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -2030,7 +2030,7 @@
               "current_crediting_period_number": {
                 "type": "integer",
                 "description": "The number identifying the current crediting period, distinguishing the initial period from subsequent eligible renewals.",
-                "x-cdop-field-id": 262,
+                "x-cdop-field-id": 263,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -2043,7 +2043,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Start date for the project's current crediting period, as validated by this validation event",
-                "x-cdop-field-id": 263,
+                "x-cdop-field-id": 264,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -2056,7 +2056,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date of the previous validation event",
-                "x-cdop-field-id": 264,
+                "x-cdop-field-id": 265,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -2069,7 +2069,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date validation expires",
-                "x-cdop-field-id": 265,
+                "x-cdop-field-id": 266,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2082,7 +2082,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Planned date of the validation event",
-                "x-cdop-field-id": 266,
+                "x-cdop-field-id": 267,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2095,7 +2095,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date validation was requested",
-                "x-cdop-field-id": 267,
+                "x-cdop-field-id": 268,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2113,7 +2113,7 @@
                     "lca_completed": {
                       "type": "boolean",
                       "description": "LCA has been completed",
-                      "x-cdop-field-id": 268,
+                      "x-cdop-field-id": 269,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2125,7 +2125,7 @@
                     "lca_emissions_quantification": {
                       "type": "boolean",
                       "description": "LCA is used to quantify emissions",
-                      "x-cdop-field-id": 269,
+                      "x-cdop-field-id": 270,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2137,7 +2137,7 @@
                     "lca_link": {
                       "type": "string",
                       "description": "Link to LCA report",
-                      "x-cdop-field-id": 270,
+                      "x-cdop-field-id": 271,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2149,7 +2149,7 @@
                     "lca_repository": {
                       "type": "string",
                       "description": "Link to LCA repository",
-                      "x-cdop-field-id": 271,
+                      "x-cdop-field-id": 272,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2161,7 +2161,7 @@
                     "lca_results": {
                       "type": "string",
                       "description": "LCA results",
-                      "x-cdop-field-id": 272,
+                      "x-cdop-field-id": 273,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2173,7 +2173,7 @@
                     "lca_system_boundary_figure": {
                       "type": "string",
                       "description": "Link to LCA system boundary figure",
-                      "x-cdop-field-id": 273,
+                      "x-cdop-field-id": 274,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2185,7 +2185,7 @@
                     "lca_system_boundary_overview": {
                       "type": "string",
                       "description": "Overview description of LCA system boundary",
-                      "x-cdop-field-id": 274,
+                      "x-cdop-field-id": 275,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2201,7 +2201,7 @@
               "validation_id": {
                 "type": "string",
                 "description": "Identification number of the validation event.",
-                "x-cdop-field-id": 275,
+                "x-cdop-field-id": 276,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2215,7 +2215,7 @@
                 "items": {
                   "type": "string",
                   "description": "A globally unique identifier for a validation or verification body (vvb).",
-                  "x-cdop-field-id": 276,
+                  "x-cdop-field-id": 277,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "0..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2230,7 +2230,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date of validation event",
-                "x-cdop-field-id": 277,
+                "x-cdop-field-id": 278,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2246,7 +2246,7 @@
                   "Project validation",
                   "Program validation"
                 ],
-                "x-cdop-field-id": 278,
+                "x-cdop-field-id": 279,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2258,7 +2258,7 @@
               "validation_is_planned": {
                 "type": "boolean",
                 "description": "Indicate whether the valiation event is planned.",
-                "x-cdop-field-id": 279,
+                "x-cdop-field-id": 280,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2271,7 +2271,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "End date of the validation event. Estimate if needed.",
-                "x-cdop-field-id": 280,
+                "x-cdop-field-id": 281,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2284,7 +2284,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Start date of the validation event",
-                "x-cdop-field-id": 281,
+                "x-cdop-field-id": 282,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2296,7 +2296,7 @@
               "validation_report_link": {
                 "type": "string",
                 "description": "Link (URL) to the project's validation report (if applicable).",
-                "x-cdop-field-id": 282,
+                "x-cdop-field-id": 283,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2308,7 +2308,7 @@
               "validation_report_summary": {
                 "type": "string",
                 "description": "Enter the validation report's summary",
-                "x-cdop-field-id": 283,
+                "x-cdop-field-id": 284,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2320,7 +2320,7 @@
               "validation_report_version": {
                 "type": "string",
                 "description": "Which version of the validation report is the current version",
-                "x-cdop-field-id": 284,
+                "x-cdop-field-id": 285,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2332,7 +2332,7 @@
               "validation_stage_description": {
                 "type": "string",
                 "description": "Describe the stages of the validation event.",
-                "x-cdop-field-id": 285,
+                "x-cdop-field-id": 286,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2344,7 +2344,7 @@
               "validation_stage_document_link": {
                 "type": "string",
                 "description": "Link (URL) to the document that contains the description and details of the validation event stages",
-                "x-cdop-field-id": 286,
+                "x-cdop-field-id": 287,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2365,7 +2365,7 @@
                     "Resolution of findings",
                     "Final validation report issued"
                   ],
-                  "x-cdop-field-id": 287,
+                  "x-cdop-field-id": 288,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "1..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2394,7 +2394,7 @@
                         "Completed",
                         "Not started"
                       ],
-                      "x-cdop-field-id": 288,
+                      "x-cdop-field-id": 289,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "1..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2406,7 +2406,7 @@
                     "validation_status_reason": {
                       "type": "string",
                       "description": "The reason for updating the validation status",
-                      "x-cdop-field-id": 289,
+                      "x-cdop-field-id": 290,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2418,7 +2418,7 @@
                     "is_current": {
                       "type": "boolean",
                       "description": "False for previous statuses, True for the current status.",
-                      "x-cdop-field-id": 290,
+                      "x-cdop-field-id": 291,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2460,7 +2460,7 @@
               "verification_id": {
                 "type": "string",
                 "description": "A globally unique identifier for the specific verification event or claim.",
-                "x-cdop-field-id": 291,
+                "x-cdop-field-id": 292,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2474,7 +2474,7 @@
                 "items": {
                   "type": "string",
                   "description": "A globally unique identifier for a validation or verification body (vvb).",
-                  "x-cdop-field-id": 292,
+                  "x-cdop-field-id": 293,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "0..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2496,7 +2496,7 @@
                   "Water conservation",
                   "Community benefit"
                 ],
-                "x-cdop-field-id": 293,
+                "x-cdop-field-id": 294,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2508,7 +2508,7 @@
               "verification_description": {
                 "type": "string",
                 "description": "A concise, human-readable summary of the verification scope and findings.",
-                "x-cdop-field-id": 294,
+                "x-cdop-field-id": 295,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2521,7 +2521,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The start date of the monitoring/reporting period being verified.",
-                "x-cdop-field-id": 295,
+                "x-cdop-field-id": 296,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2534,7 +2534,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The end date of the monitoring/reporting period being verified.",
-                "x-cdop-field-id": 296,
+                "x-cdop-field-id": 297,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2547,7 +2547,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The official date the verification process was completed and signed off.",
-                "x-cdop-field-id": 297,
+                "x-cdop-field-id": 298,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2559,7 +2559,7 @@
               "verified_quantity": {
                 "type": "number",
                 "description": "The final, audited, and verified net volume for this specific reporting period.",
-                "x-cdop-field-id": 298,
+                "x-cdop-field-id": 299,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2579,7 +2579,7 @@
                   "ha (Hectares)",
                   "kg_plastic (Kilograms of plastic recovered)"
                 ],
-                "x-cdop-field-id": 299,
+                "x-cdop-field-id": 300,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2591,7 +2591,7 @@
               "verification_applied_standard": {
                 "type": "string",
                 "description": "The overarching registry framework (e.g., Verra_VCS_v4.5, Gold_Standard).",
-                "x-cdop-field-id": 300,
+                "x-cdop-field-id": 301,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2603,7 +2603,7 @@
               "verification_applied_methodology_protocol": {
                 "type": "string",
                 "description": "The specific methodology version applied (e.g., VM0047_v1.0, CAR_Soil_v1.1).",
-                "x-cdop-field-id": 301,
+                "x-cdop-field-id": 302,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2617,7 +2617,7 @@
                 "items": {
                   "type": "string",
                   "description": "The direct, secure hyperlink to the official public verification report PDF.",
-                  "x-cdop-field-id": 302,
+                  "x-cdop-field-id": 303,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "1..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2631,7 +2631,7 @@
               "verification_credential_issuer_id": {
                 "type": "string",
                 "description": "The decentralized identifier (DID) of the entity issuing the digital verification token.",
-                "x-cdop-field-id": 303,
+                "x-cdop-field-id": 304,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2643,7 +2643,7 @@
               "verification_cryptographic_proof_type": {
                 "type": "string",
                 "description": "The security protocol used (e.g., Ed25519Signature2020, JSON-LD).",
-                "x-cdop-field-id": 304,
+                "x-cdop-field-id": 305,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2655,7 +2655,7 @@
               "verification_digital_signature_payload": {
                 "type": "string",
                 "description": "The actual cryptographic signature, payload hash, or verifiable presentation metadata.",
-                "x-cdop-field-id": 305,
+                "x-cdop-field-id": 306,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2667,7 +2667,7 @@
               "verification_leakage_risk_mitigation": {
                 "type": "boolean",
                 "description": "Indicates if leakage risk is accounted for on this verification event",
-                "x-cdop-field-id": 306,
+                "x-cdop-field-id": 307,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2679,7 +2679,7 @@
               "verification_leakage_risk_mitigation_strategy": {
                 "type": "string",
                 "description": "links to or summarizes the mitigation strategy for this verification event",
-                "x-cdop-field-id": 307,
+                "x-cdop-field-id": 308,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2691,7 +2691,7 @@
               "verification_leakage_deduction_quantity": {
                 "type": "number",
                 "description": "Volume deducted for this specific reporting period to account for leakage.",
-                "x-cdop-field-id": 308,
+                "x-cdop-field-id": 309,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2703,7 +2703,7 @@
               "verification_uncertainty_deduction_margin": {
                 "type": "number",
                 "description": "Percentage deduction applied for this specific reporting period for uncertainty.",
-                "x-cdop-field-id": 309,
+                "x-cdop-field-id": 310,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2715,7 +2715,7 @@
               "verification_buffer_pool_deduction_quantity": {
                 "type": "number",
                 "description": "Volume deducted for this specific reporting period and contributed to the buffer pool.",
-                "x-cdop-field-id": 310,
+                "x-cdop-field-id": 311,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2740,7 +2740,7 @@
                         "Fail (Non-compliant / verification rejected)",
                         "Pending review (Audit currently in progress)"
                       ],
-                      "x-cdop-field-id": 311,
+                      "x-cdop-field-id": 312,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2752,7 +2752,7 @@
                     "verification_audit_checkpoint_status_reason": {
                       "type": "string",
                       "description": "The reason for updating the project status",
-                      "x-cdop-field-id": 312,
+                      "x-cdop-field-id": 313,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -2764,7 +2764,7 @@
                     "is_current": {
                       "type": "boolean",
                       "description": "False for previous statuses, True for the current status.",
-                      "x-cdop-field-id": 313,
+                      "x-cdop-field-id": 314,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -3844,7 +3844,7 @@
         "expected_community_proceeds": {
           "type": "number",
           "description": "Projected percent of expected annual revenue going to Indigenous, tribal, and local communities (%)",
-          "x-cdop-field-id": 182,
+          "x-cdop-field-id": 183,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -3951,7 +3951,7 @@
                   "U98 - Undifferentiated goods- and services-producing activities of private households for own use",
                   "V99 - Activities of extraterritorial organizations and bodies"
                 ],
-                "x-cdop-field-id": 195,
+                "x-cdop-field-id": 196,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -3963,7 +3963,7 @@
               "agreement_counterparty_name": {
                 "type": "string",
                 "description": "Name of the organisation involved in a financial agreement with the project, using Legal Entity Identifier (LEI).",
-                "x-cdop-field-id": 196,
+                "x-cdop-field-id": 197,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -3983,7 +3983,7 @@
                   "grant_provider",
                   "guarantor"
                 ],
-                "x-cdop-field-id": 197,
+                "x-cdop-field-id": 198,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -5234,7 +5234,7 @@
             "CORSIA Second Phase approved (2030-2032)",
             "CORSIA Second Phase approved (2033-2035)"
           ],
-          "x-cdop-field-id": 223,
+          "x-cdop-field-id": 224,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "demand-side integrity standards",
@@ -5329,23 +5329,23 @@
                 "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "issuance.issuance[].cumulative_issued_volume"
+              },
+              "verification_id": {
+                "type": "string",
+                "description": "A globally unique identifier for the specific verification event or claim.",
+                "x-cdop-field-id": 88,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "immutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "issuance.issuance[].verification_id",
+                "x-cdop-references": "project.verification[].verification_id"
               }
             },
             "required": []
           }
-        },
-        "verification_id": {
-          "type": "string",
-          "description": "A globally unique identifier for the specific verification event or claim.",
-          "x-cdop-field-id": 88,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "0..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "immutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "issuance.verification_id",
-          "x-cdop-references": "project.verification[].verification_id"
         }
       },
       "required": []
@@ -5634,7 +5634,7 @@
         "expected_carbon_credit_price": {
           "type": "number",
           "description": "The expected price per carbon credit at which the project is to be sold (USD)",
-          "x-cdop-field-id": 186,
+          "x-cdop-field-id": 187,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -5646,7 +5646,7 @@
         "realized_transaction_price": {
           "type": "number",
           "description": "Actual price per tCO₂e achieved at point of sale under a financial agreement, in the currency specified by agreement_currency. Distinguishes realized prices from the projected expected_carbon_credit_price.",
-          "x-cdop-field-id": 208,
+          "x-cdop-field-id": 209,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -5667,7 +5667,7 @@
                 "enum": [
                   "CCP"
                 ],
-                "x-cdop-field-id": 234,
+                "x-cdop-field-id": 235,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5680,7 +5680,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation was assigned",
-                "x-cdop-field-id": 235,
+                "x-cdop-field-id": 236,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5693,7 +5693,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation expires/expired",
-                "x-cdop-field-id": 236,
+                "x-cdop-field-id": 237,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5702,10 +5702,22 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_expiry_date"
               },
+              "unit_level_accreditation_id": {
+                "type": "string",
+                "description": "Unit-level accrediation associated ID",
+                "x-cdop-field-id": 238,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_id"
+              },
               "unit_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the unit-level accreditation",
-                "x-cdop-field-id": 238,
+                "x-cdop-field-id": 239,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5717,22 +5729,11 @@
             },
             "required": [
               "unit_level_accreditation_expiry_date",
+              "unit_level_accreditation_id",
               "unit_level_accreditation_start_date",
               "unit_level_accreditation_website"
             ]
           }
-        },
-        "unit_level_accreditation_id": {
-          "type": "string",
-          "description": "Unit-level accrediation associated ID",
-          "x-cdop-field-id": 237,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "1..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "unit.unit_level_accreditation_id"
         },
         "compliance": {
           "type": "array",
@@ -5789,7 +5790,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 239,
+                "x-cdop-field-id": 240,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5802,7 +5803,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level compliance approval was assigned, therefore making the unit eligible",
-                "x-cdop-field-id": 240,
+                "x-cdop-field-id": 241,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5860,7 +5861,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 241,
+                "x-cdop-field-id": 242,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -5880,8 +5881,7 @@
       },
       "required": [
         "owner_account_id",
-        "registry_project_id",
-        "unit_level_accreditation_id"
+        "registry_project_id"
       ]
     },
     "vintage": {
@@ -6278,6 +6278,18 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_target[].overview_of_the_projects_approach_to_track_and_quantify"
               },
+              "indicator_id": {
+                "type": "string",
+                "description": "Unique ID to distinguish between different indicators of a same co-benefit",
+                "x-cdop-field-id": 162,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "cobenefits.cobenefit_target[].indicator_id"
+              },
               "unit_description": {
                 "type": "string",
                 "description": "The unit used to track and measure the co-benefit (e.g., \"Number of jobs created\" may be a unit of quantification for \"employment and labor\" co-benefit)",
@@ -6401,18 +6413,6 @@
             ]
           }
         },
-        "indicator_id": {
-          "type": "string",
-          "description": "Unique ID to distinguish between different indicators of a same co-benefit",
-          "x-cdop-field-id": 162,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "0..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "cobenefits.indicator_id"
-        },
         "cobenefit_impact": {
           "type": "array",
           "items": {
@@ -6456,10 +6456,20 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "cobenefits.cobenefit_impact[].achieved_project_impact"
               },
+              "indicator_id": {
+                "type": "string",
+                "description": "Unique ID to distinguish between different indicators of a same co-benefit",
+                "x-cdop-field-id": 172,
+                "x-cdop-cardinality": "0..1",
+                "x-cdop-data-source": "Project Developer",
+                "x-cdop-mutability": "Mutable",
+                "x-cdop-public-private": "Public",
+                "x-cdop-field-path": "cobenefits.cobenefit_impact[].indicator_id"
+              },
               "achieved_value": {
                 "type": "string",
                 "description": "Actual measured value for the co-benefit during the reporting period",
-                "x-cdop-field-id": 172,
+                "x-cdop-field-id": 173,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -6477,7 +6487,7 @@
                   "Index",
                   "Other"
                 ],
-                "x-cdop-field-id": 173,
+                "x-cdop-field-id": 174,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -6489,7 +6499,7 @@
               "supporting_evidence": {
                 "type": "string",
                 "description": "Documentation supporting ex-post outcomes (e.g. Monitoring Report)",
-                "x-cdop-field-id": 174,
+                "x-cdop-field-id": 175,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer / verification body / registry",
@@ -6507,7 +6517,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 175,
+          "x-cdop-field-id": 176,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -6530,7 +6540,7 @@
         "agreement_notes": {
           "type": "string",
           "description": "Freeform text with any additional details about the agreement, its conditions, its parties, or its insurance",
-          "x-cdop-field-id": 188,
+          "x-cdop-field-id": 189,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -6551,7 +6561,7 @@
             "grant",
             "guarantee"
           ],
-          "x-cdop-field-id": 189,
+          "x-cdop-field-id": 190,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -6569,7 +6579,7 @@
               "offtake_agreement_contracted_credit_volume": {
                 "type": "integer",
                 "description": "Volume of carbon credits contracted in the offtake agreement in tCO₂e. Required when agreement_type is forward_purchase or offtake_agreement.",
-                "x-cdop-field-id": 190,
+                "x-cdop-field-id": 191,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6581,7 +6591,7 @@
               "offtake_agreement_contracted_credit_price": {
                 "type": "number",
                 "description": "Agreed price per tCO₂e of credits in offtake_agreement_contracted_credit_volume. Optional when agreement_type is forward_purchase or offtake_agreement, otherwise not applicable.",
-                "x-cdop-field-id": 191,
+                "x-cdop-field-id": 192,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6593,7 +6603,7 @@
               "offtake_agreement_credit_vintage_start": {
                 "type": "integer",
                 "description": "Earliest vintage year (ISO 8601 year) of credits eligible for delivery under this agreement. Optional when agreement_type is forward_purchase or offtake_agreement, otherwise not applicable.",
-                "x-cdop-field-id": 192,
+                "x-cdop-field-id": 193,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6605,7 +6615,7 @@
               "offtake_agreement_credit_vintage_end": {
                 "type": "integer",
                 "description": "Latest vintage year (ISO 8601 year) of credits eligible for delivery under this agreement. Optional when agreement_type is forward_purchase or offtake_agreement, otherwise not applicable.",
-                "x-cdop-field-id": 193,
+                "x-cdop-field-id": 194,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6617,7 +6627,7 @@
               "offtake_agreement_credit_requirements": {
                 "type": "string",
                 "description": "Freeform text describing requirements (quality, certification) of credits eligible for delivery under this agreement. Optional when agreement_type is forward_purchase or offtake_agreement, otherwise not applicable.",
-                "x-cdop-field-id": 194,
+                "x-cdop-field-id": 195,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6640,7 +6650,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "ISO 8601 date on which the financial arrangement became legally binding",
-                "x-cdop-field-id": 198,
+                "x-cdop-field-id": 199,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6653,7 +6663,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "ISO 8601 date on which the arrangement is scheduled to expire or be repaid, if applicable",
-                "x-cdop-field-id": 199,
+                "x-cdop-field-id": 200,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -6669,7 +6679,7 @@
         "agreement_commitment_amount": {
           "type": "number",
           "description": "Committed amount by a counterparty organisation, in the financial agreement (USD)",
-          "x-cdop-field-id": 200,
+          "x-cdop-field-id": 201,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -6687,7 +6697,7 @@
               "agreement_insurance_policy_exists": {
                 "type": "boolean",
                 "description": "Whether an insurance policy is in place for this agreement.",
-                "x-cdop-field-id": 201,
+                "x-cdop-field-id": 202,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon insurance",
@@ -6699,7 +6709,7 @@
               "agreement_insurer_name": {
                 "type": "string",
                 "description": "Name of the insurer organisation. Required when agreement_insurance_policy_exists is true",
-                "x-cdop-field-id": 202,
+                "x-cdop-field-id": 203,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon insurance",
@@ -6711,7 +6721,7 @@
               "agreement_insurance_policy_reference": {
                 "type": "string",
                 "description": "Policy number or reference ID of the insurance policy.",
-                "x-cdop-field-id": 203,
+                "x-cdop-field-id": 204,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon insurance",
@@ -6730,7 +6740,7 @@
                   "buffer_depletion",
                   "political_risk"
                 ],
-                "x-cdop-field-id": 204,
+                "x-cdop-field-id": 205,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon insurance",
@@ -6917,7 +6927,7 @@
             "ZMW",
             "ZWL"
           ],
-          "x-cdop-field-id": 206,
+          "x-cdop-field-id": 207,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -6931,7 +6941,7 @@
           "items": {
             "type": "string",
             "description": "Name or identifier of the marketplace, exchange, or trading venue through which credits under this agreement are to be traded or settled.",
-            "x-cdop-field-id": 207,
+            "x-cdop-field-id": 208,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "financial agreement counterparty",
@@ -6953,7 +6963,7 @@
               "Equipment",
               "None"
             ],
-            "x-cdop-field-id": 209,
+            "x-cdop-field-id": 210,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "project developer",
@@ -6986,7 +6996,7 @@
             "Inactive",
             "Rejected"
           ],
-          "x-cdop-field-id": 210,
+          "x-cdop-field-id": 211,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -6998,7 +7008,7 @@
         "agreement_governing_law": {
           "type": "string",
           "description": "Governing law specified in the financial agreement.",
-          "x-cdop-field-id": 211,
+          "x-cdop-field-id": 212,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "financial agreement counterparty",
@@ -7024,7 +7034,7 @@
                   "Sponsor support",
                   "Other"
                 ],
-                "x-cdop-field-id": 214,
+                "x-cdop-field-id": 215,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7037,7 +7047,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Expected date on which funds under this agreement will be disbursed or become available to the project. Use ISO 8601 date format.",
-                "x-cdop-field-id": 215,
+                "x-cdop-field-id": 216,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7049,7 +7059,7 @@
               "funding_source_disbursement_schedule": {
                 "type": "string",
                 "description": "Freeform description of how funding will be released, for example upfront, milestone-based, quarterly, on delivery, or subject to approval steps.",
-                "x-cdop-field-id": 216,
+                "x-cdop-field-id": 217,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7061,7 +7071,7 @@
               "funding_conditions_precedent": {
                 "type": "string",
                 "description": "Freeform description of any conditions that must be satisfied before the counterparty is legally or practically required to provide funds, such as due diligence, board approval, registration, permitting, or verification milestones.",
-                "x-cdop-field-id": 217,
+                "x-cdop-field-id": 218,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7073,7 +7083,7 @@
               "funding_is_fully_committed": {
                 "type": "boolean",
                 "description": "Whether the funding under this agreement is fully committed and binding, rather than indicative, under discussion, or subject to major unresolved conditions.",
-                "x-cdop-field-id": 218,
+                "x-cdop-field-id": 219,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7094,7 +7104,7 @@
                   "Rejected",
                   "Concluded"
                 ],
-                "x-cdop-field-id": 219,
+                "x-cdop-field-id": 220,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7106,7 +7116,7 @@
               "funding_commitment_status_reason": {
                 "type": "string",
                 "description": "The reason for updating the unit status",
-                "x-cdop-field-id": 220,
+                "x-cdop-field-id": 221,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7118,7 +7128,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 221,
+                "x-cdop-field-id": 222,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "financial agreement counterparty",
@@ -7137,7 +7147,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 222,
+          "x-cdop-field-id": 223,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7159,7 +7169,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
-          "x-cdop-field-id": 242,
+          "x-cdop-field-id": 243,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -7173,7 +7183,7 @@
           "type": "string",
           "format": "date-time",
           "description": "Timestamp of the last modification of the source registry record for this project (not of the CDOP payload). Intended to be usable as a synchronisation watermark for incremental (delta) exports.",
-          "x-cdop-field-id": 243,
+          "x-cdop-field-id": 244,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -7190,15 +7200,16 @@
             "properties": {
               "registry_id": {
                 "type": "string",
-                "description": "Identifier of the registry on which the project is / was registered, taken from the CDOP registry list. References registry.registry_identifier. Unique across CDOP.",
-                "x-cdop-field-id": 244,
+                "description": "Identifier of the registry on which the project is / was registered, taken from the CDOP registry list. References registry.registry_id. Unique across CDOP.",
+                "x-cdop-field-id": 245,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
                 "x-cdop-mutability": "immutable",
                 "x-cdop-public-private": "public",
                 "x-cdop-schema": "CDOP",
-                "x-cdop-field-path": "project_registry_history.registrations[].registry_id"
+                "x-cdop-field-path": "project_registry_history.registrations[].registry_id",
+                "x-cdop-references": "registry.registry_id"
               },
               "registry_name": {
                 "type": "string",
@@ -7240,7 +7251,7 @@
                   "UNFCCC International Registry",
                   "Verra"
                 ],
-                "x-cdop-field-id": 245,
+                "x-cdop-field-id": 246,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7252,7 +7263,7 @@
               "registry_project_id": {
                 "type": "string",
                 "description": "Identifier assigned to the project by this registry (e.g. \"VCS-1234\"). Unique within the registry identified by registry_identifier.",
-                "x-cdop-field-id": 246,
+                "x-cdop-field-id": 247,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7264,7 +7275,7 @@
               "registry_project_link": {
                 "type": "string",
                 "description": "URL of the project's public page on this registry (deep link to the project record, not the registry homepage).",
-                "x-cdop-field-id": 247,
+                "x-cdop-field-id": 248,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7277,7 +7288,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date on which the project was registered on this registry (effective start date of this registration). The earliest registration_date across registrations[] is the original registration.",
-                "x-cdop-field-id": 248,
+                "x-cdop-field-id": 249,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7290,7 +7301,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date on which the project left this registry (transfer out, withdrawal or rejection). Empty while the registration is active.",
-                "x-cdop-field-id": 249,
+                "x-cdop-field-id": 250,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7302,7 +7313,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "True for the registry that currently holds the project; False for previous registrations.",
-                "x-cdop-field-id": 250,
+                "x-cdop-field-id": 251,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7314,7 +7325,7 @@
               "crediting_program_id": {
                 "type": "string",
                 "description": "Identifier of the crediting program under which the project is / was registered on this registry. crediting_program.crediting_program[].crediting_program_id",
-                "x-cdop-field-id": 254,
+                "x-cdop-field-id": 255,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "registry",
@@ -7327,7 +7338,7 @@
               "registry_account_id": {
                 "type": "string",
                 "description": "Identifier of the registry account (e.g. project developer / proponent account) that holds the project on this registry.",
-                "x-cdop-field-id": 255,
+                "x-cdop-field-id": 256,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7339,7 +7350,7 @@
               "registry_account_name": {
                 "type": "string",
                 "description": "Name of the registry account holder for the project on this registry.",
-                "x-cdop-field-id": 256,
+                "x-cdop-field-id": 257,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7376,7 +7387,7 @@
                   "Withdrawn",
                   "Rejected"
                 ],
-                "x-cdop-field-id": 251,
+                "x-cdop-field-id": 252,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7388,7 +7399,7 @@
               "status_reason": {
                 "type": "string",
                 "description": "Reason for a transfer, withdrawal or rejection on this registry.",
-                "x-cdop-field-id": 252,
+                "x-cdop-field-id": 253,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7400,7 +7411,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 253,
+                "x-cdop-field-id": 254,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "registry",
@@ -7423,7 +7434,7 @@
         "registry_id": {
           "type": "string",
           "description": "Unique identifier of the registry organisation / system in the CDOP registry list.",
-          "x-cdop-field-id": 257,
+          "x-cdop-field-id": 258,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "registry",
@@ -7472,7 +7483,7 @@
             "UNFCCC International Registry",
             "Verra"
           ],
-          "x-cdop-field-id": 258,
+          "x-cdop-field-id": 259,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "registry",
@@ -7484,7 +7495,7 @@
         "registry_website": {
           "type": "string",
           "description": "Homepage URL of the registry organisation (as opposed to registry_project_link, the project's page).",
-          "x-cdop-field-id": 259,
+          "x-cdop-field-id": 260,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -7496,7 +7507,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project this registry history describes. Join key to the Project entity",
-          "x-cdop-field-id": 260,
+          "x-cdop-field-id": 261,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "registry",
@@ -7519,7 +7530,7 @@
         "vvb_id": {
           "type": "string",
           "description": "The identifier of the VVB",
-          "x-cdop-field-id": 314,
+          "x-cdop-field-id": 315,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7537,7 +7548,7 @@
               "Validation body",
               "Verification body"
             ],
-            "x-cdop-field-id": 315,
+            "x-cdop-field-id": 316,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "1..*",
             "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7551,7 +7562,7 @@
         "accreditation": {
           "type": "string",
           "description": "List any accreditations of the VVB",
-          "x-cdop-field-id": 316,
+          "x-cdop-field-id": 317,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7563,7 +7574,7 @@
         "name": {
           "type": "string",
           "description": "Name of the VVB",
-          "x-cdop-field-id": 317,
+          "x-cdop-field-id": 318,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7598,7 +7609,7 @@
               "Other engineered removals",
               "Oceans and marine resources"
             ],
-            "x-cdop-field-id": 318,
+            "x-cdop-field-id": 319,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7612,7 +7623,7 @@
         "selection": {
           "type": "string",
           "description": "Describe how the VVB was selected",
-          "x-cdop-field-id": 319,
+          "x-cdop-field-id": 320,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7624,7 +7635,7 @@
         "team_members_and_roles": {
           "type": "string",
           "description": "List the names of any other VVB team members and their roles (FIRST NAME - LAST NAME, ROLE)",
-          "x-cdop-field-id": 320,
+          "x-cdop-field-id": 321,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -7647,7 +7658,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 321,
+          "x-cdop-field-id": 322,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7671,7 +7682,7 @@
                   "Passed",
                   "Failed"
                 ],
-                "x-cdop-field-id": 322,
+                "x-cdop-field-id": 323,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -7683,7 +7694,7 @@
               "project_status_reason": {
                 "type": "string",
                 "description": "The reason for updating the additionality status.",
-                "x-cdop-field-id": 323,
+                "x-cdop-field-id": 324,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -7695,7 +7706,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 324,
+                "x-cdop-field-id": 325,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -7713,7 +7724,7 @@
         "financial_additionality_project_cost_breakdown": {
           "type": "string",
           "description": "An itemised breakdown of all costs associated with implementing and operating the project, including both capital expenditure (CapEx) and operational expenditure (OpEx), used as an input to the financial additionality analysis.",
-          "x-cdop-field-id": 325,
+          "x-cdop-field-id": 326,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7725,7 +7736,7 @@
         "financial_additionality_project_revenue_breakdown": {
           "type": "string",
           "description": "An itemised breakdown of all revenue streams generated by the project other than carbon credit revenue, including product or service sales, cost savings, and public subsidies or grants, used as an input to the financial additionality analysis.",
-          "x-cdop-field-id": 326,
+          "x-cdop-field-id": 327,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7737,7 +7748,7 @@
         "financial_additionality_financial_indicator": {
           "type": "string",
           "description": "The financial metric selected to assess the project's financial viability (e.g. net present value (NPV), internal rate of return (IRR), or benefit-cost ratio), applied consistently throughout the financial additionality calculations.",
-          "x-cdop-field-id": 327,
+          "x-cdop-field-id": 328,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7749,7 +7760,7 @@
         "financial_additionality_financial_benchmark_calculations": {
           "type": "string",
           "description": "The underlying calculations used to derive the project's financial indicator for comparison against the chosen financial benchmark, including all assumptions, inputs, and formulas used.",
-          "x-cdop-field-id": 328,
+          "x-cdop-field-id": 329,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7761,7 +7772,7 @@
         "financial_additionality_investment_analysis_approach": {
           "type": "string",
           "description": "Indicates which financial investment analysis method is used to assess additionality: simple cost analysis, investment comparison analysis, or benchmark analysis.",
-          "x-cdop-field-id": 329,
+          "x-cdop-field-id": 330,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7773,7 +7784,7 @@
         "financial_additionality_investment_comparison_calculations": {
           "type": "string",
           "description": "The calculations comparing the financial performance (e.g. IRR or NPV) of the project against one or more realistic alternative investment options, used to support the investment comparison analysis.",
-          "x-cdop-field-id": 330,
+          "x-cdop-field-id": 331,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7785,7 +7796,7 @@
         "financial_additionality_financial_benchmark_results": {
           "type": "string",
           "description": "The outcome of comparing the project's financial indicator against the chosen financial benchmark, together with the justification for why this outcome shows the project is not financially viable without carbon credit revenue.",
-          "x-cdop-field-id": 331,
+          "x-cdop-field-id": 332,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7797,7 +7808,7 @@
         "financial_additionality_investment_comparison_results": {
           "type": "string",
           "description": "The outcome of the investment comparison analysis, which assesses whether the project is less economically attractive than one or more alternative investment options. If the project would not be chosen over more financially viable alternatives without carbon credit revenue, it may be considered additional.",
-          "x-cdop-field-id": 332,
+          "x-cdop-field-id": 333,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7809,7 +7820,7 @@
         "financial_additionality_sensitivity_analysis_results": {
           "type": "string",
           "description": "The outcome of testing how the project's financial viability conclusion changes when key assumptions (e.g. costs, revenues, discount rate) are varied within a reasonable range, demonstrating whether the conclusion is robust.",
-          "x-cdop-field-id": 333,
+          "x-cdop-field-id": 334,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7821,7 +7832,7 @@
         "financial_additionality_sensitivity_analysis_documentation": {
           "type": "string",
           "description": "Supporting evidence and documentation for the sensitivity analysis, including the assumptions tested, the ranges applied, and the sources used to justify those ranges.",
-          "x-cdop-field-id": 334,
+          "x-cdop-field-id": 335,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7833,7 +7844,7 @@
         "financial_additionality_simple_cost_analysis_details": {
           "type": "string",
           "description": "Details of the simple cost analysis, a financial additionality test that compares a project's expected costs and revenues to determine if it would be economically unattractive without carbon credit income. If the project would not generate sufficient returns, or would operate at a loss, without the added revenue from credits, it may be deemed additional.",
-          "x-cdop-field-id": 335,
+          "x-cdop-field-id": 336,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7845,7 +7856,7 @@
         "financial_additionality_simple_cost_analysis_documentation": {
           "type": "string",
           "description": "Supporting evidence and documentation for the simple cost analysis, including the cost and revenue data sources and calculations used to determine that the project would be financially unattractive without carbon credit revenue.",
-          "x-cdop-field-id": 336,
+          "x-cdop-field-id": 337,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7857,7 +7868,7 @@
         "barriers_alternative_scenario_barrier_details": {
           "type": "string",
           "description": "Demonstration that at least one plausible alternative to the project does not face the same significant barriers as the project itself.",
-          "x-cdop-field-id": 337,
+          "x-cdop-field-id": 338,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7869,7 +7880,7 @@
         "barriers_barrier_demonstration": {
           "type": "string",
           "description": "Evidence to (i) demonstrate each barrier identified as preventing the project's implementation, and (ii) show that carbon credit revenue is the key factor in overcoming each barrier.",
-          "x-cdop-field-id": 338,
+          "x-cdop-field-id": 339,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7881,7 +7892,7 @@
         "barriers_chosen_barrier_explanation_and_results": {
           "type": "string",
           "description": "Explanation of the specific barrier(s) selected for the barrier analysis and the results demonstrating that carbon credit revenue is the decisive factor in overcoming them.",
-          "x-cdop-field-id": 339,
+          "x-cdop-field-id": 340,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7893,7 +7904,7 @@
         "barriers_implementation_barriers": {
           "type": "string",
           "description": "Indicates which type of barrier analysis is conducted. Examples include: financial barriers, institutional barriers, information barriers, and other barriers specific to the project and/or the region where it is implemented, provided these are explicitly identified and elaborated in the relevant quantification methodology or other programme documents.",
-          "x-cdop-field-id": 340,
+          "x-cdop-field-id": 341,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7905,7 +7916,7 @@
         "barriers_other_additionality_approach_name": {
           "type": "string",
           "description": "The name of the standardised additionality approach used, where the project relies on an approach other than financial, barrier, or common practice analysis (e.g. a programme-specific or methodology-specific tool).",
-          "x-cdop-field-id": 341,
+          "x-cdop-field-id": 342,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7917,7 +7928,7 @@
         "barriers_other_barrier_types": {
           "type": "string",
           "description": "Description of any barrier type(s) faced by the project that fall outside the standard categories (e.g. financial, institutional, technological, information), including how these barriers were identified and assessed.",
-          "x-cdop-field-id": 342,
+          "x-cdop-field-id": 343,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7929,7 +7940,7 @@
         "common_practice_common_practice_documentation": {
           "type": "string",
           "description": "Supporting evidence and documentation for the common practice analysis, including the data sources used to identify comparable projects or activities and to calculate the level of market penetration.",
-          "x-cdop-field-id": 343,
+          "x-cdop-field-id": 344,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7941,7 +7952,7 @@
         "common_practice_common_practice_test_details": {
           "type": "string",
           "description": "Overview of the approach used to determine additionality and the methodology, carbon-crediting programme, or equivalent entity responsible for setting the threshold for market penetration.",
-          "x-cdop-field-id": 344,
+          "x-cdop-field-id": 345,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7953,7 +7964,7 @@
         "common_practice_first_of_kind_details": {
           "type": "string",
           "description": "Details and justification demonstrating that the project's mitigation activity is the first of its kind, including how it differs from existing practices or technologies within the relevant sector and/or region.",
-          "x-cdop-field-id": 345,
+          "x-cdop-field-id": 346,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7965,7 +7976,7 @@
         "common_practice_first_of_kind": {
           "type": "boolean",
           "description": "Indicates whether the project's mitigation activity implements an innovative approach or technology that sets it apart from existing practices or solutions within a given sector or region.",
-          "x-cdop-field-id": 346,
+          "x-cdop-field-id": 347,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7977,7 +7988,7 @@
         "common_practice_first_of_kind_documentation": {
           "type": "string",
           "description": "Supporting evidence and documentation substantiating the project's claim to be a first-of-its-kind mitigation activity.",
-          "x-cdop-field-id": 347,
+          "x-cdop-field-id": 348,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -7989,7 +8000,7 @@
         "common_practice_passes_common_practice_test": {
           "type": "boolean",
           "description": "Indicates whether the project passes the common practice or market penetration test, which evaluates whether a mitigation activity is already widely adopted in a sector or region. If the activity is already standard practice, it is not considered additional and is ineligible for carbon credits.",
-          "x-cdop-field-id": 348,
+          "x-cdop-field-id": 349,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8001,7 +8012,7 @@
         "common_practice_market_penetration_threshold": {
           "type": "string",
           "description": "The threshold or maximum level of market penetration or adoption below which a mitigation activity is not considered common practice, as defined by the applicable methodology or carbon-crediting programme.",
-          "x-cdop-field-id": 349,
+          "x-cdop-field-id": 350,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8013,7 +8024,7 @@
         "counterfactual_scenario_counterfactual_scenario_results": {
           "type": "string",
           "description": "A summary of the counterfactual scenario outlining what would likely have occurred in the absence of carbon finance. CO2 removals or reductions are considered additional only when measured against a conservative baseline representing this alternative scenario.",
-          "x-cdop-field-id": 350,
+          "x-cdop-field-id": 351,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8025,7 +8036,7 @@
         "counterfactual_scenario_counterfactual_scenario_documentation": {
           "type": "string",
           "description": "Supporting documentation for the counterfactual analysis, based on baselines that are project-specific, conservative, and periodically updated.",
-          "x-cdop-field-id": 351,
+          "x-cdop-field-id": 352,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8037,7 +8048,7 @@
         "counterfactual_scenario_counterfactual_scenarios": {
           "type": "string",
           "description": "The counterfactual(s), or alternative scenario(s), describing what would plausibly happen if the mitigation activity did not occur.",
-          "x-cdop-field-id": 352,
+          "x-cdop-field-id": 353,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8049,7 +8060,7 @@
         "counterfactual_scenario_exceeds_emissions_benchmark": {
           "type": "boolean",
           "description": "Indicates whether the project's mitigation activity achieves emission reductions and/or removals beyond the applicable performance benchmark, a requirement for demonstrating additionality under a performance-based approach.",
-          "x-cdop-field-id": 353,
+          "x-cdop-field-id": 354,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8061,7 +8072,7 @@
         "counterfactual_scenario_alternative_scenario_barrier_documentation": {
           "type": "string",
           "description": "Supporting evidence and documentation for the alternative scenario barrier analysis, demonstrating that identified alternatives to the project do not face the same barriers as the project.",
-          "x-cdop-field-id": 354,
+          "x-cdop-field-id": 355,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8073,7 +8084,7 @@
         "financial_additionality_carbon_finance_dependency_demonstration": {
           "type": "string",
           "description": "Evidence demonstrating that the project's implementation is contingent on, or directly enabled by, carbon credit revenue (e.g. financial modelling, board minutes, or investment decisions referencing carbon finance).",
-          "x-cdop-field-id": 355,
+          "x-cdop-field-id": 356,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8085,7 +8096,7 @@
         "financial_additionality_sensitivity_analysis": {
           "type": "boolean",
           "description": "Indicates whether a sensitivity analysis has been conducted to show whether the conclusion regarding financial attractiveness is robust to reasonable variation in the critical assumptions.",
-          "x-cdop-field-id": 356,
+          "x-cdop-field-id": 357,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8097,7 +8108,7 @@
         "financial_additionality_low_capex_relative_to_opex": {
           "type": "boolean",
           "description": "Indicates whether the project has no other significant income streams and/or minimal capital expenditure relative to operational expenditure — a condition under which a simplified cost analysis, rather than IRR/NPV benchmarking, may be used to demonstrate financial additionality.",
-          "x-cdop-field-id": 357,
+          "x-cdop-field-id": 358,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8109,7 +8120,7 @@
         "financial_additionality_direct_result_of_carbon_finance": {
           "type": "boolean",
           "description": "Indicates whether the project is not financially feasible, or is less financially attractive than alternative activities, in the absence of carbon credit revenue.",
-          "x-cdop-field-id": 358,
+          "x-cdop-field-id": 359,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8121,7 +8132,7 @@
         "financial_additionality_financial_benchmark_approach": {
           "type": "boolean",
           "description": "Indicates whether a benchmark approach is used, comparing the project's expected return (e.g. IRR or NPV) to a predefined financial benchmark. If the project's return falls below this benchmark without carbon credit revenue, it may be considered financially additional.",
-          "x-cdop-field-id": 359,
+          "x-cdop-field-id": 360,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8133,7 +8144,7 @@
         "financial_additionality_carbon_revenue_decisive_for_barrier": {
           "type": "boolean",
           "description": "Indicates whether carbon credit revenue is the decisive factor in overcoming an identified implementation barrier (e.g. financial, technical, regulatory, or market-related) that would otherwise prevent the project from being implemented.",
-          "x-cdop-field-id": 360,
+          "x-cdop-field-id": 361,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8152,7 +8163,7 @@
             "Performance-based approach",
             "Regulatory analysis"
           ],
-          "x-cdop-field-id": 361,
+          "x-cdop-field-id": 362,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -8164,7 +8175,7 @@
         "general_additionality_approaches_used_explanation": {
           "type": "string",
           "description": "Provide explanation of the applicability of the additionality approach(es) applied to the project (e.g. financial additionality, barrier analysis, common practice test, performance-based approach), used to ensure carbon credits are granted only to activities that would not have occurred without the incentive provided by carbon credit revenue.",
-          "x-cdop-field-id": 362,
+          "x-cdop-field-id": 363,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8176,7 +8187,7 @@
         "general_credits_considered_before_start_date": {
           "type": "boolean",
           "description": "Indicates whether carbon revenue was considered or planned for prior to the project's start date. Evidence of such \"prior consideration\" helps demonstrate that the project would not have been developed without the financial incentive from carbon credits.",
-          "x-cdop-field-id": 363,
+          "x-cdop-field-id": 364,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8188,7 +8199,7 @@
         "general_standardized_additionality_results": {
           "type": "string",
           "description": "The outcome of applying the chosen standardised additionality approach (e.g. a positive list, performance benchmark, or activity-specific tool), including the conclusion reached on the project's additionality status.",
-          "x-cdop-field-id": 364,
+          "x-cdop-field-id": 365,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8200,7 +8211,7 @@
         "general_prior_consideration_details": {
           "type": "string",
           "description": "Details of when and how carbon credit revenue was considered or planned for prior to the project's start date, including relevant dates and decisions.",
-          "x-cdop-field-id": 365,
+          "x-cdop-field-id": 366,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8212,7 +8223,7 @@
         "general_prior_consideration_evidence": {
           "type": "string",
           "description": "Supporting evidence substantiating that carbon credit revenue was considered prior to the project's start date (e.g. feasibility studies, board approvals, letters of intent, or correspondence with buyers or registries dated before the start date).",
-          "x-cdop-field-id": 366,
+          "x-cdop-field-id": 367,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8224,7 +8235,7 @@
         "general_other_additionality_evidence": {
           "type": "string",
           "description": "Supporting evidence for any additionality measure(s) used by the project that are not covered by the standard financial, barrier, common practice, or performance-based approaches.",
-          "x-cdop-field-id": 367,
+          "x-cdop-field-id": 368,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8236,7 +8247,7 @@
         "general_uses_other_standardized_approach": {
           "type": "boolean",
           "description": "Indicates whether the project uses a standardised approach, other than financial, barrier, or common practice analysis, to demonstrate additionality.",
-          "x-cdop-field-id": 368,
+          "x-cdop-field-id": 369,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8248,7 +8259,7 @@
         "lockin_risk_applicable_activities_technologies": {
           "type": "string",
           "description": "The activities and/or technologies to which the standardised additionality approach applies. The approach must be defined at an appropriate level of aggregation of technologies/activities and at a high level of stringency.",
-          "x-cdop-field-id": 369,
+          "x-cdop-field-id": 370,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8260,7 +8271,7 @@
         "performance_additionality_performance_based_additionality_results": {
           "type": "string",
           "description": "The outcome of the performance-based additionality assessment, showing how the project's actual emission reductions and/or removals compare against the applicable performance threshold or benchmark.",
-          "x-cdop-field-id": 370,
+          "x-cdop-field-id": 371,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8272,7 +8283,7 @@
         "performance_additionality_performance_based_additionality_evidence": {
           "type": "string",
           "description": "Supporting evidence and documentation for the performance-based additionality assessment, including the data and methodology used to measure the project's performance against the applicable benchmark.",
-          "x-cdop-field-id": 371,
+          "x-cdop-field-id": 372,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8284,7 +8295,7 @@
         "regulatory_additionality_regulatory_surplus_justification": {
           "type": "string",
           "description": "Overview of the applicable laws and regulations used to justify regulatory additionality, by demonstrating that the mitigation activity is not legally required.",
-          "x-cdop-field-id": 372,
+          "x-cdop-field-id": 373,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8296,7 +8307,7 @@
         "regulatory_additionality_legal_regulatory_additionality_documentation": {
           "type": "string",
           "description": "Supporting documentation demonstrating that the project's mitigation activity is not mandated by, and/or exceeds the requirements of, applicable laws, regulations, or other binding obligations.",
-          "x-cdop-field-id": 373,
+          "x-cdop-field-id": 374,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8308,7 +8319,7 @@
         "regulatory_additionality_exceeds_legal_requirements": {
           "type": "boolean",
           "description": "Indicates whether the project's mitigation activity goes beyond what is required by existing applicable laws, regulations, or other binding obligations — a condition for demonstrating regulatory additionality.",
-          "x-cdop-field-id": 374,
+          "x-cdop-field-id": 375,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8320,7 +8331,7 @@
         "lockin_risk_country_ltleds_compatibility": {
           "type": "string",
           "description": "Assessment of whether the project's technology or activity is compatible with the host country's Long-Term Low-Emission Development Strategy (LT-LEDS) and decarbonisation pathway, used to evaluate the risk that the project locks in high-emission infrastructure or practices.",
-          "x-cdop-field-id": 375,
+          "x-cdop-field-id": 376,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8332,7 +8343,7 @@
         "lockin_risk_project_scale": {
           "type": "string",
           "description": "The scale of the project (e.g. capacity, output, or size classification), used to assess lock-in risk, since larger-scale, longer-lived assets can pose a greater risk of locking in emissions-intensive infrastructure or practices.",
-          "x-cdop-field-id": 376,
+          "x-cdop-field-id": 377,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8344,7 +8355,7 @@
         "lockin_risk_technology_emissions_intensity": {
           "type": "string",
           "description": "The emissions intensity of the technology or activity implemented by the project, relative to lower-carbon alternatives, used to assess the risk that the project locks in higher-emitting technology over its operational lifetime.",
-          "x-cdop-field-id": 377,
+          "x-cdop-field-id": 378,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8356,7 +8367,7 @@
         "performance_additionality_performance_indicator_description": {
           "type": "string",
           "description": "Description of the specific performance indicator (e.g. emissions per unit of output) used to measure the project's performance against the applicable performance-based additionality benchmark.",
-          "x-cdop-field-id": 378,
+          "x-cdop-field-id": 379,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8368,7 +8379,7 @@
         "performance_additionality_performance_threshold_description": {
           "type": "string",
           "description": "Description of the performance threshold or benchmark value that the project's performance indicator must meet or exceed to demonstrate additionality under the performance-based approach.",
-          "x-cdop-field-id": 379,
+          "x-cdop-field-id": 380,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8380,7 +8391,7 @@
         "performance_additionality_performance_threshold_validity_period": {
           "type": "string",
           "description": "The period for which the applicable performance threshold or benchmark remains valid before it must be reviewed or updated (e.g. in line with methodology or programme review cycles).",
-          "x-cdop-field-id": 380,
+          "x-cdop-field-id": 381,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8392,7 +8403,7 @@
         "regulatory_additionality_regulatory_additionality_determination_method": {
           "type": "string",
           "description": "The method used to determine regulatory additionality (e.g. legal analysis of applicable laws and regulations, assessment of enforcement levels, or a positive list of activities), as specified by the applicable methodology or carbon-crediting programme.",
-          "x-cdop-field-id": 381,
+          "x-cdop-field-id": 382,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8404,7 +8415,7 @@
         "general_additionality_conclusion": {
           "type": "string",
           "description": "Overall conclusion of additionality with supporting explanation",
-          "x-cdop-field-id": 382,
+          "x-cdop-field-id": 383,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -8428,7 +8439,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 383,
+          "x-cdop-field-id": 384,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -8945,7 +8956,7 @@
                 "WCC - Carbon Calculation Spreadsheet",
                 "Peatland Code - Emissions Calculator"
               ],
-              "x-cdop-field-id": 384,
+              "x-cdop-field-id": 385,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "project developer",
@@ -9003,7 +9014,7 @@
                 "Verra",
                 "Woodland Carbon Code"
               ],
-              "x-cdop-field-id": 386,
+              "x-cdop-field-id": 387,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "project developer",
@@ -9015,7 +9026,7 @@
             "methodology_code": {
               "type": "string",
               "description": "The methodology's published code, e.g. VM0007. Optional because some programmes do not issue codes.",
-              "x-cdop-field-id": 387,
+              "x-cdop-field-id": 388,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9032,7 +9043,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The ID of a project's chosen methodology/ies",
-          "x-cdop-field-id": 385,
+          "x-cdop-field-id": 386,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -9051,7 +9062,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 388,
+          "x-cdop-field-id": 389,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -9064,7 +9075,7 @@
         "methodology_version_id": {
           "type": "string",
           "description": "Unique key for this version of the methodology.",
-          "x-cdop-field-id": 389,
+          "x-cdop-field-id": 390,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "carbon crediting program",
@@ -9076,7 +9087,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The methodology this version belongs to.",
-          "x-cdop-field-id": 390,
+          "x-cdop-field-id": 391,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "carbon crediting program",
@@ -9093,7 +9104,7 @@
             "version_label": {
               "type": "string",
               "description": "The version as published, e.g. '1.6' or '2024.1'.",
-              "x-cdop-field-id": 391,
+              "x-cdop-field-id": 392,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "1..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9106,7 +9117,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version was published.",
-              "x-cdop-field-id": 395,
+              "x-cdop-field-id": 396,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9119,7 +9130,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version came into force.",
-              "x-cdop-field-id": 396,
+              "x-cdop-field-id": 397,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9132,7 +9143,7 @@
               "type": "string",
               "format": "date",
               "description": "Date this version was withdrawn. Blank if still available.",
-              "x-cdop-field-id": 397,
+              "x-cdop-field-id": 398,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9144,7 +9155,7 @@
             "version_document_url": {
               "type": "string",
               "description": "Link to the published document for this version.",
-              "x-cdop-field-id": 398,
+              "x-cdop-field-id": 399,
               "x-cdop-pre-issuance-inclusion": "yes",
               "x-cdop-cardinality": "0..1",
               "x-cdop-data-source": "carbon crediting program",
@@ -9174,7 +9185,7 @@
                   "Superseded",
                   "Withdrawn"
                 ],
-                "x-cdop-field-id": 392,
+                "x-cdop-field-id": 393,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -9191,7 +9202,7 @@
                   "Methodology retired",
                   "Grace period ended"
                 ],
-                "x-cdop-field-id": 393,
+                "x-cdop-field-id": 394,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -9203,7 +9214,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 394,
+                "x-cdop-field-id": 395,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "carbon crediting program",
@@ -9232,7 +9243,7 @@
         "project_id": {
           "type": "string",
           "description": "The globally unique identifier for the project. Join key to the Project entity",
-          "x-cdop-field-id": 399,
+          "x-cdop-field-id": 400,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -9245,7 +9256,7 @@
         "project_methodology_history_id": {
           "type": "string",
           "description": "Unique key for this row.",
-          "x-cdop-field-id": 400,
+          "x-cdop-field-id": 401,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -9257,7 +9268,7 @@
         "methodology_id": {
           "type": "string",
           "description": "The methodology used in this period.",
-          "x-cdop-field-id": 401,
+          "x-cdop-field-id": 402,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "project developer",
@@ -9270,7 +9281,7 @@
         "methodology_version_id": {
           "type": "string",
           "description": "The version used. Blank where a methodology is expected but no version chosen yet.",
-          "x-cdop-field-id": 402,
+          "x-cdop-field-id": 403,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -9295,7 +9306,7 @@
                   "Active",
                   "Superseded"
                 ],
-                "x-cdop-field-id": 403,
+                "x-cdop-field-id": 404,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -9313,7 +9324,7 @@
                   "Project design change",
                   "VVB requirement"
                 ],
-                "x-cdop-field-id": 404,
+                "x-cdop-field-id": 405,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -9325,7 +9336,7 @@
               "is_current": {
                 "type": "boolean",
                 "description": "False for previous statuses, True for the current status.",
-                "x-cdop-field-id": 405,
+                "x-cdop-field-id": 406,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -9345,7 +9356,7 @@
           "type": "string",
           "format": "date",
           "description": "When this methodology version came into use for this project.",
-          "x-cdop-field-id": 406,
+          "x-cdop-field-id": 407,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",
@@ -9358,7 +9369,7 @@
           "type": "string",
           "format": "date",
           "description": "When it stopped being used. Blank if still in use.",
-          "x-cdop-field-id": 407,
+          "x-cdop-field-id": 408,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "project developer",

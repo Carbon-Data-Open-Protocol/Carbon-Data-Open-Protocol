@@ -18,7 +18,7 @@
               "verification_id": {
                 "type": "string",
                 "description": "A globally unique identifier for the specific verification event or claim.",
-                "x-cdop-field-id": 291,
+                "x-cdop-field-id": 292,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -32,7 +32,7 @@
                 "items": {
                   "type": "string",
                   "description": "A globally unique identifier for a validation or verification body (vvb).",
-                  "x-cdop-field-id": 292,
+                  "x-cdop-field-id": 293,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "0..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -54,7 +54,7 @@
                   "Water conservation",
                   "Community benefit"
                 ],
-                "x-cdop-field-id": 293,
+                "x-cdop-field-id": 294,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -66,7 +66,7 @@
               "verification_description": {
                 "type": "string",
                 "description": "A concise, human-readable summary of the verification scope and findings.",
-                "x-cdop-field-id": 294,
+                "x-cdop-field-id": 295,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -79,7 +79,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The start date of the monitoring/reporting period being verified.",
-                "x-cdop-field-id": 295,
+                "x-cdop-field-id": 296,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -92,7 +92,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The end date of the monitoring/reporting period being verified.",
-                "x-cdop-field-id": 296,
+                "x-cdop-field-id": 297,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -105,7 +105,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "The official date the verification process was completed and signed off.",
-                "x-cdop-field-id": 297,
+                "x-cdop-field-id": 298,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -117,7 +117,7 @@
               "verified_quantity": {
                 "type": "number",
                 "description": "The final, audited, and verified net volume for this specific reporting period.",
-                "x-cdop-field-id": 298,
+                "x-cdop-field-id": 299,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -137,7 +137,7 @@
                   "ha (Hectares)",
                   "kg_plastic (Kilograms of plastic recovered)"
                 ],
-                "x-cdop-field-id": 299,
+                "x-cdop-field-id": 300,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -149,7 +149,7 @@
               "verification_applied_standard": {
                 "type": "string",
                 "description": "The overarching registry framework (e.g., Verra_VCS_v4.5, Gold_Standard).",
-                "x-cdop-field-id": 300,
+                "x-cdop-field-id": 301,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -161,7 +161,7 @@
               "verification_applied_methodology_protocol": {
                 "type": "string",
                 "description": "The specific methodology version applied (e.g., VM0047_v1.0, CAR_Soil_v1.1).",
-                "x-cdop-field-id": 301,
+                "x-cdop-field-id": 302,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -175,7 +175,7 @@
                 "items": {
                   "type": "string",
                   "description": "The direct, secure hyperlink to the official public verification report PDF.",
-                  "x-cdop-field-id": 302,
+                  "x-cdop-field-id": 303,
                   "x-cdop-pre-issuance-inclusion": "yes",
                   "x-cdop-cardinality": "1..*",
                   "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -189,7 +189,7 @@
               "verification_credential_issuer_id": {
                 "type": "string",
                 "description": "The decentralized identifier (DID) of the entity issuing the digital verification token.",
-                "x-cdop-field-id": 303,
+                "x-cdop-field-id": 304,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -201,7 +201,7 @@
               "verification_cryptographic_proof_type": {
                 "type": "string",
                 "description": "The security protocol used (e.g., Ed25519Signature2020, JSON-LD).",
-                "x-cdop-field-id": 304,
+                "x-cdop-field-id": 305,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -213,7 +213,7 @@
               "verification_digital_signature_payload": {
                 "type": "string",
                 "description": "The actual cryptographic signature, payload hash, or verifiable presentation metadata.",
-                "x-cdop-field-id": 305,
+                "x-cdop-field-id": 306,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -225,7 +225,7 @@
               "verification_leakage_risk_mitigation": {
                 "type": "boolean",
                 "description": "Indicates if leakage risk is accounted for on this verification event",
-                "x-cdop-field-id": 306,
+                "x-cdop-field-id": 307,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -237,7 +237,7 @@
               "verification_leakage_risk_mitigation_strategy": {
                 "type": "string",
                 "description": "links to or summarizes the mitigation strategy for this verification event",
-                "x-cdop-field-id": 307,
+                "x-cdop-field-id": 308,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -249,7 +249,7 @@
               "verification_leakage_deduction_quantity": {
                 "type": "number",
                 "description": "Volume deducted for this specific reporting period to account for leakage.",
-                "x-cdop-field-id": 308,
+                "x-cdop-field-id": 309,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -261,7 +261,7 @@
               "verification_uncertainty_deduction_margin": {
                 "type": "number",
                 "description": "Percentage deduction applied for this specific reporting period for uncertainty.",
-                "x-cdop-field-id": 309,
+                "x-cdop-field-id": 310,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -273,7 +273,7 @@
               "verification_buffer_pool_deduction_quantity": {
                 "type": "number",
                 "description": "Volume deducted for this specific reporting period and contributed to the buffer pool.",
-                "x-cdop-field-id": 310,
+                "x-cdop-field-id": 311,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -298,7 +298,7 @@
                         "Fail (Non-compliant / verification rejected)",
                         "Pending review (Audit currently in progress)"
                       ],
-                      "x-cdop-field-id": 311,
+                      "x-cdop-field-id": 312,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -310,7 +310,7 @@
                     "verification_audit_checkpoint_status_reason": {
                       "type": "string",
                       "description": "The reason for updating the project status",
-                      "x-cdop-field-id": 312,
+                      "x-cdop-field-id": 313,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -322,7 +322,7 @@
                     "is_current": {
                       "type": "boolean",
                       "description": "False for previous statuses, True for the current status.",
-                      "x-cdop-field-id": 313,
+                      "x-cdop-field-id": 314,
                       "x-cdop-pre-issuance-inclusion": "yes",
                       "x-cdop-cardinality": "0..1",
                       "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",

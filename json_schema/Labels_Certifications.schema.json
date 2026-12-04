@@ -19,7 +19,7 @@
             "CORSIA Second Phase approved (2030-2032)",
             "CORSIA Second Phase approved (2033-2035)"
           ],
-          "x-cdop-field-id": 223,
+          "x-cdop-field-id": 224,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "demand-side integrity standards",
@@ -40,7 +40,7 @@
           "items": {
             "type": "string",
             "description": "The project's ID within the compliance scheme, if applicable.",
-            "x-cdop-field-id": 224,
+            "x-cdop-field-id": 225,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "1..*",
             "x-cdop-data-source": "market regulators",
@@ -60,7 +60,7 @@
               "other_accreditation": {
                 "type": "string",
                 "description": "Any other expected accreditations.",
-                "x-cdop-field-id": 225,
+                "x-cdop-field-id": 226,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -72,7 +72,7 @@
               "other_accreditation_supporting_document": {
                 "type": "string",
                 "description": "Any other expected accreditations' documentation.",
-                "x-cdop-field-id": 226,
+                "x-cdop-field-id": 227,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -91,7 +91,7 @@
                   "Social Carbon",
                   "ABACUS"
                 ],
-                "x-cdop-field-id": 227,
+                "x-cdop-field-id": 228,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -104,7 +104,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation was given",
-                "x-cdop-field-id": 228,
+                "x-cdop-field-id": 229,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -117,7 +117,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level accreditation expires/expired",
-                "x-cdop-field-id": 229,
+                "x-cdop-field-id": 230,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -129,7 +129,7 @@
               "project_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the project's accreditation",
-                "x-cdop-field-id": 230,
+                "x-cdop-field-id": 231,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -201,7 +201,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 231,
+                "x-cdop-field-id": 232,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "market regulators",
@@ -214,7 +214,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date that the project-level compliance approval was given, therefore making the project eligible",
-                "x-cdop-field-id": 232,
+                "x-cdop-field-id": 233,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -272,7 +272,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 233,
+                "x-cdop-field-id": 234,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "0..1",
                 "x-cdop-data-source": "project developer",
@@ -306,7 +306,7 @@
                 "enum": [
                   "CCP"
                 ],
-                "x-cdop-field-id": 234,
+                "x-cdop-field-id": 235,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -319,7 +319,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation was assigned",
-                "x-cdop-field-id": 235,
+                "x-cdop-field-id": 236,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -332,7 +332,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level accreditation expires/expired",
-                "x-cdop-field-id": 236,
+                "x-cdop-field-id": 237,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -341,10 +341,22 @@
                 "x-cdop-schema": "CDOP",
                 "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_expiry_date"
               },
+              "unit_level_accreditation_id": {
+                "type": "string",
+                "description": "Unit-level accrediation associated ID",
+                "x-cdop-field-id": 238,
+                "x-cdop-pre-issuance-inclusion": "yes",
+                "x-cdop-cardinality": "1..1",
+                "x-cdop-data-source": "project developer",
+                "x-cdop-mutability": "mutable",
+                "x-cdop-public-private": "public",
+                "x-cdop-schema": "CDOP",
+                "x-cdop-field-path": "unit.accreditation[].unit_level_accreditation_id"
+              },
               "unit_level_accreditation_website": {
                 "type": "string",
                 "description": "Link to the webpage of the unit-level accreditation",
-                "x-cdop-field-id": 238,
+                "x-cdop-field-id": 239,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -356,22 +368,11 @@
             },
             "required": [
               "unit_level_accreditation_expiry_date",
+              "unit_level_accreditation_id",
               "unit_level_accreditation_start_date",
               "unit_level_accreditation_website"
             ]
           }
-        },
-        "unit_level_accreditation_id": {
-          "type": "string",
-          "description": "Unit-level accrediation associated ID",
-          "x-cdop-field-id": 237,
-          "x-cdop-pre-issuance-inclusion": "yes",
-          "x-cdop-cardinality": "1..1",
-          "x-cdop-data-source": "project developer",
-          "x-cdop-mutability": "mutable",
-          "x-cdop-public-private": "public",
-          "x-cdop-schema": "CDOP",
-          "x-cdop-field-path": "unit.unit_level_accreditation_id"
         },
         "compliance": {
           "type": "array",
@@ -428,7 +429,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 239,
+                "x-cdop-field-id": 240,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -441,7 +442,7 @@
                 "type": "string",
                 "format": "date",
                 "description": "Date the unit-level compliance approval was assigned, therefore making the unit eligible",
-                "x-cdop-field-id": 240,
+                "x-cdop-field-id": 241,
                 "x-cdop-pre-issuance-inclusion": "no",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -499,7 +500,7 @@
                   "CORSIA Second Phase scope (2030-2032)",
                   "CORSIA Second Phase scope (2033-2035)"
                 ],
-                "x-cdop-field-id": 241,
+                "x-cdop-field-id": 242,
                 "x-cdop-pre-issuance-inclusion": "yes",
                 "x-cdop-cardinality": "1..1",
                 "x-cdop-data-source": "project developer",
@@ -517,9 +518,7 @@
           }
         }
       },
-      "required": [
-        "unit_level_accreditation_id"
-      ]
+      "required": []
     }
   },
   "required": [

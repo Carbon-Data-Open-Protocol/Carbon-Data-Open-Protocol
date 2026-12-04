@@ -12,7 +12,7 @@
         "vvb_id": {
           "type": "string",
           "description": "The identifier of the VVB",
-          "x-cdop-field-id": 314,
+          "x-cdop-field-id": 315,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -30,7 +30,7 @@
               "Validation body",
               "Verification body"
             ],
-            "x-cdop-field-id": 315,
+            "x-cdop-field-id": 316,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "1..*",
             "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -44,7 +44,7 @@
         "accreditation": {
           "type": "string",
           "description": "List any accreditations of the VVB",
-          "x-cdop-field-id": 316,
+          "x-cdop-field-id": 317,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -56,7 +56,7 @@
         "name": {
           "type": "string",
           "description": "Name of the VVB",
-          "x-cdop-field-id": 317,
+          "x-cdop-field-id": 318,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "1..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -91,7 +91,7 @@
               "Other engineered removals",
               "Oceans and marine resources"
             ],
-            "x-cdop-field-id": 318,
+            "x-cdop-field-id": 319,
             "x-cdop-pre-issuance-inclusion": "yes",
             "x-cdop-cardinality": "0..*",
             "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -105,7 +105,7 @@
         "selection": {
           "type": "string",
           "description": "Describe how the VVB was selected",
-          "x-cdop-field-id": 319,
+          "x-cdop-field-id": 320,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
@@ -117,7 +117,7 @@
         "team_members_and_roles": {
           "type": "string",
           "description": "List the names of any other VVB team members and their roles (FIRST NAME - LAST NAME, ROLE)",
-          "x-cdop-field-id": 320,
+          "x-cdop-field-id": 321,
           "x-cdop-pre-issuance-inclusion": "yes",
           "x-cdop-cardinality": "0..1",
           "x-cdop-data-source": "validation and verification body (VVB)/ certification bodies/ third party auditors",
