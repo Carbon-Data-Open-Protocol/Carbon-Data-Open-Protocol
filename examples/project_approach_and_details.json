@@ -1,16 +1,16 @@
 {
   "crediting_program": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "crediting_program": [
       {
         "crediting_program_name": "Verra",
-        "crediting_program_id": "CP-VERRA",
+        "crediting_program_id": "2a6d9f43-8e1c-4b75-9d20-5f7c3e8a1b96",
         "is_current": true
       }
     ]
   },
   "standard": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "standard": [
       {
         "standard_name": "Verified Carbon Standard (VCS)",
@@ -26,7 +26,7 @@
   },
   "project": {
     "project_name": "Mida Creek Mangrove Restoration Project",
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "project_description": "The Mida Creek Mangrove Restoration Project restores and protects approximately 1,200 hectares of degraded mangrove ecosystems along the Kenyan coast. Activities include active replanting of native mangrove species, removal of invasive vegetation, and community-based monitoring. The project generates carbon credits through sequestration and avoidance of further degradation, while delivering co-benefits including biodiversity habitat, coastal protection, and livelihood support for local fishing communities.",
     "project_design_document_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
     "program_type": "Standalone project",
@@ -60,7 +60,7 @@
     ]
   },
   "project_stakeholder": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "project_developer_name": "Blue Carbon Kenya Ltd",
     "project_developer_website": "https://bluecarbon.example.ke",
     "project_developer_email": "projects@bluecarbon.example.ke",

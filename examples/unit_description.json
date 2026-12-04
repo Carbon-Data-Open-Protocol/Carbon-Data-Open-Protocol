@@ -1,6 +1,6 @@
 {
   "unit": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "registry_project_id": "VCS-4721",
     "descriptor": [
       {
@@ -8,7 +8,7 @@
         "type": "VCU"
       }
     ],
-    "owner_account_id": "VCS-ACC-00183722",
+    "owner_account_id": "8b5c3a1f-6d9e-4c28-9f47-2e1b7a4d6c80",
     "retirement": [
       {
         "retirement_beneficiary": "Acme Corporation",

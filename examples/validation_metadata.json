@@ -2,9 +2,9 @@
   "project": {
     "validation": [
       {
-        "validation_id": "VAL-VCS-4721-1",
+        "validation_id": "c4a9e2d7-1b6f-4e83-a05c-7d2f9b8e3a61",
         "validation_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "validation_type": "Project validation",
         "validation_is_planned": false,

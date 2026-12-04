@@ -1,23 +1,23 @@
 {
   "registry": {
-    "project_id": "VCS-4721",
-    "registry_id": "REG-VERRA",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "registry_id": "b7e41d06-2c9a-4f35-8e1b-6a0d9c3f7e28",
     "registry_name": "Verra",
     "registry_website": "https://registry.verra.org"
   },
   "project_registry_history": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "last_updated_at": "2025-05-05T12:00:00Z",
     "registrations": [
       {
-        "registry_id": "REG-VERRA",
+        "registry_id": "b7e41d06-2c9a-4f35-8e1b-6a0d9c3f7e28",
         "registry_name": "Verra",
         "registry_project_id": "VCS-4721",
         "registry_project_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
         "registration_date": "2023-06-01",
         "is_current": true,
-        "crediting_program_id": "CP-VERRA",
-        "registry_account_id": "VCS-ACC-00091544",
+        "crediting_program_id": "2a6d9f43-8e1c-4b75-9d20-5f7c3e8a1b96",
+        "registry_account_id": "3e8f1d6b-9c42-4a75-b0e3-6f2a8d5c1b94",
         "registry_account_name": "Blue Carbon Kenya Ltd"
       }
     ],

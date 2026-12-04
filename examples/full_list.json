@@ -14,7 +14,7 @@
       }
     ],
     "project_name": "Mida Creek Mangrove Restoration Project",
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "project_description": "The Mida Creek Mangrove Restoration Project restores and protects approximately 1,200 hectares of degraded mangrove ecosystems along the Kenyan coast. Activities include active replanting of native mangrove species, removal of invasive vegetation, and community-based monitoring. The project generates carbon credits through sequestration and avoidance of further degradation, while delivering co-benefits including biodiversity habitat, coastal protection, and livelihood support for local fishing communities.",
     "project_design_document_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
     "program_type": "Standalone project",
@@ -132,9 +132,9 @@
     ],
     "validation": [
       {
-        "validation_id": "VAL-VCS-4721-1",
+        "validation_id": "c4a9e2d7-1b6f-4e83-a05c-7d2f9b8e3a61",
         "validation_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "validation_type": "Project validation",
         "validation_is_planned": false,
@@ -197,9 +197,9 @@
     ],
     "verification": [
       {
-        "verification_id": "VER-VCS-4721-2023",
+        "verification_id": "5e1d8b3c-9a74-4f26-b8e0-2c6a4f9d1e57",
         "verification_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "verification_claim_type": "Carbon removal",
         "verification_description": "First verification of carbon removals from mangrove restoration for the 2023 monitoring period, including a site visit from 2024-02-05 to 2024-02-12.",
@@ -240,9 +240,9 @@
         ]
       },
       {
-        "verification_id": "VER-VCS-4721-2024",
+        "verification_id": "a83f6c21-4d9e-4b57-9f12-8e5b0d7c3a94",
         "verification_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "verification_claim_type": "Carbon removal",
         "verification_description": "Second verification of carbon removals from mangrove restoration for the 2024 monitoring period, including a site visit from 2025-02-03 to 2025-02-10.",
@@ -280,7 +280,7 @@
     ]
   },
   "project_stakeholder": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "location": [
       {
         "country_code": "KEN",
@@ -337,7 +337,7 @@
     ]
   },
   "facility": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "location": [
       {
         "country_code": "KEN",
@@ -352,7 +352,7 @@
     ]
   },
   "geolocation_file": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "location": [
       {
         "file_name": "mida_creek_project_boundary",
@@ -366,11 +366,11 @@
     ]
   },
   "crediting_program": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "crediting_program": [
       {
         "crediting_program_name": "Verra",
-        "crediting_program_id": "CP-VERRA",
+        "crediting_program_id": "2a6d9f43-8e1c-4b75-9d20-5f7c3e8a1b96",
         "is_current": true
       }
     ],
@@ -381,7 +381,7 @@
     ]
   },
   "standard": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "standard": [
       {
         "standard_name": "Verified Carbon Standard (VCS)",
@@ -397,8 +397,8 @@
     "carbon_standard_level_accreditation": "ICVCM"
   },
   "methodology": {
-    "project_id": "VCS-4721",
-    "methodology_id": "METH-VM0033",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
     "details": {
       "methodology_name": "VCS - VM0033",
       "crediting_program": "Verra",
@@ -406,9 +406,9 @@
     }
   },
   "methodology_version": {
-    "project_id": "VCS-4721",
-    "methodology_version_id": "METH-VM0033-V2.1",
-    "methodology_id": "METH-VM0033",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "methodology_version_id": "d94b2c7e-5a18-4f63-a2e9-8c4d1b6f3a05",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
     "details": {
       "version_label": "2.1",
       "version_document_url": "https://verra.org/methodologies/vm0033-methodology-for-tidal-wetland-and-seagrass-restoration-v2-1/"
@@ -425,10 +425,10 @@
     ]
   },
   "project_methodology_history": {
-    "project_id": "VCS-4721",
-    "project_methodology_history_id": "PMH-VCS-4721-1",
-    "methodology_id": "METH-VM0033",
-    "methodology_version_id": "METH-VM0033-V2.1",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "project_methodology_history_id": "6b3e9a17-8f2d-4d64-a7c5-1e9b4f8d2c36",
+    "methodology_id": "7c1e4a98-3f6b-4e02-b5d8-9a2c6e1f4b37",
+    "methodology_version_id": "d94b2c7e-5a18-4f63-a2e9-8c4d1b6f3a05",
     "status": [
       {
         "use_status": "Expected",
@@ -446,24 +446,24 @@
     "use_start_date": "2023-01-01"
   },
   "registry": {
-    "project_id": "VCS-4721",
-    "registry_id": "REG-VERRA",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
+    "registry_id": "b7e41d06-2c9a-4f35-8e1b-6a0d9c3f7e28",
     "registry_name": "Verra",
     "registry_website": "https://registry.verra.org"
   },
   "project_registry_history": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "last_updated_at": "2025-05-05T12:00:00Z",
     "registrations": [
       {
-        "registry_id": "REG-VERRA",
+        "registry_id": "b7e41d06-2c9a-4f35-8e1b-6a0d9c3f7e28",
         "registry_name": "Verra",
         "registry_project_id": "VCS-4721",
         "registry_project_link": "https://registry.verra.org/app/projectDetail/VCS/4721",
         "registration_date": "2023-06-01",
         "is_current": true,
-        "crediting_program_id": "CP-VERRA",
-        "registry_account_id": "VCS-ACC-00091544",
+        "crediting_program_id": "2a6d9f43-8e1c-4b75-9d20-5f7c3e8a1b96",
+        "registry_account_id": "3e8f1d6b-9c42-4a75-b0e3-6f2a8d5c1b94",
         "registry_account_name": "Blue Carbon Kenya Ltd"
       }
     ],
@@ -481,7 +481,7 @@
     ]
   },
   "vvb": {
-    "vvb_id": "VVB-SCS-GLOBAL",
+    "vvb_id": "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43",
     "vvb_type": [
       "Validation body",
       "Verification body"
@@ -495,7 +495,7 @@
     "team_members_and_roles": "Lead auditor; blue carbon technical expert; local expert in Kenyan coastal land tenure (illustrative roles)."
   },
   "additionality": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "status": [
       {
         "project_status": "In progress",
@@ -546,28 +546,28 @@
     "general_additionality_conclusion": "The project is additional: it is not financially viable without carbon finance, is not common practice, and is not required by law."
   },
   "issuance": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "issuance": [
       {
-        "batch_identifier": "cdop:KEN:VCS-4721:B1",
+        "batch_identifier": "0d7b2e94-6c3a-4f81-a9d5-3e1f8c6b2a70",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/1",
         "date_of_issuance": "2024-05-01",
         "batch_issued_volume": 52300,
         "cumulative_issued_volume": 52300,
-        "verification_id": "VER-VCS-4721-2023"
+        "verification_id": "5e1d8b3c-9a74-4f26-b8e0-2c6a4f9d1e57"
       },
       {
-        "batch_identifier": "cdop:KEN:VCS-4721:B2",
+        "batch_identifier": "e5c2a8f1-7b4d-4a96-8c03-9f6e1d4b7a28",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/2",
         "date_of_issuance": "2025-05-05",
         "batch_issued_volume": 54800,
         "cumulative_issued_volume": 107100,
-        "verification_id": "VER-VCS-4721-2024"
+        "verification_id": "a83f6c21-4d9e-4b57-9f12-8e5b0d7c3a94"
       }
     ]
   },
   "unit": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "registry_project_id": "VCS-4721",
     "descriptor": [
       {
@@ -575,7 +575,7 @@
         "type": "VCU"
       }
     ],
-    "owner_account_id": "VCS-ACC-00183722",
+    "owner_account_id": "8b5c3a1f-6d9e-4c28-9f47-2e1b7a4d6c80",
     "retirement": [
       {
         "retirement_beneficiary": "Acme Corporation",
@@ -609,7 +609,7 @@
         "unit_level_accreditation_start_date": "2024-03-01",
         "unit_level_accreditation_expiry_date": "2029-02-28",
         "unit_level_accreditation_website": "https://example.org/docs/mida_creek/hypothetical_ccp_label_record.pdf",
-        "unit_level_accreditation_id": "CCP-VCS-4721-2023"
+        "unit_level_accreditation_id": "91f4d6b8-2e7c-4c35-b1a9-6d8e3f2c5b04"
       }
     ],
     "compliance": [
@@ -625,9 +625,9 @@
   },
   "estimations": {
     "estimation_id": 1,
-    "estimation_project_id": "VCS-4721",
+    "estimation_project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "estimation_event_date": "2022-11-01",
-    "validation_id": "VAL-VCS-4721-1",
+    "validation_id": "c4a9e2d7-1b6f-4e83-a05c-7d2f9b8e3a61",
     "status": [
       {
         "estimation_status": "Validated",
@@ -699,7 +699,7 @@
     ]
   },
   "cobenefits": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "sdgs_the_project_plans_to_contribute_to": [
       "SDG 1: No Poverty",
       "SDG 5: Gender Equality",
@@ -720,7 +720,7 @@
         "cobenefits_type": "Ecology and natural resources",
         "overview_of_the_projects_impact": "Restore degraded intertidal habitat with native mangrove species, improve habitat connectivity, and increase nursery habitat available to fish, crustaceans, birds, and other coastal wildlife.",
         "overview_of_the_projects_approach_to_track_and_quantify": "Map the restoration boundary annually using satellite imagery and field-verified GIS surveys. Permanent sample plots are assessed twice each year for planted area, species composition, stem density, and seedling survival.",
-        "indicator_id": "CB-BIO-01",
+        "indicator_id": "1f7a3c5e-2b8d-4e96-a4c1-7d9e3b6f2a58",
         "unit_description": "Area of degraded mangrove habitat restored and maintained under active project management",
         "unit_type": "Area",
         "unit_symbol": "ha",
@@ -733,7 +733,7 @@
         "cobenefits_type": "Air, land, and water",
         "overview_of_the_projects_impact": "Increase natural shoreline protection by restoring mangrove belts that reduce wave energy, stabilize sediments, and lower erosion exposure for nearby settlements and community infrastructure.",
         "overview_of_the_projects_approach_to_track_and_quantify": "Establish fixed shoreline transects and erosion pins, combine field measurements with drone imagery, and confirm protected shoreline segments through annual community hazard-mapping exercises.",
-        "indicator_id": "CB-RES-01",
+        "indicator_id": "b2d6e8a4-7c1f-4a53-8e9b-4f3a1c7d5e26",
         "unit_description": "Length of shoreline with restored mangrove cover providing enhanced natural protection",
         "unit_type": "Length",
         "unit_symbol": "km",
@@ -746,7 +746,7 @@
         "cobenefits_type": "Labour",
         "overview_of_the_projects_impact": "Create paid local employment and contracting opportunities in nursery operations, planting, monitoring, patrols, data collection, and restoration-linked enterprises, with priority for participating coastal communities.",
         "overview_of_the_projects_approach_to_track_and_quantify": "Maintain payroll and contractor records, verify residence through cooperative membership records, remove duplicate individuals, and reconcile the total during each annual social monitoring cycle.",
-        "indicator_id": "CB-LIV-01",
+        "indicator_id": "5c9e1b7d-4a3f-4d82-b6e0-1a8c5f2d9b73",
         "unit_description": "Number of local residents receiving paid project employment or project-funded contracts during a reporting year",
         "unit_type": "Count",
         "unit_symbol": "#",
@@ -759,7 +759,7 @@
         "cobenefits_type": "Gender equality",
         "overview_of_the_projects_impact": "Increase women's participation in paid restoration, nursery, monitoring, cooperative leadership, and technical roles while applying equal-pay and safe-workplace requirements.",
         "overview_of_the_projects_approach_to_track_and_quantify": "Track sex-disaggregated payroll and contractor records, review role categories and pay bands each quarter, and validate results through confidential worker interviews and cooperative records.",
-        "indicator_id": "CB-GEN-01",
+        "indicator_id": "e7a4f2c9-1d6b-4b38-9c5e-3f7d2a8b4e61",
         "unit_description": "Change in the share of paid project roles held by women compared with the baseline share",
         "unit_type": "Change",
         "unit_symbol": "Δ",
@@ -772,7 +772,7 @@
         "cobenefits_type": "Human rights",
         "overview_of_the_projects_impact": "Distribute restoration-linked benefits through local cooperatives and community institutions, supporting household priorities, small-enterprise development, training, and transparent participation in project decisions.",
         "overview_of_the_projects_approach_to_track_and_quantify": "Reconcile benefit-payment registers, training attendance, cooperative membership records, and grievance logs. Community representatives review and sign off the consolidated beneficiary list each year.",
-        "indicator_id": "CB-COM-01",
+        "indicator_id": "4d2b8f6a-9e3c-4f17-a8d1-5b6e9c3a7f42",
         "unit_description": "Number of unique community members receiving a documented monetary or in-kind project benefit during the reporting year",
         "unit_type": "Count",
         "unit_symbol": "#",
@@ -786,28 +786,28 @@
       {
         "cobenefits_type": "Ecology and natural resources",
         "achieved_project_impact": "By the end of the hypothetical 2024 monitoring period, 425 hectares of degraded mangrove habitat had been replanted or placed under assisted natural regeneration and active community monitoring.",
-        "indicator_id": "CB-BIO-01",
+        "indicator_id": "1f7a3c5e-2b8d-4e96-a4c1-7d9e3b6f2a58",
         "achieved_value": "425 hectares",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_2024_ecological_monitoring_report.pdf"
       },
       {
         "cobenefits_type": "Air, land, and water",
         "achieved_project_impact": "Field and drone surveys identified 7.5 km of shoreline where restored mangrove belts met the project's minimum width, vegetation density, and continuity criteria for enhanced natural protection.",
-        "indicator_id": "CB-RES-01",
+        "indicator_id": "b2d6e8a4-7c1f-4a53-8e9b-4f3a1c7d5e26",
         "achieved_value": "7.5 km",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_2024_shoreline_monitoring_report.pdf"
       },
       {
         "cobenefits_type": "Labour",
         "achieved_project_impact": "During the hypothetical 2024 reporting year, 136 unique local residents received paid work or project-funded contracts across nursery, planting, patrol, monitoring, and data-collection activities.",
-        "indicator_id": "CB-LIV-01",
+        "indicator_id": "5c9e1b7d-4a3f-4d82-b6e0-1a8c5f2d9b73",
         "achieved_value": "136 people",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_2024_employment_register_assurance.pdf"
       },
       {
         "cobenefits_type": "Gender equality",
         "achieved_project_impact": "Women held 41% of paid project roles during the hypothetical 2024 reporting year, compared with a 22% baseline share.",
-        "indicator_id": "CB-GEN-01",
+        "indicator_id": "e7a4f2c9-1d6b-4b38-9c5e-3f7d2a8b4e61",
         "achieved_value": "+19 percentage points, equivalent to 41% of paid roles",
         "change_type": "Absolute",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_2024_gender_employment_audit.pdf"
@@ -815,7 +815,7 @@
       {
         "cobenefits_type": "Human rights",
         "achieved_project_impact": "A reconciled beneficiary register recorded 512 unique community members receiving cooperative distributions, paid training, livelihood inputs, or other documented project-funded benefits during the hypothetical 2024 reporting year.",
-        "indicator_id": "CB-COM-01",
+        "indicator_id": "4d2b8f6a-9e3c-4f17-a8d1-5b6e9c3a7f42",
         "achieved_value": "512 people",
         "supporting_evidence": "https://example.org/docs/mida_creek/hypothetical_2024_community_benefit_report.pdf"
       }
@@ -881,6 +881,6 @@
         "is_current": false
       }
     ],
-    "project_id": "VCS-4721"
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53"
   }
 }

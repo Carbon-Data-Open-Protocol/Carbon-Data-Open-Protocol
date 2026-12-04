@@ -2,9 +2,9 @@
   "project": {
     "verification": [
       {
-        "verification_id": "VER-VCS-4721-2023",
+        "verification_id": "5e1d8b3c-9a74-4f26-b8e0-2c6a4f9d1e57",
         "verification_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "verification_claim_type": "Carbon removal",
         "verification_description": "First verification of carbon removals from mangrove restoration for the 2023 monitoring period, including a site visit from 2024-02-05 to 2024-02-12.",
@@ -45,9 +45,9 @@
         ]
       },
       {
-        "verification_id": "VER-VCS-4721-2024",
+        "verification_id": "a83f6c21-4d9e-4b57-9f12-8e5b0d7c3a94",
         "verification_vvb_id": [
-          "VVB-SCS-GLOBAL"
+          "f0b83e5a-4c29-4d17-8a6e-1b9d7c2f5e43"
         ],
         "verification_claim_type": "Carbon removal",
         "verification_description": "Second verification of carbon removals from mangrove restoration for the 2024 monitoring period, including a site visit from 2025-02-03 to 2025-02-10.",

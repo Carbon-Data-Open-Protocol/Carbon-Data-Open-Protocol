@@ -1,22 +1,22 @@
 {
   "issuance": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "issuance": [
       {
-        "batch_identifier": "cdop:KEN:VCS-4721:B1",
+        "batch_identifier": "0d7b2e94-6c3a-4f81-a9d5-3e1f8c6b2a70",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/1",
         "date_of_issuance": "2024-05-01",
         "batch_issued_volume": 52300,
         "cumulative_issued_volume": 52300,
-        "verification_id": "VER-VCS-4721-2023"
+        "verification_id": "5e1d8b3c-9a74-4f26-b8e0-2c6a4f9d1e57"
       },
       {
-        "batch_identifier": "cdop:KEN:VCS-4721:B2",
+        "batch_identifier": "e5c2a8f1-7b4d-4a96-8c03-9f6e1d4b7a28",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/2",
         "date_of_issuance": "2025-05-05",
         "batch_issued_volume": 54800,
         "cumulative_issued_volume": 107100,
-        "verification_id": "VER-VCS-4721-2024"
+        "verification_id": "a83f6c21-4d9e-4b57-9f12-8e5b0d7c3a94"
       }
     ]
   }

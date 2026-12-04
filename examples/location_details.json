@@ -29,7 +29,7 @@
     ]
   },
   "facility": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "location": [
       {
         "country_code": "KEN",
@@ -44,7 +44,7 @@
     ]
   },
   "geolocation_file": {
-    "project_id": "VCS-4721",
+    "project_id": "3f8c2a91-5d4e-4b7a-9c16-2e8f0a7b4d53",
     "location": [
       {
         "file_name": "mida_creek_project_boundary",
