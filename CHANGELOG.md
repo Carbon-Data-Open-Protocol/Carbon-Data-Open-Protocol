@@ -76,7 +76,6 @@ The "Changed" section lists where each moved field is now.
   - `Estimations` requires only `estimations`, and `Unit_Description` requires only `unit` and `vintage`.
   - `Crediting_Period` and `Issuances` require no object.
 - `is_current` is optional in `project.status[]`, `estimations.status[]`, and `unit.status[]`.
-- `project.compliance_market_id` must have at least one item when it is present.
 - The `x-cdop-field-id` numbers are renumbered, and the values of the other `x-cdop-*` annotations are in lowercase.
 - The examples describe one project at the current schema paths, and their identifiers are UUIDs.
 
