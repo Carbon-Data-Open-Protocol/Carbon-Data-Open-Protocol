@@ -20,13 +20,13 @@
     ]
   },
   "unit": {
-    "unit_level_accreditation_id": "CCP-VCS-4721-2023",
     "accreditation": [
       {
         "unit_level_accreditation": "CCP",
         "unit_level_accreditation_start_date": "2024-03-01",
         "unit_level_accreditation_expiry_date": "2029-02-28",
-        "unit_level_accreditation_website": "https://example.org/docs/mida_creek/hypothetical_ccp_label_record.pdf"
+        "unit_level_accreditation_website": "https://example.org/docs/mida_creek/hypothetical_ccp_label_record.pdf",
+        "unit_level_accreditation_id": "CCP-VCS-4721-2023"
       }
     ],
     "compliance": [

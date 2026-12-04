@@ -7,14 +7,16 @@
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/1",
         "date_of_issuance": "2024-05-01",
         "batch_issued_volume": 52300,
-        "cumulative_issued_volume": 52300
+        "cumulative_issued_volume": 52300,
+        "verification_id": "VER-VCS-4721-2023"
       },
       {
         "batch_identifier": "cdop:KEN:VCS-4721:B2",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/2",
         "date_of_issuance": "2025-05-05",
         "batch_issued_volume": 54800,
-        "cumulative_issued_volume": 107100
+        "cumulative_issued_volume": 107100,
+        "verification_id": "VER-VCS-4721-2024"
       }
     ]
   }

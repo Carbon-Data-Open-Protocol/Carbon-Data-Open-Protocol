@@ -206,7 +206,7 @@
         "verification_reporting_period_start": "2023-01-01",
         "verification_reporting_period_end": "2023-12-31",
         "verification_date": "2024-04-18",
-        "verified_quantity": 71200,
+        "verified_quantity": 61500,
         "verification_quantity_uom": "tCO2e (Metric tonnes of CO2 equivalent)",
         "verification_applied_standard": "Verified Carbon Standard (VCS) v4.5",
         "verification_applied_methodology_protocol": "VM0033 v2.1",
@@ -220,7 +220,7 @@
         "verification_leakage_risk_mitigation_strategy": "Alternative fuelwood woodlots and fishing livelihood support reduce pressure to harvest mangroves outside the project area.",
         "verification_leakage_deduction_quantity": 0,
         "verification_uncertainty_deduction_margin": 0,
-        "verification_buffer_pool_deduction_quantity": 18900,
+        "verification_buffer_pool_deduction_quantity": 9200,
         "status": [
           {
             "verification_audit_checkpoint_status": "Pending review (Audit currently in progress)",
@@ -235,6 +235,44 @@
           {
             "verification_audit_checkpoint_status": "Pass (Fully compliant with zero reserves)",
             "verification_audit_checkpoint_status_reason": "All findings closed before the final verification report.",
+            "is_current": true
+          }
+        ]
+      },
+      {
+        "verification_id": "VER-VCS-4721-2024",
+        "verification_vvb_id": [
+          "VVB-SCS-GLOBAL"
+        ],
+        "verification_claim_type": "Carbon removal",
+        "verification_description": "Second verification of carbon removals from mangrove restoration for the 2024 monitoring period, including a site visit from 2025-02-03 to 2025-02-10.",
+        "verification_reporting_period_start": "2024-01-01",
+        "verification_reporting_period_end": "2024-12-31",
+        "verification_date": "2025-04-22",
+        "verified_quantity": 64500,
+        "verification_quantity_uom": "tCO2e (Metric tonnes of CO2 equivalent)",
+        "verification_applied_standard": "Verified Carbon Standard (VCS) v4.5",
+        "verification_applied_methodology_protocol": "VM0033 v2.1",
+        "verification_report_url": [
+          "https://registry.verra.org/app/projectDetail/VCS/4721/verification/2025"
+        ],
+        "verification_credential_issuer_id": "did:example:vvb-scs-global",
+        "verification_cryptographic_proof_type": "Ed25519Signature2020",
+        "verification_digital_signature_payload": "z4Hq8mRkTn2WvYc6pJd9LxEaSbG3uFoZiK7NeQ1rVt5CyMhB8wDsXjPgA2fU6kLnT9qRzE4vYoW1bH3mJcS7dGp (illustrative placeholder, not a real signature)",
+        "verification_leakage_risk_mitigation": true,
+        "verification_leakage_risk_mitigation_strategy": "Alternative fuelwood woodlots and fishing livelihood support reduce pressure to harvest mangroves outside the project area.",
+        "verification_leakage_deduction_quantity": 0,
+        "verification_uncertainty_deduction_margin": 0,
+        "verification_buffer_pool_deduction_quantity": 9700,
+        "status": [
+          {
+            "verification_audit_checkpoint_status": "Pending review (Audit currently in progress)",
+            "verification_audit_checkpoint_status_reason": "Verification started after submission of the 2024 monitoring report.",
+            "is_current": false
+          },
+          {
+            "verification_audit_checkpoint_status": "Pass (Fully compliant with zero reserves)",
+            "verification_audit_checkpoint_status_reason": "No findings raised; final verification report issued on 2025-04-22.",
             "is_current": true
           }
         ]
@@ -415,7 +453,7 @@
   },
   "project_registry_history": {
     "project_id": "VCS-4721",
-    "last_updated_at": "2024-05-01T12:00:00Z",
+    "last_updated_at": "2025-05-05T12:00:00Z",
     "registrations": [
       {
         "registry_id": "REG-VERRA",
@@ -509,14 +547,22 @@
   },
   "issuance": {
     "project_id": "VCS-4721",
-    "verification_id": "VER-VCS-4721-2023",
     "issuance": [
       {
         "batch_identifier": "cdop:KEN:VCS-4721:B1",
         "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/1",
         "date_of_issuance": "2024-05-01",
         "batch_issued_volume": 52300,
-        "cumulative_issued_volume": 52300
+        "cumulative_issued_volume": 52300,
+        "verification_id": "VER-VCS-4721-2023"
+      },
+      {
+        "batch_identifier": "cdop:KEN:VCS-4721:B2",
+        "issuance_url": "https://registry.verra.org/app/projectDetail/VCS/4721/issuances/2",
+        "date_of_issuance": "2025-05-05",
+        "batch_issued_volume": 54800,
+        "cumulative_issued_volume": 107100,
+        "verification_id": "VER-VCS-4721-2024"
       }
     ]
   },
@@ -557,13 +603,13 @@
     ],
     "expected_carbon_credit_price": 21.0,
     "realized_transaction_price": 18.5,
-    "unit_level_accreditation_id": "CCP-VCS-4721-2023",
     "accreditation": [
       {
         "unit_level_accreditation": "CCP",
         "unit_level_accreditation_start_date": "2024-03-01",
         "unit_level_accreditation_expiry_date": "2029-02-28",
-        "unit_level_accreditation_website": "https://example.org/docs/mida_creek/hypothetical_ccp_label_record.pdf"
+        "unit_level_accreditation_website": "https://example.org/docs/mida_creek/hypothetical_ccp_label_record.pdf",
+        "unit_level_accreditation_id": "CCP-VCS-4721-2023"
       }
     ],
     "compliance": [
