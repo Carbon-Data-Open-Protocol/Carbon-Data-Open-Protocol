@@ -1,7 +1,7 @@
 # Carbon-Data-Open-Protocol
 Repository storing technical specification and documentation for the CDOP schema.
 
-Latest release: [releases/latest](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/latest). The current schema files linked below can include changes that are not released yet.
+Latest release: [releases/latest](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/latest). The current schema files can include changes that are not released yet.
 
 <span style="color:orange">As of May 26, 2026, the supported versions of the CDOP JSON schema files are available under `json_schema/` (Version 2, release `v2.0.0` and later). Legacy schema files (Version 1) are available in the [`v1.0.0` release](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v1.0.0). The supported version of the CDOP JSON schema files reflect breaking changes compared to the legacy schema files. Internal systems will need to be recalibrated to reflect these changes. For those who have adopted the legacy schema files, please refer to the [migration guide](/docs/MIGRATION-v1-to-v2.md) for guidance on migrating over the new supported versions.</span>
 
