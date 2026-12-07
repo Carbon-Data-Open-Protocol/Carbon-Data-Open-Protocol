@@ -3,7 +3,7 @@ Repository storing technical specification and documentation for the CDOP schema
 
 Latest release: [releases/latest](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/latest). The current schema files linked below can include changes that are not released yet.
 
-<span style="color:orange">As of May 26, 2026, the supported versions of the CDOP JSON schema files are available under `json_schema/` (Version 2, release `v2.0.0` and later). Legacy schema files (Version 1) are available in the [`v1.0.0` release](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v1.0.0). The supported version of the CDOP JSON schema files reflect breaking changes compared to the legacy schema files. Internal systems will need to be recalibrated to reflect these changes. For those who have adopted the legacy schema files, please refer to the [migration guide](/docs/MIGRATION-v1-to-v2.md) for guidance on migrating over the new supported versions.</span>
+<span style="color:orange">As of May 26, 2026, the supported versions of the CDOP JSON schema files are available under `json_schema/` (Version 2, through release `3.0.0`, and later). Legacy schema files (Version 1) are available in the [`v1.0.0` release](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/tag/v1.0.0). The supported version of the CDOP JSON schema files reflect breaking changes compared to the legacy schema files. Internal systems will need to be recalibrated to reflect these changes. For those who have adopted the legacy schema files, please refer to the [migration guide](/docs/MIGRATION-v1-to-v2.md) for guidance on migrating over the new supported versions.</span>
 
 
 # CDOP Overview	
@@ -33,7 +33,7 @@ The CDOP JSON schemas use [Semantic Versioning](https://semver.org/). The `VERSI
 - **MINOR**: a change that is backward compatible. Examples: a new optional field, a new schema file, or a new enum value.
 - **PATCH**: no change to validation. Examples: descriptions, documentation, or script fixes that give the same schemas.
 
-The `$id` of each schema contains its release, for example `https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v2.1.0/json_schema/Issuances.schema.json`. Use a release URL like this one in your systems. Files on the `main` branch can change before the next release. Releases `v1.0.0` and `v2.0.0` were made after their announcements, and their `$id` values do not contain a version.
+The `$id` of each schema contains its release, for example `https://raw.githubusercontent.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/v3.0.0/json_schema/Issuances.schema.json`. Use a release URL like this one in your systems. Files on the `main` branch can change before the next release. Releases `v1.0.0` and `v2.0.0` were made after their announcements, and their `$id` values do not contain a version.
 
 ## Adoption
 
