@@ -1,7 +1,7 @@
 # Carbon-Data-Open-Protocol
 Repository storing technical specification and documentation for the CDOP schema.
 
-- Latest release: [releases/latest](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/latest). The current schema files linked below can include changes that are not released yet.
+- Latest release: [releases/latest](https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases/latest). The current schema files linked below can include changes that are not released.
 - All releases: https://github.com/Carbon-Data-Open-Protocol/Carbon-Data-Open-Protocol/releases
 - Migration guides:
 	- [1.0.0 to 2.0.0](/docs/MIGRATION-v1-to-v2.md)
